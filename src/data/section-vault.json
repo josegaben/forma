@@ -1,13 +1,13 @@
 {
-  "lastVisualScanAt": "2026-11-28T14:53:56.256Z",
+  "lastVisualScanAt": "2026-11-28T23:12:42.385Z",
   "visionEngine": "playwright-computed-geometry (set GEMINI_API_KEY for Gemini 4 Hydrogen Vision)",
-  "totalSections": 199,
+  "totalSections": 206,
   "countsByKind": {
-    "pricing": 34,
+    "pricing": 36,
     "bento-features": 22,
-    "hero": 53,
-    "cta-footer": 46,
-    "navbar": 44
+    "hero": 56,
+    "cta-footer": 47,
+    "navbar": 45
   },
   "sections": [
     {
@@ -848,6 +848,75 @@
           "GPU-friendly motion choreography (4 live WAAPI timelines, primary easing linear)."
         ],
         "agentRecreationPrompt": "Build a 3-Tier Transparent Pricing Matrix inspired by limeduo.com's pricing architecture: use a grid wrapper (max-width 1440px, padding 0px 58px, gap normal) on background #d6fa50 with #0a0a0a ink. Set the primary heading in Onest (49px, letter-spacing -1.4688px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #0a0a0a strictly for the primary focal action.",
+        "visualCraftScore": 97,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "fintech-saas"
+      ]
+    },
+    {
+      "id": "sec-saasinterface-com-pricing",
+      "siteUrl": "https://saasinterface.com",
+      "pageUrl": "https://saasinterface.com/pricing",
+      "hostname": "saasinterface.com",
+      "siteTitle": "Pricing - Saas Interface",
+      "kind": "pricing",
+      "capturedAt": "2026-11-28T23:12:42.305Z",
+      "screenshotUrl": "/section-vault/saasinterface-com-pricing.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 1529
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#262626",
+        "accent": "#38bdf8",
+        "borderColor": "#e5e5e5",
+        "width": 1440,
+        "height": 1529,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "9999px",
+        "headlineFont": "GTSuper",
+        "headlineSize": "72px",
+        "headlineTracking": "-1.44px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Buy Now - $39",
+          "Buy Now - $159",
+          "Buy Now - $279",
+          "Buy Now - $479"
+        ],
+        "activeAnimations": [
+          {
+            "name": "slide",
+            "duration": 45000,
+            "easing": "linear"
+          },
+          {
+            "name": "slide",
+            "duration": 45000,
+            "easing": "linear"
+          }
+        ]
+      },
+      "cleanDom": "",
+      "vision": {
+        "archetype": "Structured Usage & Plan Comparison Grid",
+        "summary": "Live-rendered pricing from saasinterface.com combining airy neutral stone/white surfaces (#ffffff) with disciplined GTSuper hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×1529px, padding 0px 0px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in GTSuper at 72px (tracking -1.44px) paired with #262626 primary ink.",
+          "Zero-clutter structural framing with 9999px radii and subtle #e5e5e5 hairlines.",
+          "GPU-friendly motion choreography (2 live WAAPI timelines, primary easing linear)."
+        ],
+        "agentRecreationPrompt": "Build a Structured Usage & Plan Comparison Grid inspired by saasinterface.com's pricing architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #ffffff with #262626 ink. Set the primary heading in GTSuper (72px, letter-spacing -1.44px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #38bdf8 strictly for the primary focal action.",
         "visualCraftScore": 97,
         "analysisEngine": "playwright-computed-geometry"
       },
@@ -2274,6 +2343,76 @@
       },
       "tags": [
         "modern-saas"
+      ]
+    },
+    {
+      "id": "sec-campsite-com-hero",
+      "siteUrl": "https://campsite.com",
+      "pageUrl": "https://campsite.com/",
+      "hostname": "campsite.com",
+      "siteTitle": "Campsite — Work communication for distributed teams",
+      "kind": "hero",
+      "capturedAt": "2026-11-28T23:12:34.016Z",
+      "screenshotUrl": "/section-vault/campsite-com-hero.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 5676
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#171717",
+        "accent": "#22c55e",
+        "borderColor": "#000000",
+        "width": 1440,
+        "height": 5676,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "9999px",
+        "headlineFont": "Inter",
+        "headlineSize": "58px",
+        "headlineTracking": "-1.8px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "NewCampsite is winding down",
+          "Inbox",
+          "Follow up",
+          "Ryan Olson, CTO at Retro"
+        ],
+        "activeAnimations": [
+          {
+            "name": "pulse",
+            "duration": 2000,
+            "easing": "linear"
+          },
+          {
+            "name": "pulse",
+            "duration": 2000,
+            "easing": "linear"
+          }
+        ]
+      },
+      "cleanDom": "<div>\n  <div data-layout=\"flex column gap-16px\">\n    <h1 data-type=\"__Inter_d65c78 58px/-1.8px\">Teamwork, meet deep work</h1>\n    <p>The new standard for thoughtful team communication — replace noisy chats with focused, org</p>\n  </div>\n  <div data-layout=\"flex column gap-16px\">\n      <img width=\"1280\" height=\"781\" alt=\"Screenshot of Campsite feed running in the Deskt\" />\n    <img width=\"896\" height=\"512\" alt=\"watercolor\" />\n    <img width=\"896\" height=\"512\" alt=\"watercolor\" />\n  </div>\n  <div data-layout=\"flex column gap-72px\">\n    <section data-layout=\"flex column gap-16px\">\n      <h3 data-type=\"__Inter_d65c78 29px/-0.5px\">Posts are the sweet spots between chat and docs</h3>\n    </section>\n    <section data-layout=\"flex column gap-16px\">\n      <h3 data-type=\"__Inter_d65c78 29px/-0.5px\">Posts keep team communication transparent, decisive, and async-friendly</h3>\n    </section>\n    <section data-layout=\"flex column gap-16px\">\n      <h3 data-type=\"__Inter_d65c78 29px/-0.5px\">Connect the dots between posts and easily reference past decisions</h3>\n    </section>\n    <section data-layout=\"flex column gap-16px\">\n      <h3 data-type=\"__Inter_d65c78 29px/-0.5px\">Follow teams & projects without drowning in notifications</h3>\n    </section>\n    <section data-layout=\"flex column gap-16px\">\n      <h3 data-type=\"__Inter_d65c78 29px/-0.5px\">Direct messages and quick calls for everything in-between</h3>\n    </section>\n    <section data-layout=\"flex column gap-16px\">\n      <h3 data-type=\"__Inter_d65c78 29px/-0.5px\">Supercharge every post with apps and custom integrations</h3>\n      <div data-layout=\"flex\">\n        <img width=\"656\" height=\"324\" alt=\"Extend and automate\" />\n      </div>\n    </section>\n  </div>\n</div>",
+      "vision": {
+        "archetype": "High-Contrast Centered Display Hero",
+        "summary": "Live-rendered hero from campsite.com combining airy neutral stone/white surfaces (#ffffff) with disciplined Inter hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×5676px, padding 0px 0px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in Inter at 58px (tracking -1.8px) paired with #171717 primary ink.",
+          "Zero-clutter structural framing with 9999px radii and subtle #000000 hairlines.",
+          "GPU-friendly motion choreography (2 live WAAPI timelines, primary easing linear)."
+        ],
+        "agentRecreationPrompt": "Build a High-Contrast Centered Display Hero inspired by campsite.com's hero architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #ffffff with #171717 ink. Set the primary heading in Inter (58px, letter-spacing -1.8px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #22c55e strictly for the primary focal action.",
+        "visualCraftScore": 95,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "docs",
+        "productivity"
       ]
     },
     {
@@ -4657,6 +4796,62 @@
       },
       "tags": [
         "devtools"
+      ]
+    },
+    {
+      "id": "sec-campsite-com-pricing",
+      "siteUrl": "https://campsite.com",
+      "pageUrl": "https://campsite.com/pricing",
+      "hostname": "campsite.com",
+      "siteTitle": "Pricing · Campsite",
+      "kind": "pricing",
+      "capturedAt": "2026-11-28T23:12:35.622Z",
+      "screenshotUrl": "/section-vault/campsite-com-pricing.jpg",
+      "dimensions": {
+        "width": 1280,
+        "height": 267
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#171717",
+        "accent": "#171717",
+        "borderColor": "#000000",
+        "width": 1280,
+        "height": 267,
+        "layoutMode": "flex",
+        "gridColumns": null,
+        "gap": "16px",
+        "padding": "96px 32px",
+        "maxWidth": "1280px",
+        "radiusSample": "9999px",
+        "headlineFont": "Inter",
+        "headlineSize": "58px",
+        "headlineTracking": "-1.8px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "NewCampsite is winding down"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<div data-layout=\"flex column gap-16px\">\n  <div data-layout=\"flex column gap-16px\">\n    <h1 data-type=\"__Inter_d65c78 58px/-1.8px\">Simple pricing for every team</h1>\n  </div>\n</div>",
+      "vision": {
+        "archetype": "Structured Usage & Plan Comparison Grid",
+        "summary": "Live-rendered pricing from campsite.com combining airy neutral stone/white surfaces (#ffffff) with disciplined Inter hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "FLEX container (1280×267px, padding 96px 32px, gap 16px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in Inter at 58px (tracking -1.8px) paired with #171717 primary ink.",
+          "Zero-clutter structural framing with 9999px radii and subtle #000000 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Structured Usage & Plan Comparison Grid inspired by campsite.com's pricing architecture: use a flex wrapper (max-width 1280px, padding 96px 32px, gap 16px) on background #ffffff with #171717 ink. Set the primary heading in Inter (58px, letter-spacing -1.8px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #171717 strictly for the primary focal action.",
+        "visualCraftScore": 94,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "fintech-saas",
+        "productivity"
       ]
     },
     {
@@ -12358,6 +12553,238 @@
           "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
         ],
         "agentRecreationPrompt": "Build a Minimal Hairline Top Navigation Bar (72px) inspired by limeduo.com's navbar architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #0a0a0a with #ffffff ink. Set the primary heading in Onest (18px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #d6fa50 strictly for the primary focal action.",
+        "visualCraftScore": 89,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "modern-saas"
+      ]
+    },
+    {
+      "id": "sec-saasinterface-com-navbar",
+      "siteUrl": "https://saasinterface.com",
+      "pageUrl": "https://saasinterface.com/",
+      "hostname": "saasinterface.com",
+      "siteTitle": "The best SaaS app UI and UX examples for design inspiration - Saas Int",
+      "kind": "navbar",
+      "capturedAt": "2026-11-28T23:12:39.429Z",
+      "screenshotUrl": "/section-vault/saasinterface-com-navbar.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 80
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#737373",
+        "accent": "#38bdf8",
+        "borderColor": "#e5e7eb",
+        "width": 1440,
+        "height": 80,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "9999px",
+        "headlineFont": "Inter",
+        "headlineSize": "16px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Saas Interface",
+          "What's New",
+          "Sign in",
+          "Access The Gallery"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "",
+      "vision": {
+        "archetype": "Minimal Hairline Top Navigation Bar (80px)",
+        "summary": "Live-rendered navbar from saasinterface.com combining airy neutral stone/white surfaces (#ffffff) with disciplined Inter hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×80px, padding 0px 0px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in Inter at 16px (tracking normal) paired with #737373 primary ink.",
+          "Zero-clutter structural framing with 9999px radii and subtle #e5e7eb hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Minimal Hairline Top Navigation Bar (80px) inspired by saasinterface.com's navbar architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #ffffff with #737373 ink. Set the primary heading in Inter (16px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #38bdf8 strictly for the primary focal action.",
+        "visualCraftScore": 89,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "modern-saas"
+      ]
+    },
+    {
+      "id": "sec-saasinterface-com-hero",
+      "siteUrl": "https://saasinterface.com",
+      "pageUrl": "https://saasinterface.com/",
+      "hostname": "saasinterface.com",
+      "siteTitle": "The best SaaS app UI and UX examples for design inspiration - Saas Int",
+      "kind": "hero",
+      "capturedAt": "2026-11-28T23:12:39.709Z",
+      "screenshotUrl": "/section-vault/saasinterface-com-hero.jpg",
+      "dimensions": {
+        "width": 1280,
+        "height": 80
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#737373",
+        "accent": "#38bdf8",
+        "borderColor": "#e5e7eb",
+        "width": 1280,
+        "height": 80,
+        "layoutMode": "flex",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1280px",
+        "radiusSample": "9999px",
+        "headlineFont": "Inter",
+        "headlineSize": "16px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Saas Interface",
+          "What's New",
+          "Sign in",
+          "Access The Gallery"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<div data-layout=\"flex\">\n  <div data-layout=\"flex\">\n    <a data-layout=\"flex\" data-cta=\"bg:#38bdf8 r:9999px\">\n      <span>Access The Gallery</span>\n    </a>\n  </div>\n</div>",
+      "vision": {
+        "archetype": "High-Contrast Centered Display Hero",
+        "summary": "Live-rendered hero from saasinterface.com combining airy neutral stone/white surfaces (#ffffff) with disciplined Inter hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "FLEX container (1280×80px, padding 0px 0px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in Inter at 16px (tracking normal) paired with #737373 primary ink.",
+          "Zero-clutter structural framing with 9999px radii and subtle #e5e7eb hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a High-Contrast Centered Display Hero inspired by saasinterface.com's hero architecture: use a flex wrapper (max-width 1280px, padding 0px 0px, gap normal) on background #ffffff with #737373 ink. Set the primary heading in Inter (16px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #38bdf8 strictly for the primary focal action.",
+        "visualCraftScore": 89,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "modern-saas"
+      ]
+    },
+    {
+      "id": "sec-saasinterface-com-cta-footer",
+      "siteUrl": "https://saasinterface.com",
+      "pageUrl": "https://saasinterface.com/",
+      "hostname": "saasinterface.com",
+      "siteTitle": "The best SaaS app UI and UX examples for design inspiration - Saas Int",
+      "kind": "cta-footer",
+      "capturedAt": "2026-11-28T23:12:39.970Z",
+      "screenshotUrl": "/section-vault/saasinterface-com-cta-footer.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 358
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#737373",
+        "accent": "#737373",
+        "borderColor": "#e5e7eb",
+        "width": 1440,
+        "height": 358,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "9999px",
+        "headlineFont": "Inter",
+        "headlineSize": "16px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Saas Interface",
+          "Affiliate Program",
+          "Contact us",
+          "Dashboard"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<footer>\n      <div data-layout=\"flex gap-8px\">\n        <div>© 2026 SaaS Interface. Part of and .</div>\n      </div>\n</footer>",
+      "vision": {
+        "archetype": "Architectural Conversion Band & Multi-Column Sitemap Footer",
+        "summary": "Live-rendered cta-footer from saasinterface.com combining airy neutral stone/white surfaces (#ffffff) with disciplined Inter hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×358px, padding 0px 0px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in Inter at 16px (tracking normal) paired with #737373 primary ink.",
+          "Zero-clutter structural framing with 9999px radii and subtle #e5e7eb hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Architectural Conversion Band & Multi-Column Sitemap Footer inspired by saasinterface.com's cta-footer architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #ffffff with #737373 ink. Set the primary heading in Inter (16px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #737373 strictly for the primary focal action.",
+        "visualCraftScore": 89,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "modern-saas"
+      ]
+    },
+    {
+      "id": "sec-bentogrids-com-hero",
+      "siteUrl": "https://bentogrids.com",
+      "pageUrl": "https://bentogrids.com/",
+      "hostname": "bentogrids.com",
+      "siteTitle": "Bento Grids",
+      "kind": "hero",
+      "capturedAt": "2026-11-28T23:12:39.643Z",
+      "screenshotUrl": "/section-vault/bentogrids-com-hero.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 775
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#ffffff",
+        "accent": "#ffffff",
+        "borderColor": "#111827",
+        "width": 1440,
+        "height": 775,
+        "layoutMode": "flex",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "12px",
+        "headlineFont": "Inter",
+        "headlineSize": "16px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Go to source",
+          "Bento grid at ChromaGo to source",
+          "Go to source",
+          "Go to source"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "",
+      "vision": {
+        "archetype": "High-Contrast Centered Display Hero",
+        "summary": "Live-rendered hero from bentogrids.com combining airy neutral stone/white surfaces (#ffffff) with disciplined Inter hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "FLEX container (1440×775px, padding 0px 0px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in Inter at 16px (tracking normal) paired with #ffffff primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle #111827 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a High-Contrast Centered Display Hero inspired by bentogrids.com's hero architecture: use a flex wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #ffffff with #ffffff ink. Set the primary heading in Inter (16px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #ffffff strictly for the primary focal action.",
         "visualCraftScore": 89,
         "analysisEngine": "playwright-computed-geometry"
       },
