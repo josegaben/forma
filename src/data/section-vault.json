@@ -1,13 +1,13 @@
 {
-  "lastVisualScanAt": "2026-11-29T14:51:40.339Z",
+  "lastVisualScanAt": "2026-11-29T23:36:32.414Z",
   "visionEngine": "playwright-computed-geometry (set GEMINI_API_KEY for Gemini 4 Hydrogen Vision)",
-  "totalSections": 224,
+  "totalSections": 226,
   "countsByKind": {
     "pricing": 38,
     "bento-features": 25,
-    "hero": 61,
+    "hero": 62,
     "cta-footer": 51,
-    "navbar": 49
+    "navbar": 50
   },
   "sections": [
     {
@@ -2641,7 +2641,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "hero",
-      "capturedAt": "2026-11-22T04:25:22.677Z",
+      "capturedAt": "2026-11-29T23:36:30.076Z",
       "screenshotUrl": "/section-vault/treg-to-hero.jpg",
       "dimensions": {
         "width": 1440,
@@ -2667,7 +2667,7 @@
         "backdropFilter": "none",
         "childCardCount": 0,
         "ctaTexts": [
-          "4,200+ endpoints · 136 providers",
+          "4,200+ endpoints · 141 providers",
           "open source ↗",
           "Semrush",
           "Moz"
@@ -2705,7 +2705,7 @@
           }
         ]
       },
-      "cleanDom": "<section>\n  <div data-layout=\"flex column\">\n    <span>\n      ·\n      <a>4,200+ endpoints · 136 providers</a>\n      <a>open source ↗</a>\n    </span>\n    <h1 data-type=\"Geist Pixel 55px/normal\">\n      <span>OpenRouter for agent tools</span>\n      <span>\n        <span>Turn</span>\n        <span>into</span>\n      </span>\n    </h1>\n    <div data-layout=\"grid cols-3 gap-72px\">\n      <div data-layout=\"flex column gap-9px\">\n        <div>agent</div>\n      </div>\n      <div data-layout=\"flex column gap-6px\">\n        <div>treg call</div>\n      </div>\n      <div data-layout=\"flex column gap-9px\">\n        <div>the seo toolbelt</div>\n        <div>· cents per call</div>\n      </div>\n    </div>\n    <div>\n      <div data-layout=\"flex gap-8px\">Give this to your agent</div>\n      <div data-layout=\"flex gap-10px\">\n        <span>$</span>\n        <code>set up treg - https://treg.to/llms.txt</code>\n      </div>\n    </div>\n  </div>\n</section>",
+      "cleanDom": "<section>\n  <div data-layout=\"flex column\">\n    <span>\n      ·\n      <a>4,200+ endpoints · 141 providers</a>\n      <a>open source ↗</a>\n    </span>\n    <h1 data-type=\"Geist Pixel 55px/normal\">\n      <span>OpenRouter for agent tools</span>\n      <span>\n        <span>Turn</span>\n        <span>into</span>\n      </span>\n    </h1>\n    <div data-layout=\"grid cols-3 gap-72px\">\n      <div data-layout=\"flex column gap-9px\">\n        <div>agent</div>\n      </div>\n      <div data-layout=\"flex column gap-6px\">\n        <div>treg call</div>\n      </div>\n      <div data-layout=\"flex column gap-9px\">\n        <div>the seo toolbelt</div>\n        <div>· cents per call</div>\n      </div>\n    </div>\n    <div>\n      <div data-layout=\"flex gap-8px\">Give this to your agent</div>\n      <div data-layout=\"flex gap-10px\">\n        <span>$</span>\n        <code>set up treg - https://treg.to/llms.txt</code>\n      </div>\n    </div>\n  </div>\n</section>",
       "vision": {
         "archetype": "Agentic Hero with Live CLI / Interactive Surface (centered single-rail)",
         "summary": "Live-rendered hero from treg.to combining airy neutral stone/white surfaces (#f8f8f8) with disciplined Geist Pixel hierarchy and focused single-axis alignment.",
@@ -2731,7 +2731,7 @@
       "hostname": "treg.to",
       "siteTitle": "Pricing — pay per call, no markup, first $1.00 free | treg.to",
       "kind": "pricing",
-      "capturedAt": "2026-11-22T04:25:24.921Z",
+      "capturedAt": "2026-11-29T23:36:32.312Z",
       "screenshotUrl": "/section-vault/treg-to-pricing.jpg",
       "dimensions": {
         "width": 1104,
@@ -9099,6 +9099,123 @@
       ]
     },
     {
+      "id": "sec-itsasidejob-com-navbar",
+      "siteUrl": "https://www.itsasidejob.com",
+      "pageUrl": "https://www.itsasidejob.com/",
+      "hostname": "itsasidejob.com",
+      "siteTitle": "Sidejob | Creative Production Agency in Oslo",
+      "kind": "navbar",
+      "capturedAt": "2026-11-29T23:36:23.507Z",
+      "screenshotUrl": "/section-vault/itsasidejob-com-navbar.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 62
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffd83d",
+        "ink": "#11110f",
+        "accent": "#11110f",
+        "borderColor": "#11110f",
+        "width": 1440,
+        "height": 62,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "3.6px",
+        "headlineFont": "KH Teka",
+        "headlineSize": "16px",
+        "headlineTracking": "-1.12px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "sidejob",
+          "About,",
+          "Services,",
+          "Work,"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "",
+      "vision": {
+        "archetype": "Minimal Hairline Top Navigation Bar (62px)",
+        "summary": "Live-rendered navbar from itsasidejob.com combining airy neutral stone/white surfaces (#ffd83d) with disciplined KH Teka hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×62px, padding 0px 0px) using centered single-rail composition on a crisp editorial light #ffd83d canvas.",
+        "microDetails": [
+          "Display typography set in KH Teka at 16px (tracking -1.12px) paired with #11110f primary ink.",
+          "Zero-clutter structural framing with 3.6px radii and subtle #11110f hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Minimal Hairline Top Navigation Bar (62px) inspired by itsasidejob.com's navbar architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #ffd83d with #11110f ink. Set the primary heading in KH Teka (16px, letter-spacing -1.12px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #11110f strictly for the primary focal action.",
+        "visualCraftScore": 92,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "modern-saas"
+      ]
+    },
+    {
+      "id": "sec-itsasidejob-com-hero",
+      "siteUrl": "https://www.itsasidejob.com",
+      "pageUrl": "https://www.itsasidejob.com/",
+      "hostname": "itsasidejob.com",
+      "siteTitle": "Sidejob | Creative Production Agency in Oslo",
+      "kind": "hero",
+      "capturedAt": "2026-11-29T23:36:23.882Z",
+      "screenshotUrl": "/section-vault/itsasidejob-com-hero.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 9329
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#11110f",
+        "accent": "#ffd83d",
+        "borderColor": "#11110f",
+        "width": 1440,
+        "height": 9329,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "3.6px",
+        "headlineFont": "KH Teka",
+        "headlineSize": "288px",
+        "headlineTracking": "-20.16px",
+        "backdropFilter": "none",
+        "childCardCount": 4,
+        "ctaTexts": [
+          "sidejob",
+          "About,",
+          "Services,",
+          "Work,"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<div>\n    <div data-layout=\"grid cols-12 gap-normal\">\n        <span>about</span>\n    </div>\n  <div data-layout=\"grid cols-12 gap-normal\">\n    <div data-layout=\"flex\">\n      <h2 data-type=\"KH Teka 33px/-1.3248px\">services</h2>\n    </div>\n    <div data-layout=\"flex column\">\n        <span>film</span>\n        <span>campaigns</span>\n        <span>photography</span>\n        <span>producing</span>\n        <span>strategy</span>\n        <span>casting</span>\n    </div>\n  </div>\n    <div data-layout=\"grid cols-12 gap-normal\">\n      <div data-layout=\"flex\">\n        <h2 data-type=\"KH Teka 33px/-1.3248px\">work</h2>\n      </div>\n    </div>\n  <div>\n    <div data-layout=\"grid cols-12 gap-normal\">\n      <div data-layout=\"flex\">\n        <h2 data-type=\"KH Teka 33px/-1.3248px\">process</h2>\n      </div>\n    </div>\n    <div data-layout=\"grid cols-12 gap-normal\">\n        <span>1</span>\n      <div data-layout=\"flex column gap-14.4px\">\n        <span>Start with the job</span>\n      </div>\n    </div>\n    <div data-layout=\"grid cols-12 gap-normal\">\n        <span>2</span>\n      <div data-layout=\"flex column gap-14.4px\">\n        <span>Build the crew</span>\n      </div>\n    </div>\n    <div data-layout=\"grid cols-12 gap-normal\">\n        <span>3</span>\n      <div data-layout=\"flex column gap-14.4px\">\n        <span>Own the production</span>\n      </div>\n    </div>\n  </div>\n    <div data-layout=\"grid cols-12 gap-normal\">\n      <div data-layout=\"flex column gap-10.8px\">\n        <span>Unlimited team</span>\n        <span>build the right crew around each project, bringing together independent creatives.</span>\n      </div>\n    </div>\n  <div data-layout=\"flex\">\n    <div data-layout=\"flex column\">\n      <img width=\"1440\" height=\"1080\" alt=\"visual-asset\" />\n    </div>\n  </div>\n    <div data-layout=\"grid cols-12 gap-normal\">\n        <a>sidejob</a>\n        <span>© 2026 sidejob</span>\n    </div>\n</div>",
+      "vision": {
+        "archetype": "Asymmetric Split Editorial Hero (4-column)",
+        "summary": "Live-rendered hero from itsasidejob.com combining airy neutral stone/white surfaces (#ffffff) with disciplined KH Teka hierarchy and 4 structured sub-modules.",
+        "layoutMechanics": "BLOCK container (1440×9329px, padding 0px 0px) using 4-column composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in KH Teka at 288px (tracking -20.16px) paired with #11110f primary ink.",
+          "Zero-clutter structural framing with 3.6px radii and subtle #11110f hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Asymmetric Split Editorial Hero (4-column) inspired by itsasidejob.com's hero architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #ffffff with #11110f ink. Set the primary heading in KH Teka (288px, letter-spacing -20.16px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #ffd83d strictly for the primary focal action.",
+        "visualCraftScore": 92,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents",
+        "productivity"
+      ]
+    },
+    {
       "id": "sec-zed-dev-bento-features",
       "siteUrl": "https://zed.dev",
       "pageUrl": "https://zed.dev/",
@@ -9838,7 +9955,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "navbar",
-      "capturedAt": "2026-11-22T04:25:22.338Z",
+      "capturedAt": "2026-11-29T23:36:29.669Z",
       "screenshotUrl": "/section-vault/treg-to-navbar.jpg",
       "dimensions": {
         "width": 1440,
@@ -9896,7 +10013,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "cta-footer",
-      "capturedAt": "2026-11-22T04:25:22.991Z",
+      "capturedAt": "2026-11-29T23:36:30.515Z",
       "screenshotUrl": "/section-vault/treg-to-cta-footer.jpg",
       "dimensions": {
         "width": 1440,
