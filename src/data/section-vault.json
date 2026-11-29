@@ -1,13 +1,13 @@
 {
-  "lastVisualScanAt": "2026-11-28T23:12:42.385Z",
+  "lastVisualScanAt": "2026-11-29T04:54:29.550Z",
   "visionEngine": "playwright-computed-geometry (set GEMINI_API_KEY for Gemini 4 Hydrogen Vision)",
-  "totalSections": 206,
+  "totalSections": 218,
   "countsByKind": {
-    "pricing": 36,
-    "bento-features": 22,
-    "hero": 56,
-    "cta-footer": 47,
-    "navbar": 45
+    "pricing": 37,
+    "bento-features": 24,
+    "hero": 59,
+    "cta-footer": 50,
+    "navbar": 48
   },
   "sections": [
     {
@@ -2412,6 +2412,143 @@
       },
       "tags": [
         "docs",
+        "productivity"
+      ]
+    },
+    {
+      "id": "sec-halaska-com-hero",
+      "siteUrl": "https://halaska.com",
+      "pageUrl": "https://halaska.com/",
+      "hostname": "halaska.com",
+      "siteTitle": "Halaska / Design studio for funded tech teams",
+      "kind": "hero",
+      "capturedAt": "2026-11-29T04:54:19.055Z",
+      "screenshotUrl": "/section-vault/halaska-com-hero.jpg",
+      "dimensions": {
+        "width": 1160,
+        "height": 406
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#000000",
+        "accent": "#f2f2f2",
+        "borderColor": "#000000",
+        "width": 1160,
+        "height": 406,
+        "layoutMode": "flex",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "96px 0px",
+        "maxWidth": "1160px",
+        "radiusSample": "999px",
+        "headlineFont": "Geist",
+        "headlineSize": "16px",
+        "headlineTracking": "-0.176px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Get started",
+          "See our workSee our work"
+        ],
+        "activeAnimations": [
+          {
+            "name": "page-enter",
+            "duration": 700,
+            "easing": "linear"
+          },
+          {
+            "name": "text-reveal-failsafe",
+            "duration": 200,
+            "easing": "linear"
+          },
+          {
+            "name": "text-reveal-failsafe",
+            "duration": 200,
+            "easing": "linear"
+          }
+        ]
+      },
+      "cleanDom": "<section data-layout=\"flex column\">\n    <h1 data-type=\"Suisse Intl Display 56px/-2.352px\">\n      <div>Your senior</div>\n      <div>design function</div>\n    </h1>\n  <p>\n    <div>We partner with funded tech teams to create stand-out brands,</div>\n    <div>high-converting websites and revenue-driving products.</div>\n  </p>\n  <div data-layout=\"flex gap-8px\">\n    <a data-layout=\"flex\" data-cta=\"ghost r:999px\">\n      <span data-layout=\"flex\">\n        <span>Get started</span>\n      </span>\n    </a>\n  </div>\n</section>",
+      "vision": {
+        "archetype": "High-Contrast Centered Display Hero",
+        "summary": "Live-rendered hero from halaska.com combining airy neutral stone/white surfaces (#ffffff) with disciplined Geist hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "FLEX container (1160×406px, padding 96px 0px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in Geist at 16px (tracking -0.176px) paired with #000000 primary ink.",
+          "Zero-clutter structural framing with 999px radii and subtle #000000 hairlines.",
+          "GPU-friendly motion choreography (3 live WAAPI timelines, primary easing linear)."
+        ],
+        "agentRecreationPrompt": "Build a High-Contrast Centered Display Hero inspired by halaska.com's hero architecture: use a flex wrapper (max-width 1160px, padding 96px 0px, gap normal) on background #ffffff with #000000 ink. Set the primary heading in Geist (16px, letter-spacing -0.176px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #f2f2f2 strictly for the primary focal action.",
+        "visualCraftScore": 95,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "fintech-saas",
+        "productivity"
+      ]
+    },
+    {
+      "id": "sec-halaska-com-cta-footer",
+      "siteUrl": "https://halaska.com",
+      "pageUrl": "https://halaska.com/",
+      "hostname": "halaska.com",
+      "siteTitle": "Halaska / Design studio for funded tech teams",
+      "kind": "cta-footer",
+      "capturedAt": "2026-11-29T04:54:19.827Z",
+      "screenshotUrl": "/section-vault/halaska-com-cta-footer.jpg",
+      "dimensions": {
+        "width": 1160,
+        "height": 544
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#6f6f6f",
+        "accent": "#6f6f6f",
+        "borderColor": "#000000",
+        "width": 1160,
+        "height": 544,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "40px 0px",
+        "maxWidth": "1160px",
+        "radiusSample": "999px",
+        "headlineFont": "Geist",
+        "headlineSize": "14px",
+        "headlineTracking": "-0.084px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Work",
+          "Services",
+          "Studio",
+          "Notes"
+        ],
+        "activeAnimations": [
+          {
+            "name": "page-enter",
+            "duration": 700,
+            "easing": "linear"
+          }
+        ]
+      },
+      "cleanDom": "<footer>\n  <div data-layout=\"grid cols-6 gap-32px\">\n    <nav>\n      <h2 data-type=\"Geist 14px/-0.084px\">Halaska</h2>\n    </nav>\n    <nav>\n      <h2 data-type=\"Geist 14px/-0.084px\">Contact</h2>\n      <p>Halaska is a senior design studio for funded tech teams.</p>\n    </nav>\n    <nav>\n      <h2 data-type=\"Geist 14px/-0.084px\">Follow</h2>\n    </nav>\n  </div>\n  <a>\n    <canvas width=\"1160\" height=\"182\" alt=\"visual-asset\" />\n  </a>\n  <div data-layout=\"flex gap-8px\">\n    <span>© Halaska Studio Limited</span>\n    <div data-layout=\"flex gap-16px\">\n      <nav data-layout=\"flex\">\n        <a data-cta=\"bg:#ffffff r:999px\">Human</a>\n        <a data-cta=\"ghost r:999px\">Machine</a>\n      </nav>\n      <a data-layout=\"flex gap-4px\">Privacy</a>\n      <span data-layout=\"flex\">\n        <button data-layout=\"flex gap-4px\">Cookies</button>\n      </span>\n    </div>\n  </div>\n</footer>",
+      "vision": {
+        "archetype": "Architectural Conversion Band & Multi-Column Sitemap Footer",
+        "summary": "Live-rendered cta-footer from halaska.com combining airy neutral stone/white surfaces (#ffffff) with disciplined Geist hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1160×544px, padding 40px 0px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in Geist at 14px (tracking -0.084px) paired with #6f6f6f primary ink.",
+          "Zero-clutter structural framing with 999px radii and subtle #000000 hairlines.",
+          "GPU-friendly motion choreography (1 live WAAPI timelines, primary easing linear)."
+        ],
+        "agentRecreationPrompt": "Build a Architectural Conversion Band & Multi-Column Sitemap Footer inspired by halaska.com's cta-footer architecture: use a block wrapper (max-width 1160px, padding 40px 0px, gap normal) on background #ffffff with #6f6f6f ink. Set the primary heading in Geist (14px, letter-spacing -0.084px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #6f6f6f strictly for the primary focal action.",
+        "visualCraftScore": 95,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
         "productivity"
       ]
     },
@@ -4852,6 +4989,167 @@
       "tags": [
         "fintech-saas",
         "productivity"
+      ]
+    },
+    {
+      "id": "sec-halaska-com-pricing",
+      "siteUrl": "https://halaska.com",
+      "pageUrl": "https://halaska.com/",
+      "hostname": "halaska.com",
+      "siteTitle": "Halaska / Design studio for funded tech teams",
+      "kind": "pricing",
+      "capturedAt": "2026-11-29T04:54:19.364Z",
+      "screenshotUrl": "/section-vault/halaska-com-pricing.jpg",
+      "dimensions": {
+        "width": 1160,
+        "height": 1310
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#000000",
+        "accent": "#000000",
+        "borderColor": "#f0f0f0",
+        "width": 1160,
+        "height": 1310,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1160px",
+        "radiusSample": "14px",
+        "headlineFont": "Geist",
+        "headlineSize": "18px",
+        "headlineTracking": "-0.288px",
+        "backdropFilter": "none",
+        "childCardCount": 2,
+        "ctaTexts": [],
+        "activeAnimations": []
+      },
+      "cleanDom": "<article>\n  <a>\n      <video width=\"1160\" height=\"870\" alt=\"visual-asset\" />\n  </a>\n  <div data-layout=\"grid cols-2 gap-8px\">\n    <a>\n        <img width=\"576\" height=\"432\" alt=\"visual-asset\" />\n    </a>\n    <a>\n        <img width=\"576\" height=\"432\" alt=\"visual-asset\" />\n    </a>\n  </div>\n</article>",
+      "vision": {
+        "archetype": "Structured Usage & Plan Comparison Grid",
+        "summary": "Live-rendered pricing from halaska.com combining airy neutral stone/white surfaces (#ffffff) with disciplined Geist hierarchy and 2 structured sub-modules.",
+        "layoutMechanics": "BLOCK container (1160×1310px, padding 0px 0px) using 2-column split composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in Geist at 18px (tracking -0.288px) paired with #000000 primary ink.",
+          "Zero-clutter structural framing with 14px radii and subtle #f0f0f0 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Structured Usage & Plan Comparison Grid inspired by halaska.com's pricing architecture: use a block wrapper (max-width 1160px, padding 0px 0px, gap normal) on background #ffffff with #000000 ink. Set the primary heading in Geist (18px, letter-spacing -0.288px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #000000 strictly for the primary focal action.",
+        "visualCraftScore": 94,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "productivity"
+      ]
+    },
+    {
+      "id": "sec-halaska-com-bento-features",
+      "siteUrl": "https://halaska.com",
+      "pageUrl": "https://halaska.com/",
+      "hostname": "halaska.com",
+      "siteTitle": "Halaska / Design studio for funded tech teams",
+      "kind": "bento-features",
+      "capturedAt": "2026-11-29T04:54:19.602Z",
+      "screenshotUrl": "/section-vault/halaska-com-bento-features.jpg",
+      "dimensions": {
+        "width": 1160,
+        "height": 1310
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#000000",
+        "accent": "#000000",
+        "borderColor": "#d9d9d9",
+        "width": 1160,
+        "height": 1310,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1160px",
+        "radiusSample": "14px",
+        "headlineFont": "Geist",
+        "headlineSize": "18px",
+        "headlineTracking": "-0.288px",
+        "backdropFilter": "none",
+        "childCardCount": 2,
+        "ctaTexts": [],
+        "activeAnimations": []
+      },
+      "cleanDom": "<article>\n  <a>\n      <video width=\"1160\" height=\"870\" alt=\"visual-asset\" />\n  </a>\n  <div data-layout=\"grid cols-2 gap-8px\">\n    <a>\n        <img width=\"576\" height=\"432\" alt=\"visual-asset\" />\n    </a>\n    <a>\n        <img width=\"576\" height=\"432\" alt=\"visual-asset\" />\n    </a>\n  </div>\n</article>",
+      "vision": {
+        "archetype": "Editorial Feature Showcase Split",
+        "summary": "Live-rendered bento-features from halaska.com combining airy neutral stone/white surfaces (#ffffff) with disciplined Geist hierarchy and 2 structured sub-modules.",
+        "layoutMechanics": "BLOCK container (1160×1310px, padding 0px 0px) using 2-column split composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in Geist at 18px (tracking -0.288px) paired with #000000 primary ink.",
+          "Zero-clutter structural framing with 14px radii and subtle #d9d9d9 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Editorial Feature Showcase Split inspired by halaska.com's bento-features architecture: use a block wrapper (max-width 1160px, padding 0px 0px, gap normal) on background #ffffff with #000000 ink. Set the primary heading in Geist (18px, letter-spacing -0.288px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #000000 strictly for the primary focal action.",
+        "visualCraftScore": 94,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "productivity"
+      ]
+    },
+    {
+      "id": "sec-longitudedesign-com-bento-features",
+      "siteUrl": "https://longitudedesign.com",
+      "pageUrl": "https://longitudedesign.com/",
+      "hostname": "longitudedesign.com",
+      "siteTitle": "Longitude | Hospitality Branding Agency for Hotels & Resorts",
+      "kind": "bento-features",
+      "capturedAt": "2026-11-29T04:54:28.658Z",
+      "screenshotUrl": "/section-vault/longitudedesign-com-bento-features.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 829
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#000000",
+        "ink": "#ffffff",
+        "accent": "#ffffff",
+        "borderColor": "#ffffff",
+        "width": 1440,
+        "height": 829,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "96px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "12px",
+        "headlineFont": "acumin-pro",
+        "headlineSize": "48px",
+        "headlineTracking": "-0.5px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "See All"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<div>\n    <div data-layout=\"flex\">\n      <h2 data-type=\"acumin-pro 48px/-0.5px\">Insights</h2>\n        <a data-layout=\"inline-flex\">See All</a>\n    </div>\n</div>",
+      "vision": {
+        "archetype": "Editorial Feature Showcase Split",
+        "summary": "Live-rendered bento-features from longitudedesign.com combining high-contrast obsidian surfaces (#000000) with disciplined acumin-pro hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×829px, padding 96px 0px) using centered single-rail composition on a deep low-glare dark #000000 canvas.",
+        "microDetails": [
+          "Display typography set in acumin-pro at 48px (tracking -0.5px) paired with #ffffff primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle #ffffff hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Editorial Feature Showcase Split inspired by longitudedesign.com's bento-features architecture: use a block wrapper (max-width 1440px, padding 96px 0px, gap normal) on background #000000 with #ffffff ink. Set the primary heading in acumin-pro (48px, letter-spacing -0.5px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #ffffff strictly for the primary focal action.",
+        "visualCraftScore": 94,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "devtools"
       ]
     },
     {
@@ -8237,6 +8535,340 @@
       },
       "tags": [
         "ai-agents",
+        "devtools"
+      ]
+    },
+    {
+      "id": "sec-halaska-com-navbar",
+      "siteUrl": "https://halaska.com",
+      "pageUrl": "https://halaska.com/",
+      "hostname": "halaska.com",
+      "siteTitle": "Halaska / Design studio for funded tech teams",
+      "kind": "navbar",
+      "capturedAt": "2026-11-29T04:54:18.834Z",
+      "screenshotUrl": "/section-vault/halaska-com-navbar.jpg",
+      "dimensions": {
+        "width": 1376,
+        "height": 68
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#000000",
+        "accent": "#000000",
+        "borderColor": "#000000",
+        "width": 1376,
+        "height": 68,
+        "layoutMode": "grid",
+        "gridColumns": "3 tracks",
+        "gap": "16px",
+        "padding": "16px 0px",
+        "maxWidth": "1376px",
+        "radiusSample": "16px",
+        "headlineFont": "Geist",
+        "headlineSize": "16px",
+        "headlineTracking": "-0.176px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Work",
+          "Services",
+          "Studio",
+          "Get started"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<header data-layout=\"grid cols-3 gap-16px\">\n  <a data-layout=\"flex\">\n    <img width=\"20\" height=\"20\" alt=\"Halaska\" />\n  </a>\n</header>",
+      "vision": {
+        "archetype": "Minimal Hairline Top Navigation Bar (68px)",
+        "summary": "Live-rendered navbar from halaska.com combining airy neutral stone/white surfaces (#ffffff) with disciplined Geist hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "GRID container (1376×68px, padding 16px 0px, gap 16px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in Geist at 16px (tracking -0.176px) paired with #000000 primary ink.",
+          "Zero-clutter structural framing with 16px radii and subtle #000000 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Minimal Hairline Top Navigation Bar (68px) inspired by halaska.com's navbar architecture: use a grid wrapper (max-width 1376px, padding 16px 0px, gap 16px) on background #ffffff with #000000 ink. Set the primary heading in Geist (16px, letter-spacing -0.176px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #000000 strictly for the primary focal action.",
+        "visualCraftScore": 92,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "productivity"
+      ]
+    },
+    {
+      "id": "sec-buildcover-com-navbar",
+      "siteUrl": "https://buildcover.com",
+      "pageUrl": "https://buildcover.com/",
+      "hostname": "buildcover.com",
+      "siteTitle": "Cover",
+      "kind": "navbar",
+      "capturedAt": "2026-11-29T04:54:28.204Z",
+      "screenshotUrl": "/section-vault/buildcover-com-navbar.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 92
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#202020",
+        "accent": "#7f7f76",
+        "borderColor": "#202020",
+        "width": 1440,
+        "height": 92,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "25px 35px",
+        "maxWidth": "1440px",
+        "radiusSample": "10px",
+        "headlineFont": "ABC Diatype",
+        "headlineSize": "14px",
+        "headlineTracking": "-0.32px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Explore Features",
+          "Our Process"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "",
+      "vision": {
+        "archetype": "Minimal Hairline Top Navigation Bar (92px)",
+        "summary": "Live-rendered navbar from buildcover.com combining airy neutral stone/white surfaces (#ffffff) with disciplined ABC Diatype hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×92px, padding 25px 35px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in ABC Diatype at 14px (tracking -0.32px) paired with #202020 primary ink.",
+          "Zero-clutter structural framing with 10px radii and subtle #202020 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Minimal Hairline Top Navigation Bar (92px) inspired by buildcover.com's navbar architecture: use a block wrapper (max-width 1440px, padding 25px 35px, gap normal) on background #ffffff with #202020 ink. Set the primary heading in ABC Diatype (14px, letter-spacing -0.32px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #7f7f76 strictly for the primary focal action.",
+        "visualCraftScore": 92,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "modern-saas"
+      ]
+    },
+    {
+      "id": "sec-buildcover-com-hero",
+      "siteUrl": "https://buildcover.com",
+      "pageUrl": "https://buildcover.com/",
+      "hostname": "buildcover.com",
+      "siteTitle": "Cover",
+      "kind": "hero",
+      "capturedAt": "2026-11-29T04:54:28.455Z",
+      "screenshotUrl": "/section-vault/buildcover-com-hero.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 117
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#bfc0bc",
+        "accent": "#bfc0bc",
+        "borderColor": "#202020",
+        "width": 1440,
+        "height": 117,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 35px",
+        "maxWidth": "1440px",
+        "radiusSample": "12px",
+        "headlineFont": "ABC Diatype",
+        "headlineSize": "16px",
+        "headlineTracking": "-0.32px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [],
+        "activeAnimations": []
+      },
+      "cleanDom": "<section>\n    <div data-layout=\"flex\">\n      <h1 data-type=\"ABC Diatype 16px/-0.32px\">Featured in</h1>\n    </div>\n</section>",
+      "vision": {
+        "archetype": "High-Contrast Centered Display Hero",
+        "summary": "Live-rendered hero from buildcover.com combining airy neutral stone/white surfaces (#ffffff) with disciplined ABC Diatype hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×117px, padding 0px 35px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in ABC Diatype at 16px (tracking -0.32px) paired with #bfc0bc primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle #202020 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a High-Contrast Centered Display Hero inspired by buildcover.com's hero architecture: use a block wrapper (max-width 1440px, padding 0px 35px, gap normal) on background #ffffff with #bfc0bc ink. Set the primary heading in ABC Diatype (16px, letter-spacing -0.32px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #bfc0bc strictly for the primary focal action.",
+        "visualCraftScore": 92,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "modern-saas"
+      ]
+    },
+    {
+      "id": "sec-longitudedesign-com-navbar",
+      "siteUrl": "https://longitudedesign.com",
+      "pageUrl": "https://longitudedesign.com/",
+      "hostname": "longitudedesign.com",
+      "siteTitle": "Longitude | Hospitality Branding Agency for Hotels & Resorts",
+      "kind": "navbar",
+      "capturedAt": "2026-11-29T04:54:28.152Z",
+      "screenshotUrl": "/section-vault/longitudedesign-com-navbar.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 72
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#000000",
+        "ink": "#ffffff",
+        "accent": "#ffffff",
+        "borderColor": "#ffffff",
+        "width": 1440,
+        "height": 72,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "32px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "12px",
+        "headlineFont": "acumin-pro",
+        "headlineSize": "20px",
+        "headlineTracking": "-0.5px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Longitude°",
+          "Menu"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<header>\n  <div data-layout=\"flex\">\n    <div data-layout=\"flex gap-32px\">\n      <button>Menu</button>\n    </div>\n  </div>\n</header>",
+      "vision": {
+        "archetype": "Minimal Hairline Top Navigation Bar (72px)",
+        "summary": "Live-rendered navbar from longitudedesign.com combining high-contrast obsidian surfaces (#000000) with disciplined acumin-pro hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×72px, padding 32px 0px) using centered single-rail composition on a deep low-glare dark #000000 canvas.",
+        "microDetails": [
+          "Display typography set in acumin-pro at 20px (tracking -0.5px) paired with #ffffff primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle #ffffff hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Minimal Hairline Top Navigation Bar (72px) inspired by longitudedesign.com's navbar architecture: use a block wrapper (max-width 1440px, padding 32px 0px, gap normal) on background #000000 with #ffffff ink. Set the primary heading in acumin-pro (20px, letter-spacing -0.5px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #ffffff strictly for the primary focal action.",
+        "visualCraftScore": 92,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "devtools"
+      ]
+    },
+    {
+      "id": "sec-longitudedesign-com-hero",
+      "siteUrl": "https://longitudedesign.com",
+      "pageUrl": "https://longitudedesign.com/",
+      "hostname": "longitudedesign.com",
+      "siteTitle": "Longitude | Hospitality Branding Agency for Hotels & Resorts",
+      "kind": "hero",
+      "capturedAt": "2026-11-29T04:54:28.362Z",
+      "screenshotUrl": "/section-vault/longitudedesign-com-hero.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#000000",
+        "ink": "#ffffff",
+        "accent": "#ffffff",
+        "borderColor": "#ffffff",
+        "width": 1440,
+        "height": 900,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "9999px",
+        "headlineFont": "acumin-pro",
+        "headlineSize": "96px",
+        "headlineTracking": "-4.8px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [],
+        "activeAnimations": []
+      },
+      "cleanDom": "<div>\n  <div data-layout=\"flex\">\n      <div>\n        <img width=\"1152\" height=\"648\" alt=\"Story Image\" />\n        <img width=\"1152\" height=\"648\" alt=\"Story Image\" />\n        <img width=\"1152\" height=\"648\" alt=\"Story Image\" />\n        <img width=\"1152\" height=\"648\" alt=\"Story Image\" />\n        <img width=\"1152\" height=\"648\" alt=\"Story Image\" />\n      </div>\n  </div>\n    <h1 data-type=\"acumin-pro 96px/-4.8px\">Award-winning, partner-led hospitality branding & design agency</h1>\n</div>",
+      "vision": {
+        "archetype": "High-Contrast Centered Display Hero",
+        "summary": "Live-rendered hero from longitudedesign.com combining high-contrast obsidian surfaces (#000000) with disciplined acumin-pro hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×900px, padding 0px 0px) using centered single-rail composition on a deep low-glare dark #000000 canvas.",
+        "microDetails": [
+          "Display typography set in acumin-pro at 96px (tracking -4.8px) paired with #ffffff primary ink.",
+          "Zero-clutter structural framing with 9999px radii and subtle #ffffff hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a High-Contrast Centered Display Hero inspired by longitudedesign.com's hero architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #000000 with #ffffff ink. Set the primary heading in acumin-pro (96px, letter-spacing -4.8px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #ffffff strictly for the primary focal action.",
+        "visualCraftScore": 92,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "devtools"
+      ]
+    },
+    {
+      "id": "sec-longitudedesign-com-cta-footer",
+      "siteUrl": "https://longitudedesign.com",
+      "pageUrl": "https://longitudedesign.com/",
+      "hostname": "longitudedesign.com",
+      "siteTitle": "Longitude | Hospitality Branding Agency for Hotels & Resorts",
+      "kind": "cta-footer",
+      "capturedAt": "2026-11-29T04:54:28.939Z",
+      "screenshotUrl": "/section-vault/longitudedesign-com-cta-footer.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 493
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#000000",
+        "ink": "#ffffff",
+        "accent": "#ffffff",
+        "borderColor": "#ffffff",
+        "width": 1440,
+        "height": 493,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "96px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "12px",
+        "headlineFont": "acumin-pro",
+        "headlineSize": "24px",
+        "headlineTracking": "-0.5px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "info@longitudedesign.com",
+          "417.986.2336",
+          "Privacy Policy",
+          "Future Hospitality"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<footer>\n    <div data-layout=\"flex\">\n      <div>\n        2733 E Battlefield St #609 Springfield, MO 65804 © 2026 Longitude, LLC All Rights Reserved\n        <a>info@longitudedesign.com</a>\n        <a>417.986.2336</a>\n      </div>\n      <div>\n        Lat. 37.139560 Long. -93.237640 Get Our Book: Follow Us\n        <a>Future Hospitality</a>\n      </div>\n    </div>\n</footer>",
+      "vision": {
+        "archetype": "Architectural Conversion Band & Multi-Column Sitemap Footer",
+        "summary": "Live-rendered cta-footer from longitudedesign.com combining high-contrast obsidian surfaces (#000000) with disciplined acumin-pro hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×493px, padding 96px 0px) using centered single-rail composition on a deep low-glare dark #000000 canvas.",
+        "microDetails": [
+          "Display typography set in acumin-pro at 24px (tracking -0.5px) paired with #ffffff primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle #ffffff hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Architectural Conversion Band & Multi-Column Sitemap Footer inspired by longitudedesign.com's cta-footer architecture: use a block wrapper (max-width 1440px, padding 96px 0px, gap normal) on background #000000 with #ffffff ink. Set the primary heading in acumin-pro (24px, letter-spacing -0.5px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #ffffff strictly for the primary focal action.",
+        "visualCraftScore": 92,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
         "devtools"
       ]
     },
@@ -12785,6 +13417,64 @@
           "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
         ],
         "agentRecreationPrompt": "Build a High-Contrast Centered Display Hero inspired by bentogrids.com's hero architecture: use a flex wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #ffffff with #ffffff ink. Set the primary heading in Inter (16px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #ffffff strictly for the primary focal action.",
+        "visualCraftScore": 89,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "modern-saas"
+      ]
+    },
+    {
+      "id": "sec-buildcover-com-cta-footer",
+      "siteUrl": "https://buildcover.com",
+      "pageUrl": "https://buildcover.com/",
+      "hostname": "buildcover.com",
+      "siteTitle": "Cover",
+      "kind": "cta-footer",
+      "capturedAt": "2026-11-29T04:54:28.707Z",
+      "screenshotUrl": "/section-vault/buildcover-com-cta-footer.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 680
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#292829",
+        "ink": "#ffffff",
+        "accent": "#ffffff",
+        "borderColor": "#7e7e7e",
+        "width": 1440,
+        "height": 680,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "200px 35px",
+        "maxWidth": "1440px",
+        "radiusSample": "12px",
+        "headlineFont": "ABC Diatype",
+        "headlineSize": "14px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Instagram",
+          "X (Twitter)",
+          "Explore Features",
+          "Our Process"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "",
+      "vision": {
+        "archetype": "Architectural Conversion Band & Multi-Column Sitemap Footer",
+        "summary": "Live-rendered cta-footer from buildcover.com combining high-contrast obsidian surfaces (#292829) with disciplined ABC Diatype hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×680px, padding 200px 35px) using centered single-rail composition on a deep low-glare dark #292829 canvas.",
+        "microDetails": [
+          "Display typography set in ABC Diatype at 14px (tracking normal) paired with #ffffff primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle #7e7e7e hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Architectural Conversion Band & Multi-Column Sitemap Footer inspired by buildcover.com's cta-footer architecture: use a block wrapper (max-width 1440px, padding 200px 35px, gap normal) on background #292829 with #ffffff ink. Set the primary heading in ABC Diatype (14px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #ffffff strictly for the primary focal action.",
         "visualCraftScore": 89,
         "analysisEngine": "playwright-computed-geometry"
       },
