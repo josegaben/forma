@@ -1,13 +1,13 @@
 {
-  "lastVisualScanAt": "2026-11-29T04:54:29.550Z",
+  "lastVisualScanAt": "2026-11-29T14:51:40.339Z",
   "visionEngine": "playwright-computed-geometry (set GEMINI_API_KEY for Gemini 4 Hydrogen Vision)",
-  "totalSections": 218,
+  "totalSections": 224,
   "countsByKind": {
-    "pricing": 37,
-    "bento-features": 24,
-    "hero": 59,
-    "cta-footer": 50,
-    "navbar": 48
+    "pricing": 38,
+    "bento-features": 25,
+    "hero": 61,
+    "cta-footer": 51,
+    "navbar": 49
   },
   "sections": [
     {
@@ -2550,6 +2550,88 @@
       },
       "tags": [
         "productivity"
+      ]
+    },
+    {
+      "id": "sec-workos-com-hero",
+      "siteUrl": "https://workos.com",
+      "pageUrl": "https://workos.com/",
+      "hostname": "workos.com",
+      "siteTitle": "WorkOS — Your app, Enterprise Ready.",
+      "kind": "hero",
+      "capturedAt": "2026-11-29T14:51:39.444Z",
+      "screenshotUrl": "/section-vault/workos-com-hero.jpg",
+      "dimensions": {
+        "width": 1200,
+        "height": 444
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#29363d",
+        "accent": "#6363f1",
+        "borderColor": "#00a255",
+        "width": 1200,
+        "height": 444,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1200px",
+        "radiusSample": "100px",
+        "headlineFont": "Untitled Sans",
+        "headlineSize": "80px",
+        "headlineTracking": "-5.6px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Get started",
+          "Talk to an expert"
+        ],
+        "activeAnimations": [
+          {
+            "name": "transition",
+            "duration": 800,
+            "easing": "linear(0 0%, 0.0063 1.2658227848101267%, 0.0234 2.5316455696202533%, 0.0488 3.79746835443038%, 0.0805 5.063291139240507%, 0.1168 6.329113924050633%, 0.1562 7.594936708860759%, 0.1977 8.860759493670885%, 0.2404 10.126582278481012%, 0.2833 11.392405063291138%, 0.3261 12.658227848101264%, 0.3681 13.92405063291139%, 0.409 15.189873417721516%, 0.4487 16.455696202531644%, 0.4867 17.72151898734177%, 0.5231 18.987341772151897%, 0.5577 20.253164556962023%, 0.5904 21.51898734177215%, 0.6214 22.784810126582276%, 0.6504 24.050632911392402%, 0.6777 25.316455696202528%, 0.7032 26.582278481012654%, 0.727 27.84810126582278%, 0.7492 29.113924050632907%, 0.7698 30.379746835443033%, 0.7889 31.64556962025316%, 0.8066 32.91139240506329%, 0.8229 34.177215189873415%, 0.838 35.44303797468354%, 0.852 36.70886075949367%, 0.8648 37.974683544303794%, 0.8766 39.24050632911392%, 0.8874 40.506329113924046%, 0.8974 41.77215189873417%, 0.9065 43.0379746835443%, 0.9148 44.303797468354425%, 0.9225 45.56962025316455%, 0.9295 46.83544303797468%, 0.9359 48.101265822784804%, 0.9417 49.36708860759493%, 0.9471 50.632911392405056%, 0.952 51.89873417721518%, 0.9564 53.16455696202531%, 0.9604 54.430379746835435%, 0.9641 55.69620253164556%, 0.9675 56.96202531645569%, 0.9705 58.22784810126581%, 0.9733 59.49367088607594%, 0.9758 60.759493670886066%, 0.9781 62.02531645569619%, 0.9802 63.29113924050632%, 0.9821 64.55696202531645%, 0.9838 65.82278481012658%, 0.9853 67.0886075949367%, 0.9867 68.35443037974683%, 0.988 69.62025316455696%, 0.9892 70.88607594936708%, 0.9902 72.15189873417721%, 0.9912 73.41772151898734%, 0.992 74.68354430379746%, 0.9928 75.94936708860759%, 0.9935 77.21518987341771%, 0.9941 78.48101265822784%, 0.9947 79.74683544303797%, 0.9952 81.01265822784809%, 0.9957 82.27848101265822%, 0.9961 83.54430379746834%, 0.9965 84.81012658227847%, 0.9968 86.0759493670886%, 0.9971 87.34177215189872%, 0.9974 88.60759493670885%, 0.9977 89.87341772151898%, 0.9979 91.1392405063291%, 0.9981 92.40506329113923%, 0.9983 93.67088607594935%, 0.9985 94.93670886075948%, 0.9986 96.20253164556961%, 0.9988 97.46835443037973%, 0.9989 98.73417721518987%, 1 100%)"
+          },
+          {
+            "name": "transition",
+            "duration": 650,
+            "easing": "ease-out"
+          },
+          {
+            "name": "transition",
+            "duration": 650,
+            "easing": "ease-out"
+          },
+          {
+            "name": "transition",
+            "duration": 650,
+            "easing": "ease-out"
+          },
+          {
+            "name": "transition",
+            "duration": 650,
+            "easing": "ease-out"
+          }
+        ]
+      },
+      "cleanDom": "<div>\n  <div data-layout=\"flex column\">\n    <h1 data-type=\"Untitled Sans 80px/-5.6px\">\n      <span>Your app, ‍</span>\n      <span>Enterprise Ready.</span>\n    </h1>\n    <p>Start selling to enterprise customers with just a few lines of code. Implement features li</p>\n    <div data-layout=\"flex\">\n      <a role=\"button\" data-cta=\"bg:#6363f1 r:100px\">\n        <div>Get started</div>\n      </a>\n    </div>\n  </div>\n  <div data-layout=\"flex\">\n    <div data-layout=\"flex\">\n      <img width=\"530\" height=\"580\" alt=\"visual-asset\" />\n    </div>\n  </div>\n</div>",
+      "vision": {
+        "archetype": "High-Contrast Centered Display Hero",
+        "summary": "Live-rendered hero from workos.com combining airy neutral stone/white surfaces (#ffffff) with disciplined Untitled Sans hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1200×444px, padding 0px 0px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in Untitled Sans at 80px (tracking -5.6px) paired with #29363d primary ink.",
+          "Zero-clutter structural framing with 100px radii and subtle #00a255 hairlines.",
+          "GPU-friendly motion choreography (5 live WAAPI timelines, primary easing linear(0 0%, 0.0063 1.2658227848101267%, 0.0234 2.5316455696202533%, 0.0488 3.79746835443038%, 0.0805 5.063291139240507%, 0.1168 6.329113924050633%, 0.1562 7.594936708860759%, 0.1977 8.860759493670885%, 0.2404 10.126582278481012%, 0.2833 11.392405063291138%, 0.3261 12.658227848101264%, 0.3681 13.92405063291139%, 0.409 15.189873417721516%, 0.4487 16.455696202531644%, 0.4867 17.72151898734177%, 0.5231 18.987341772151897%, 0.5577 20.253164556962023%, 0.5904 21.51898734177215%, 0.6214 22.784810126582276%, 0.6504 24.050632911392402%, 0.6777 25.316455696202528%, 0.7032 26.582278481012654%, 0.727 27.84810126582278%, 0.7492 29.113924050632907%, 0.7698 30.379746835443033%, 0.7889 31.64556962025316%, 0.8066 32.91139240506329%, 0.8229 34.177215189873415%, 0.838 35.44303797468354%, 0.852 36.70886075949367%, 0.8648 37.974683544303794%, 0.8766 39.24050632911392%, 0.8874 40.506329113924046%, 0.8974 41.77215189873417%, 0.9065 43.0379746835443%, 0.9148 44.303797468354425%, 0.9225 45.56962025316455%, 0.9295 46.83544303797468%, 0.9359 48.101265822784804%, 0.9417 49.36708860759493%, 0.9471 50.632911392405056%, 0.952 51.89873417721518%, 0.9564 53.16455696202531%, 0.9604 54.430379746835435%, 0.9641 55.69620253164556%, 0.9675 56.96202531645569%, 0.9705 58.22784810126581%, 0.9733 59.49367088607594%, 0.9758 60.759493670886066%, 0.9781 62.02531645569619%, 0.9802 63.29113924050632%, 0.9821 64.55696202531645%, 0.9838 65.82278481012658%, 0.9853 67.0886075949367%, 0.9867 68.35443037974683%, 0.988 69.62025316455696%, 0.9892 70.88607594936708%, 0.9902 72.15189873417721%, 0.9912 73.41772151898734%, 0.992 74.68354430379746%, 0.9928 75.94936708860759%, 0.9935 77.21518987341771%, 0.9941 78.48101265822784%, 0.9947 79.74683544303797%, 0.9952 81.01265822784809%, 0.9957 82.27848101265822%, 0.9961 83.54430379746834%, 0.9965 84.81012658227847%, 0.9968 86.0759493670886%, 0.9971 87.34177215189872%, 0.9974 88.60759493670885%, 0.9977 89.87341772151898%, 0.9979 91.1392405063291%, 0.9981 92.40506329113923%, 0.9983 93.67088607594935%, 0.9985 94.93670886075948%, 0.9986 96.20253164556961%, 0.9988 97.46835443037973%, 0.9989 98.73417721518987%, 1 100%))."
+        ],
+        "agentRecreationPrompt": "Build a High-Contrast Centered Display Hero inspired by workos.com's hero architecture: use a block wrapper (max-width 1200px, padding 0px 0px, gap normal) on background #ffffff with #29363d ink. Set the primary heading in Untitled Sans (80px, letter-spacing -5.6px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #6363f1 strictly for the primary focal action.",
+        "visualCraftScore": 95,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "devtools"
       ]
     },
     {
@@ -5150,6 +5232,61 @@
       },
       "tags": [
         "devtools"
+      ]
+    },
+    {
+      "id": "sec-workos-com-pricing",
+      "siteUrl": "https://workos.com",
+      "pageUrl": "https://workos.com/",
+      "hostname": "workos.com",
+      "siteTitle": "WorkOS — Your app, Enterprise Ready.",
+      "kind": "pricing",
+      "capturedAt": "2026-11-29T14:51:39.768Z",
+      "screenshotUrl": "/section-vault/workos-com-pricing.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 1069
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#f9f9fb",
+        "ink": "#6363f1",
+        "accent": "#6363f1",
+        "borderColor": "#29363d",
+        "width": 1440,
+        "height": 1069,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "120px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "100px",
+        "headlineFont": "Untitled Sans",
+        "headlineSize": "28px",
+        "headlineTracking": "-1.4px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Add Single Sign-On to your app"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "",
+      "vision": {
+        "archetype": "Structured Usage & Plan Comparison Grid",
+        "summary": "Live-rendered pricing from workos.com combining airy neutral stone/white surfaces (#f9f9fb) with disciplined Untitled Sans hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×1069px, padding 120px 0px) using centered single-rail composition on a crisp editorial light #f9f9fb canvas.",
+        "microDetails": [
+          "Display typography set in Untitled Sans at 28px (tracking -1.4px) paired with #6363f1 primary ink.",
+          "Zero-clutter structural framing with 100px radii and subtle #29363d hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Structured Usage & Plan Comparison Grid inspired by workos.com's pricing architecture: use a block wrapper (max-width 1440px, padding 120px 0px, gap normal) on background #f9f9fb with #6363f1 ink. Set the primary heading in Untitled Sans (28px, letter-spacing -1.4px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #6363f1 strictly for the primary focal action.",
+        "visualCraftScore": 94,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "modern-saas"
       ]
     },
     {
@@ -8873,6 +9010,95 @@
       ]
     },
     {
+      "id": "sec-rauno-me-hero",
+      "siteUrl": "https://rauno.me",
+      "pageUrl": "https://rauno.me/",
+      "hostname": "rauno.me",
+      "siteTitle": "Rauno Freiberg",
+      "kind": "hero",
+      "capturedAt": "2026-11-29T14:51:38.867Z",
+      "screenshotUrl": "/section-vault/rauno-me-hero.jpg",
+      "dimensions": {
+        "width": 1200,
+        "height": 720
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ededed",
+        "ink": "#171717",
+        "accent": "#171717",
+        "borderColor": "#000000",
+        "width": 1200,
+        "height": 720,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1200px",
+        "radiusSample": "9999px",
+        "headlineFont": "X",
+        "headlineSize": "32px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Devouring DetailsDD",
+          "CraftCraft",
+          "History of Software Design",
+          "ProjectsProjects"
+        ],
+        "activeAnimations": [
+          {
+            "name": "index_fadeFrames__RAnv2",
+            "duration": 350,
+            "easing": "linear"
+          },
+          {
+            "name": "index_fadeFrames__RAnv2",
+            "duration": 350,
+            "easing": "linear"
+          },
+          {
+            "name": "index_fadeFrames__RAnv2",
+            "duration": 350,
+            "easing": "linear"
+          },
+          {
+            "name": "index_fadeFrames__RAnv2",
+            "duration": 350,
+            "easing": "linear"
+          },
+          {
+            "name": "index_fadeFrames__RAnv2",
+            "duration": 350,
+            "easing": "linear"
+          },
+          {
+            "name": "index_fadeFrames__RAnv2",
+            "duration": 350,
+            "easing": "linear"
+          }
+        ]
+      },
+      "cleanDom": "<div>\n  <div data-layout=\"flex gap-8px\">\n    <a>\n      <div>Devouring Details</div>\n    </a>\n    <a>\n      <div>Craft</div>\n    </a>\n    <a>\n      <div>History of Software Design</div>\n    </a>\n    <a>\n      <div>Projects</div>\n    </a>\n    <a>\n      <div>Field Notes</div>\n    </a>\n  </div>\n</div>",
+      "vision": {
+        "archetype": "High-Contrast Centered Display Hero",
+        "summary": "Live-rendered hero from rauno.me combining airy neutral stone/white surfaces (#ededed) with disciplined X hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1200×720px, padding 0px 0px) using centered single-rail composition on a crisp editorial light #ededed canvas.",
+        "microDetails": [
+          "Display typography set in X at 32px (tracking normal) paired with #171717 primary ink.",
+          "Zero-clutter structural framing with 9999px radii and subtle #000000 hairlines.",
+          "GPU-friendly motion choreography (6 live WAAPI timelines, primary easing linear)."
+        ],
+        "agentRecreationPrompt": "Build a High-Contrast Centered Display Hero inspired by rauno.me's hero architecture: use a block wrapper (max-width 1200px, padding 0px 0px, gap normal) on background #ededed with #171717 ink. Set the primary heading in X (32px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #171717 strictly for the primary focal action.",
+        "visualCraftScore": 92,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents"
+      ]
+    },
+    {
       "id": "sec-zed-dev-bento-features",
       "siteUrl": "https://zed.dev",
       "pageUrl": "https://zed.dev/",
@@ -9487,6 +9713,64 @@
           "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
         ],
         "agentRecreationPrompt": "Build a Editorial Feature Showcase Split inspired by limeduo.com's bento-features architecture: use a grid wrapper (max-width 1440px, padding 173px 58px, gap normal) on background #0a0a0a with #ffffff ink. Set the primary heading in Onest (27px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #ffffff strictly for the primary focal action.",
+        "visualCraftScore": 91,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "modern-saas"
+      ]
+    },
+    {
+      "id": "sec-workos-com-bento-features",
+      "siteUrl": "https://workos.com",
+      "pageUrl": "https://workos.com/",
+      "hostname": "workos.com",
+      "siteTitle": "WorkOS — Your app, Enterprise Ready.",
+      "kind": "bento-features",
+      "capturedAt": "2026-11-29T14:51:40.056Z",
+      "screenshotUrl": "/section-vault/workos-com-bento-features.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 1175
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#8f96bd",
+        "accent": "#8f96bd",
+        "borderColor": "#e8eaed",
+        "width": 1440,
+        "height": 1175,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "120px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "8px",
+        "headlineFont": "Untitled Sans",
+        "headlineSize": "12px",
+        "headlineTracking": "1.2px",
+        "backdropFilter": "none",
+        "childCardCount": 12,
+        "ctaTexts": [
+          "Read more",
+          "Read more",
+          "Read more",
+          "Read more"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<section>\n      <div data-layout=\"flex column\">\n        <h2 data-type=\"Untitled Sans 12px/1.2px\">Powered by WorkOS</h2>\n      </div>\n</section>",
+      "vision": {
+        "archetype": "Modular 12-Cell Bento Architecture",
+        "summary": "Live-rendered bento-features from workos.com combining airy neutral stone/white surfaces (#ffffff) with disciplined Untitled Sans hierarchy and 12 structured sub-modules.",
+        "layoutMechanics": "BLOCK container (1440×1175px, padding 120px 0px) using 4-column composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in Untitled Sans at 12px (tracking 1.2px) paired with #8f96bd primary ink.",
+          "Zero-clutter structural framing with 8px radii and subtle #e8eaed hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Modular 12-Cell Bento Architecture inspired by workos.com's bento-features architecture: use a block wrapper (max-width 1440px, padding 120px 0px, gap normal) on background #ffffff with #8f96bd ink. Set the primary heading in Untitled Sans (12px, letter-spacing 1.2px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #8f96bd strictly for the primary focal action.",
         "visualCraftScore": 91,
         "analysisEngine": "playwright-computed-geometry"
       },
@@ -13475,6 +13759,122 @@
           "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
         ],
         "agentRecreationPrompt": "Build a Architectural Conversion Band & Multi-Column Sitemap Footer inspired by buildcover.com's cta-footer architecture: use a block wrapper (max-width 1440px, padding 200px 35px, gap normal) on background #292829 with #ffffff ink. Set the primary heading in ABC Diatype (14px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #ffffff strictly for the primary focal action.",
+        "visualCraftScore": 89,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "modern-saas"
+      ]
+    },
+    {
+      "id": "sec-workos-com-navbar",
+      "siteUrl": "https://workos.com",
+      "pageUrl": "https://workos.com/",
+      "hostname": "workos.com",
+      "siteTitle": "WorkOS — Your app, Enterprise Ready.",
+      "kind": "navbar",
+      "capturedAt": "2026-11-29T14:51:39.128Z",
+      "screenshotUrl": "/section-vault/workos-com-navbar.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 83
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#29363d",
+        "accent": "#6363f1",
+        "borderColor": "#e8eaed",
+        "width": 1440,
+        "height": 83,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "24px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "8px",
+        "headlineFont": "Untitled Sans",
+        "headlineSize": "14px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Docs",
+          "Customers",
+          "Changelog",
+          "Blog"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "",
+      "vision": {
+        "archetype": "Minimal Hairline Top Navigation Bar (83px)",
+        "summary": "Live-rendered navbar from workos.com combining airy neutral stone/white surfaces (#ffffff) with disciplined Untitled Sans hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×83px, padding 24px 0px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in Untitled Sans at 14px (tracking normal) paired with #29363d primary ink.",
+          "Zero-clutter structural framing with 8px radii and subtle #e8eaed hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Minimal Hairline Top Navigation Bar (83px) inspired by workos.com's navbar architecture: use a block wrapper (max-width 1440px, padding 24px 0px, gap normal) on background #ffffff with #29363d ink. Set the primary heading in Untitled Sans (14px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #6363f1 strictly for the primary focal action.",
+        "visualCraftScore": 89,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "modern-saas"
+      ]
+    },
+    {
+      "id": "sec-workos-com-cta-footer",
+      "siteUrl": "https://workos.com",
+      "pageUrl": "https://workos.com/",
+      "hostname": "workos.com",
+      "siteTitle": "WorkOS — Your app, Enterprise Ready.",
+      "kind": "cta-footer",
+      "capturedAt": "2026-11-29T14:51:40.277Z",
+      "screenshotUrl": "/section-vault/workos-com-cta-footer.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 562
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#f9f9fb",
+        "ink": "#8f96bd",
+        "accent": "#8f96bd",
+        "borderColor": "#8f96bd",
+        "width": 1440,
+        "height": 562,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "66px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "12px",
+        "headlineFont": "Untitled Sans",
+        "headlineSize": "16px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "AuthKit",
+          "Enterprise SSO",
+          "Directory Sync",
+          "Admin Portal"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<footer>\n      <div data-layout=\"flex\">\n        <div>© WorkOS, Inc.</div>\n      </div>\n</footer>",
+      "vision": {
+        "archetype": "Architectural Conversion Band & Multi-Column Sitemap Footer",
+        "summary": "Live-rendered cta-footer from workos.com combining airy neutral stone/white surfaces (#f9f9fb) with disciplined Untitled Sans hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×562px, padding 66px 0px) using centered single-rail composition on a crisp editorial light #f9f9fb canvas.",
+        "microDetails": [
+          "Display typography set in Untitled Sans at 16px (tracking normal) paired with #8f96bd primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle #8f96bd hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Architectural Conversion Band & Multi-Column Sitemap Footer inspired by workos.com's cta-footer architecture: use a block wrapper (max-width 1440px, padding 66px 0px, gap normal) on background #f9f9fb with #8f96bd ink. Set the primary heading in Untitled Sans (16px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #8f96bd strictly for the primary focal action.",
         "visualCraftScore": 89,
         "analysisEngine": "playwright-computed-geometry"
       },
