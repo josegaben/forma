@@ -1,5 +1,5 @@
 {
-  "lastVisualScanAt": "2026-11-29T23:36:32.414Z",
+  "lastVisualScanAt": "2026-11-30T05:31:21.270Z",
   "visionEngine": "playwright-computed-geometry (set GEMINI_API_KEY for Gemini 4 Hydrogen Vision)",
   "totalSections": 226,
   "countsByKind": {
@@ -2641,7 +2641,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "hero",
-      "capturedAt": "2026-11-29T23:36:30.076Z",
+      "capturedAt": "2026-11-30T05:31:19.176Z",
       "screenshotUrl": "/section-vault/treg-to-hero.jpg",
       "dimensions": {
         "width": 1440,
@@ -2731,7 +2731,7 @@
       "hostname": "treg.to",
       "siteTitle": "Pricing — pay per call, no markup, first $1.00 free | treg.to",
       "kind": "pricing",
-      "capturedAt": "2026-11-29T23:36:32.312Z",
+      "capturedAt": "2026-11-30T05:31:21.202Z",
       "screenshotUrl": "/section-vault/treg-to-pricing.jpg",
       "dimensions": {
         "width": 1104,
@@ -2789,11 +2789,11 @@
       "hostname": "resiz.es",
       "siteTitle": "Products | Resizes",
       "kind": "pricing",
-      "capturedAt": "2026-11-22T04:25:24.299Z",
+      "capturedAt": "2026-11-30T05:31:21.000Z",
       "screenshotUrl": "/section-vault/resiz-es-pricing.jpg",
       "dimensions": {
         "width": 900,
-        "height": 607
+        "height": 642
       },
       "computedSpec": {
         "mode": "dark",
@@ -2802,7 +2802,7 @@
         "accent": "#f5f7f3",
         "borderColor": "#f5f7f3",
         "width": 900,
-        "height": 607,
+        "height": 642,
         "layoutMode": "block",
         "gridColumns": null,
         "gap": "normal",
@@ -2817,11 +2817,11 @@
         "ctaTexts": [],
         "activeAnimations": []
       },
-      "cleanDom": "<section>\n  <p>Our products</p>\n  <h1 data-type=\"Switzer 64px/-2.56px\">\n    Different tools.\n    <em>One ambition.</em>\n  </h1>\n  <p>Infrastructure you can talk to, a platform that lives in your cloud, and AI workers the re</p>\n</section>",
+      "cleanDom": "<section>\n  <p>Our products</p>\n  <h1 data-type=\"Switzer 64px/-2.56px\">\n    Different tools.\n    <em>One ambition.</em>\n  </h1>\n  <p>Infrastructure you can talk to, a platform that lives in your cloud, open models through o</p>\n</section>",
       "vision": {
         "archetype": "Structured Usage & Plan Comparison Grid",
         "summary": "Live-rendered pricing from resiz.es combining high-contrast obsidian surfaces (#212121) with disciplined Switzer hierarchy and focused single-axis alignment.",
-        "layoutMechanics": "BLOCK container (900×607px, padding 180px 0px) using centered single-rail composition on a deep low-glare dark #212121 canvas.",
+        "layoutMechanics": "BLOCK container (900×642px, padding 180px 0px) using centered single-rail composition on a deep low-glare dark #212121 canvas.",
         "microDetails": [
           "Display typography set in Switzer at 64px (tracking -2.56px) paired with #f5f7f3 primary ink.",
           "Zero-clutter structural framing with 12px radii and subtle #f5f7f3 hairlines.",
@@ -9955,7 +9955,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "navbar",
-      "capturedAt": "2026-11-29T23:36:29.669Z",
+      "capturedAt": "2026-11-30T05:31:18.916Z",
       "screenshotUrl": "/section-vault/treg-to-navbar.jpg",
       "dimensions": {
         "width": 1440,
@@ -10013,7 +10013,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "cta-footer",
-      "capturedAt": "2026-11-29T23:36:30.515Z",
+      "capturedAt": "2026-11-30T05:31:19.482Z",
       "screenshotUrl": "/section-vault/treg-to-cta-footer.jpg",
       "dimensions": {
         "width": 1440,
@@ -10072,9 +10072,9 @@
       "siteUrl": "https://resiz.es",
       "pageUrl": "https://resiz.es/",
       "hostname": "resiz.es",
-      "siteTitle": "Platform, services, and Resizes AI | Resizes",
+      "siteTitle": "Platform, inference, services, and Resizes AI | Resizes",
       "kind": "navbar",
-      "capturedAt": "2026-11-22T04:25:22.165Z",
+      "capturedAt": "2026-11-30T05:31:18.738Z",
       "screenshotUrl": "/section-vault/resiz-es-navbar.jpg",
       "dimensions": {
         "width": 1440,
@@ -10130,9 +10130,9 @@
       "siteUrl": "https://resiz.es",
       "pageUrl": "https://resiz.es/",
       "hostname": "resiz.es",
-      "siteTitle": "Platform, services, and Resizes AI | Resizes",
+      "siteTitle": "Platform, inference, services, and Resizes AI | Resizes",
       "kind": "cta-footer",
-      "capturedAt": "2026-11-22T04:25:22.517Z",
+      "capturedAt": "2026-11-30T05:31:19.041Z",
       "screenshotUrl": "/section-vault/resiz-es-cta-footer.jpg",
       "dimensions": {
         "width": 1440,
@@ -10161,11 +10161,11 @@
           "All products",
           "Agentic",
           "Platform",
-          "Resizes AI"
+          "Inference"
         ],
         "activeAnimations": []
       },
-      "cleanDom": "<footer>\n  <div data-layout=\"flex\">\n    <a>\n      <img width=\"232\" height=\"58\" alt=\"Resizes\" />\n    </a>\n    <p>Build anything with us.</p>\n  </div>\n  <div data-layout=\"grid cols-4 gap-32px\">\n    <div>\n      <h2 data-type=\"Switzer 18px/normal\">Product</h2>\n      <a>All products</a>\n      <a>Agentic</a>\n      <a>Platform</a>\n      <a>Resizes AI</a>\n      <a>Interactive demo</a>\n    </div>\n    <div>\n      <h2 data-type=\"Switzer 18px/normal\">Company</h2>\n      <a>About us</a>\n      <a>People</a>\n      <a>Customers</a>\n      <a>Partners</a>\n      <a>Careers</a>\n    </div>\n    <div>\n      <h2 data-type=\"Switzer 18px/normal\">Resources</h2>\n      <a>Services</a>\n      <a>Guides</a>\n      <a>Documentation</a>\n      <a>Blog</a>\n      <a>RSS</a>\n    </div>\n    <div>\n      <h2 data-type=\"Switzer 18px/normal\">Legal</h2>\n      <a>Privacy</a>\n      <a>Terms and conditions</a>\n      <a>Information Security Policy</a>\n    </div>\n  </div>\n  <div data-layout=\"flex gap-40px\">\n    <section>\n      <h2 data-type=\"Switzer 18px/normal\">Backed by</h2>\n      <div data-layout=\"flex gap-32px\">\n        <img width=\"120\" height=\"48\" alt=\"AWS Startups\" />\n        <img width=\"56\" height=\"56\" alt=\"AWS Partner\" />\n        <img width=\"120\" height=\"48\" alt=\"Tetuan Valley\" />\n        <img width=\"120\" height=\"48\" alt=\"Empresa innovadora de base tecnológica, reconoci\" />\n      </div>\n    </section>\n    <section>\n      <h2 data-type=\"Switzer 18px/normal\">Certifications</h2>\n    </section>\n  </div>\n  <p>Resizes Platform Engineering SL. Calle Los Prados, Edificio Impulsa 166, Parque Tecnológic</p>\n  <div data-layout=\"flex gap-16px\">\n    <a>contact@resiz.es</a>\n  </div>\n</footer>",
+      "cleanDom": "<footer>\n  <div data-layout=\"flex\">\n    <a>\n      <img width=\"232\" height=\"58\" alt=\"Resizes\" />\n    </a>\n    <p>Build anything with us.</p>\n  </div>\n  <div data-layout=\"grid cols-4 gap-32px\">\n    <div>\n      <h2 data-type=\"Switzer 18px/normal\">Product</h2>\n      <a>All products</a>\n      <a>Agentic</a>\n      <a>Platform</a>\n      <a>Inference</a>\n      <a>Resizes AI</a>\n    </div>\n    <div>\n      <h2 data-type=\"Switzer 18px/normal\">Company</h2>\n      <a>About us</a>\n      <a>People</a>\n      <a>Customers</a>\n      <a>Partners</a>\n      <a>Careers</a>\n    </div>\n    <div>\n      <h2 data-type=\"Switzer 18px/normal\">Resources</h2>\n      <a>Services</a>\n      <a>Guides</a>\n      <a>Documentation</a>\n      <a>Blog</a>\n      <a>RSS</a>\n    </div>\n    <div>\n      <h2 data-type=\"Switzer 18px/normal\">Legal</h2>\n      <a>Privacy</a>\n      <a>Terms and conditions</a>\n      <a>Information Security Policy</a>\n    </div>\n  </div>\n  <div data-layout=\"flex gap-40px\">\n    <section>\n      <h2 data-type=\"Switzer 18px/normal\">Backed by</h2>\n      <div data-layout=\"flex gap-32px\">\n        <img width=\"120\" height=\"48\" alt=\"AWS Startups\" />\n        <img width=\"56\" height=\"56\" alt=\"AWS Partner\" />\n        <img width=\"120\" height=\"48\" alt=\"Tetuan Valley\" />\n        <img width=\"120\" height=\"48\" alt=\"Empresa innovadora de base tecnológica, reconoci\" />\n      </div>\n    </section>\n    <section>\n      <h2 data-type=\"Switzer 18px/normal\">Certifications</h2>\n    </section>\n  </div>\n  <p>Resizes Platform Engineering SL. Calle Los Prados, Edificio Impulsa 166, Parque Tecnológic</p>\n  <div data-layout=\"flex gap-16px\">\n    <a>contact@resiz.es</a>\n  </div>\n</footer>",
       "vision": {
         "archetype": "Architectural Conversion Band & Multi-Column Sitemap Footer",
         "summary": "Live-rendered cta-footer from resiz.es combining high-contrast obsidian surfaces (#121818) with disciplined Switzer hierarchy and focused single-axis alignment.",
