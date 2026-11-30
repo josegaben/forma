@@ -1,5 +1,5 @@
 {
-  "lastVisualScanAt": "2026-11-30T05:31:21.270Z",
+  "lastVisualScanAt": "2026-11-30T17:58:42.950Z",
   "visionEngine": "playwright-computed-geometry (set GEMINI_API_KEY for Gemini 4 Hydrogen Vision)",
   "totalSections": 226,
   "countsByKind": {
@@ -2641,7 +2641,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "hero",
-      "capturedAt": "2026-11-30T05:31:19.176Z",
+      "capturedAt": "2026-11-30T17:58:40.852Z",
       "screenshotUrl": "/section-vault/treg-to-hero.jpg",
       "dimensions": {
         "width": 1440,
@@ -2667,7 +2667,7 @@
         "backdropFilter": "none",
         "childCardCount": 0,
         "ctaTexts": [
-          "4,200+ endpoints · 141 providers",
+          "4,200+ endpoints · 142 providers",
           "open source ↗",
           "Semrush",
           "Moz"
@@ -2705,7 +2705,7 @@
           }
         ]
       },
-      "cleanDom": "<section>\n  <div data-layout=\"flex column\">\n    <span>\n      ·\n      <a>4,200+ endpoints · 141 providers</a>\n      <a>open source ↗</a>\n    </span>\n    <h1 data-type=\"Geist Pixel 55px/normal\">\n      <span>OpenRouter for agent tools</span>\n      <span>\n        <span>Turn</span>\n        <span>into</span>\n      </span>\n    </h1>\n    <div data-layout=\"grid cols-3 gap-72px\">\n      <div data-layout=\"flex column gap-9px\">\n        <div>agent</div>\n      </div>\n      <div data-layout=\"flex column gap-6px\">\n        <div>treg call</div>\n      </div>\n      <div data-layout=\"flex column gap-9px\">\n        <div>the seo toolbelt</div>\n        <div>· cents per call</div>\n      </div>\n    </div>\n    <div>\n      <div data-layout=\"flex gap-8px\">Give this to your agent</div>\n      <div data-layout=\"flex gap-10px\">\n        <span>$</span>\n        <code>set up treg - https://treg.to/llms.txt</code>\n      </div>\n    </div>\n  </div>\n</section>",
+      "cleanDom": "<section>\n  <div data-layout=\"flex column\">\n    <span>\n      ·\n      <a>4,200+ endpoints · 142 providers</a>\n      <a>open source ↗</a>\n    </span>\n    <h1 data-type=\"Geist Pixel 55px/normal\">\n      <span>OpenRouter for agent tools</span>\n      <span>\n        <span>Turn</span>\n        <span>into</span>\n      </span>\n    </h1>\n    <div data-layout=\"grid cols-3 gap-72px\">\n      <div data-layout=\"flex column gap-9px\">\n        <div>agent</div>\n      </div>\n      <div data-layout=\"flex column gap-6px\">\n        <div>treg call</div>\n      </div>\n      <div data-layout=\"flex column gap-9px\">\n        <div>the seo toolbelt</div>\n        <div>· cents per call</div>\n      </div>\n    </div>\n    <div>\n      <div data-layout=\"flex gap-8px\">Give this to your agent</div>\n      <div data-layout=\"flex gap-10px\">\n        <span>$</span>\n        <code>set up treg - https://treg.to/llms.txt</code>\n      </div>\n    </div>\n  </div>\n</section>",
       "vision": {
         "archetype": "Agentic Hero with Live CLI / Interactive Surface (centered single-rail)",
         "summary": "Live-rendered hero from treg.to combining airy neutral stone/white surfaces (#f8f8f8) with disciplined Geist Pixel hierarchy and focused single-axis alignment.",
@@ -2731,7 +2731,7 @@
       "hostname": "treg.to",
       "siteTitle": "Pricing — pay per call, no markup, first $1.00 free | treg.to",
       "kind": "pricing",
-      "capturedAt": "2026-11-30T05:31:21.202Z",
+      "capturedAt": "2026-11-30T17:58:42.881Z",
       "screenshotUrl": "/section-vault/treg-to-pricing.jpg",
       "dimensions": {
         "width": 1104,
@@ -2789,7 +2789,7 @@
       "hostname": "resiz.es",
       "siteTitle": "Products | Resizes",
       "kind": "pricing",
-      "capturedAt": "2026-11-30T05:31:21.000Z",
+      "capturedAt": "2026-11-30T17:58:42.044Z",
       "screenshotUrl": "/section-vault/resiz-es-pricing.jpg",
       "dimensions": {
         "width": 900,
@@ -9955,7 +9955,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "navbar",
-      "capturedAt": "2026-11-30T05:31:18.916Z",
+      "capturedAt": "2026-11-30T17:58:40.566Z",
       "screenshotUrl": "/section-vault/treg-to-navbar.jpg",
       "dimensions": {
         "width": 1440,
@@ -10013,7 +10013,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "cta-footer",
-      "capturedAt": "2026-11-30T05:31:19.482Z",
+      "capturedAt": "2026-11-30T17:58:41.137Z",
       "screenshotUrl": "/section-vault/treg-to-cta-footer.jpg",
       "dimensions": {
         "width": 1440,
@@ -10074,7 +10074,7 @@
       "hostname": "resiz.es",
       "siteTitle": "Platform, inference, services, and Resizes AI | Resizes",
       "kind": "navbar",
-      "capturedAt": "2026-11-30T05:31:18.738Z",
+      "capturedAt": "2026-11-30T17:58:40.007Z",
       "screenshotUrl": "/section-vault/resiz-es-navbar.jpg",
       "dimensions": {
         "width": 1440,
@@ -10132,7 +10132,7 @@
       "hostname": "resiz.es",
       "siteTitle": "Platform, inference, services, and Resizes AI | Resizes",
       "kind": "cta-footer",
-      "capturedAt": "2026-11-30T05:31:19.041Z",
+      "capturedAt": "2026-11-30T17:58:40.289Z",
       "screenshotUrl": "/section-vault/resiz-es-cta-footer.jpg",
       "dimensions": {
         "width": 1440,
