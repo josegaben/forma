@@ -1,13 +1,13 @@
 {
-  "lastVisualScanAt": "2026-11-30T17:58:42.950Z",
+  "lastVisualScanAt": "2026-12-01T08:21:30.655Z",
   "visionEngine": "playwright-computed-geometry (set GEMINI_API_KEY for Gemini 4 Hydrogen Vision)",
-  "totalSections": 226,
+  "totalSections": 229,
   "countsByKind": {
     "pricing": 38,
     "bento-features": 25,
-    "hero": 62,
-    "cta-footer": 51,
-    "navbar": 50
+    "hero": 63,
+    "cta-footer": 52,
+    "navbar": 51
   },
   "sections": [
     {
@@ -2641,7 +2641,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "hero",
-      "capturedAt": "2026-11-30T17:58:40.852Z",
+      "capturedAt": "2026-12-01T08:21:28.499Z",
       "screenshotUrl": "/section-vault/treg-to-hero.jpg",
       "dimensions": {
         "width": 1440,
@@ -2731,7 +2731,7 @@
       "hostname": "treg.to",
       "siteTitle": "Pricing — pay per call, no markup, first $1.00 free | treg.to",
       "kind": "pricing",
-      "capturedAt": "2026-11-30T17:58:42.881Z",
+      "capturedAt": "2026-12-01T08:21:30.557Z",
       "screenshotUrl": "/section-vault/treg-to-pricing.jpg",
       "dimensions": {
         "width": 1104,
@@ -9216,6 +9216,60 @@
       ]
     },
     {
+      "id": "sec-callmelord-com-hero",
+      "siteUrl": "https://www.callmelord.com",
+      "pageUrl": "https://www.callmelord.com/",
+      "hostname": "callmelord.com",
+      "siteTitle": "LORD | In-Depth Branding & Digital",
+      "kind": "hero",
+      "capturedAt": "2026-12-01T08:21:22.742Z",
+      "screenshotUrl": "/section-vault/callmelord-com-hero.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 684
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#000000",
+        "accent": "#000000",
+        "borderColor": "#000000",
+        "width": 1440,
+        "height": 684,
+        "layoutMode": "flex",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "12px",
+        "headlineFont": "FK Roman Standard",
+        "headlineSize": "48px",
+        "headlineTracking": "-1.44px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [],
+        "activeAnimations": []
+      },
+      "cleanDom": "",
+      "vision": {
+        "archetype": "High-Contrast Centered Display Hero",
+        "summary": "Live-rendered hero from callmelord.com combining airy neutral stone/white surfaces (#ffffff) with disciplined FK Roman Standard hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "FLEX container (1440×684px, padding 0px 0px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in FK Roman Standard at 48px (tracking -1.44px) paired with #000000 primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle #000000 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a High-Contrast Centered Display Hero inspired by callmelord.com's hero architecture: use a flex wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #ffffff with #000000 ink. Set the primary heading in FK Roman Standard (48px, letter-spacing -1.44px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #000000 strictly for the primary focal action.",
+        "visualCraftScore": 92,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents",
+        "devtools"
+      ]
+    },
+    {
       "id": "sec-zed-dev-bento-features",
       "siteUrl": "https://zed.dev",
       "pageUrl": "https://zed.dev/",
@@ -9955,7 +10009,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "navbar",
-      "capturedAt": "2026-11-30T17:58:40.566Z",
+      "capturedAt": "2026-12-01T08:21:28.109Z",
       "screenshotUrl": "/section-vault/treg-to-navbar.jpg",
       "dimensions": {
         "width": 1440,
@@ -10013,7 +10067,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "cta-footer",
-      "capturedAt": "2026-11-30T17:58:41.137Z",
+      "capturedAt": "2026-12-01T08:21:28.816Z",
       "screenshotUrl": "/section-vault/treg-to-cta-footer.jpg",
       "dimensions": {
         "width": 1440,
@@ -13997,6 +14051,124 @@
       },
       "tags": [
         "modern-saas"
+      ]
+    },
+    {
+      "id": "sec-callmelord-com-navbar",
+      "siteUrl": "https://www.callmelord.com",
+      "pageUrl": "https://www.callmelord.com/",
+      "hostname": "callmelord.com",
+      "siteTitle": "LORD | In-Depth Branding & Digital",
+      "kind": "navbar",
+      "capturedAt": "2026-12-01T08:21:22.184Z",
+      "screenshotUrl": "/section-vault/callmelord-com-navbar.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 56
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#000000",
+        "accent": "#000000",
+        "borderColor": "#000000",
+        "width": 1440,
+        "height": 56,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "6px",
+        "headlineFont": "Helvetica Now Text",
+        "headlineSize": "16px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Work",
+          "Approach",
+          "About",
+          "Contact"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "",
+      "vision": {
+        "archetype": "Minimal Hairline Top Navigation Bar (56px)",
+        "summary": "Live-rendered navbar from callmelord.com combining airy neutral stone/white surfaces (#ffffff) with disciplined Helvetica Now Text hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×56px, padding 0px 0px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in Helvetica Now Text at 16px (tracking normal) paired with #000000 primary ink.",
+          "Zero-clutter structural framing with 6px radii and subtle #000000 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Minimal Hairline Top Navigation Bar (56px) inspired by callmelord.com's navbar architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #ffffff with #000000 ink. Set the primary heading in Helvetica Now Text (16px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #000000 strictly for the primary focal action.",
+        "visualCraftScore": 89,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents",
+        "devtools"
+      ]
+    },
+    {
+      "id": "sec-callmelord-com-cta-footer",
+      "siteUrl": "https://www.callmelord.com",
+      "pageUrl": "https://www.callmelord.com/",
+      "hostname": "callmelord.com",
+      "siteTitle": "LORD | In-Depth Branding & Digital",
+      "kind": "cta-footer",
+      "capturedAt": "2026-12-01T08:21:23.328Z",
+      "screenshotUrl": "/section-vault/callmelord-com-cta-footer.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 498
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#000000",
+        "accent": "#000000",
+        "borderColor": "#000000",
+        "width": 1440,
+        "height": 498,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "12px",
+        "headlineFont": "PP Neue Corp",
+        "headlineSize": "80px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "please@callmelord.com",
+          "41 rue Faidherbe, 75011",
+          "Instagram",
+          "Linkedin"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<footer>\n  <div data-layout=\"flex column gap-64px\">\n    <div data-layout=\"grid cols-3 gap-64px\">\n      <p>Let substance surface</p>\n    </div>\n  </div>\n</footer>",
+      "vision": {
+        "archetype": "Architectural Conversion Band & Multi-Column Sitemap Footer",
+        "summary": "Live-rendered cta-footer from callmelord.com combining airy neutral stone/white surfaces (#ffffff) with disciplined PP Neue Corp hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×498px, padding 0px 0px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in PP Neue Corp at 80px (tracking normal) paired with #000000 primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle #000000 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Architectural Conversion Band & Multi-Column Sitemap Footer inspired by callmelord.com's cta-footer architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #ffffff with #000000 ink. Set the primary heading in PP Neue Corp (80px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #000000 strictly for the primary focal action.",
+        "visualCraftScore": 89,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents",
+        "devtools"
       ]
     }
   ]
