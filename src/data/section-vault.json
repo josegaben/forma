@@ -1,13 +1,13 @@
 {
-  "lastVisualScanAt": "2026-12-01T08:21:30.655Z",
+  "lastVisualScanAt": "2026-12-02T09:57:05.372Z",
   "visionEngine": "playwright-computed-geometry (set GEMINI_API_KEY for Gemini 4 Hydrogen Vision)",
-  "totalSections": 229,
+  "totalSections": 237,
   "countsByKind": {
-    "pricing": 38,
-    "bento-features": 25,
-    "hero": 63,
-    "cta-footer": 52,
-    "navbar": 51
+    "pricing": 39,
+    "bento-features": 27,
+    "hero": 65,
+    "cta-footer": 53,
+    "navbar": 53
   },
   "sections": [
     {
@@ -2641,7 +2641,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "hero",
-      "capturedAt": "2026-12-01T08:21:28.499Z",
+      "capturedAt": "2026-12-02T09:55:31.923Z",
       "screenshotUrl": "/section-vault/treg-to-hero.jpg",
       "dimensions": {
         "width": 1440,
@@ -2667,10 +2667,10 @@
         "backdropFilter": "none",
         "childCardCount": 0,
         "ctaTexts": [
-          "4,200+ endpoints · 142 providers",
           "open source ↗",
           "Semrush",
-          "Moz"
+          "Moz",
+          "SerpApi"
         ],
         "activeAnimations": [
           {
@@ -2705,7 +2705,7 @@
           }
         ]
       },
-      "cleanDom": "<section>\n  <div data-layout=\"flex column\">\n    <span>\n      ·\n      <a>4,200+ endpoints · 142 providers</a>\n      <a>open source ↗</a>\n    </span>\n    <h1 data-type=\"Geist Pixel 55px/normal\">\n      <span>OpenRouter for agent tools</span>\n      <span>\n        <span>Turn</span>\n        <span>into</span>\n      </span>\n    </h1>\n    <div data-layout=\"grid cols-3 gap-72px\">\n      <div data-layout=\"flex column gap-9px\">\n        <div>agent</div>\n      </div>\n      <div data-layout=\"flex column gap-6px\">\n        <div>treg call</div>\n      </div>\n      <div data-layout=\"flex column gap-9px\">\n        <div>the seo toolbelt</div>\n        <div>· cents per call</div>\n      </div>\n    </div>\n    <div>\n      <div data-layout=\"flex gap-8px\">Give this to your agent</div>\n      <div data-layout=\"flex gap-10px\">\n        <span>$</span>\n        <code>set up treg - https://treg.to/llms.txt</code>\n      </div>\n    </div>\n  </div>\n</section>",
+      "cleanDom": "<section>\n  <div data-layout=\"flex column\">\n    <span>\n      ·\n      <a>4,300+ endpoints · 140+ providers</a>\n      <a>open source ↗</a>\n    </span>\n    <h1 data-type=\"Geist Pixel 55px/normal\">\n      <span>OpenRouter for agent tools</span>\n      <span>\n        <span>Turn</span>\n        <span>into</span>\n      </span>\n    </h1>\n    <div data-layout=\"grid cols-3 gap-72px\">\n      <div data-layout=\"flex column gap-9px\">\n        <div>agent</div>\n      </div>\n      <div data-layout=\"flex column gap-6px\">\n        <div>treg call</div>\n      </div>\n      <div data-layout=\"flex column gap-9px\">\n        <div>the seo toolbelt</div>\n        <div>· cents per call</div>\n      </div>\n    </div>\n    <div>\n      <div data-layout=\"flex gap-8px\">Give this to your agent</div>\n      <div data-layout=\"flex gap-10px\">\n        <span>$</span>\n        <code>set up treg - https://treg.to/llms.txt</code>\n      </div>\n    </div>\n  </div>\n</section>",
       "vision": {
         "archetype": "Agentic Hero with Live CLI / Interactive Surface (centered single-rail)",
         "summary": "Live-rendered hero from treg.to combining airy neutral stone/white surfaces (#f8f8f8) with disciplined Geist Pixel hierarchy and focused single-axis alignment.",
@@ -2731,7 +2731,7 @@
       "hostname": "treg.to",
       "siteTitle": "Pricing — pay per call, no markup, first $1.00 free | treg.to",
       "kind": "pricing",
-      "capturedAt": "2026-12-01T08:21:30.557Z",
+      "capturedAt": "2026-12-02T09:55:34.184Z",
       "screenshotUrl": "/section-vault/treg-to-pricing.jpg",
       "dimensions": {
         "width": 1104,
@@ -5287,6 +5287,174 @@
       },
       "tags": [
         "modern-saas"
+      ]
+    },
+    {
+      "id": "sec-framer-link-pricing",
+      "siteUrl": "https://framer.link",
+      "pageUrl": "https://framer.link/",
+      "hostname": "framer.link",
+      "siteTitle": "Framer: Free website builder and AI design agent",
+      "kind": "pricing",
+      "capturedAt": "2026-12-02T09:55:25.778Z",
+      "screenshotUrl": "/section-vault/framer-link-pricing.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 1171
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#000000",
+        "ink": "#ffffff",
+        "accent": "#ffffff",
+        "borderColor": "#000000",
+        "width": 1440,
+        "height": 1171,
+        "layoutMode": "flex",
+        "gridColumns": null,
+        "gap": "40px",
+        "padding": "120px 20px",
+        "maxWidth": "1440px",
+        "radiusSample": "8px",
+        "headlineFont": "GT Walsheim Medium",
+        "headlineSize": "44px",
+        "headlineTracking": "-1.76px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Browse the marketplace"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<section data-layout=\"flex column gap-40px\">\n  <header data-layout=\"flex\">\n    <div data-layout=\"flex column\">\n      <h2 data-type=\"GT Walsheim Medium 44px/-1.76px\">Explore the marketplace</h2>\n    </div>\n    <div data-layout=\"flex gap-15px\">\n      <div data-layout=\"flex column\">\n        <p>32,159 Resources</p>\n      </div>\n    </div>\n  </header>\n</section>",
+      "vision": {
+        "archetype": "Structured Usage & Plan Comparison Grid",
+        "summary": "Live-rendered pricing from framer.link combining high-contrast obsidian surfaces (#000000) with disciplined GT Walsheim Medium hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "FLEX container (1440×1171px, padding 120px 20px, gap 40px) using centered single-rail composition on a deep low-glare dark #000000 canvas.",
+        "microDetails": [
+          "Display typography set in GT Walsheim Medium at 44px (tracking -1.76px) paired with #ffffff primary ink.",
+          "Zero-clutter structural framing with 8px radii and subtle #000000 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Structured Usage & Plan Comparison Grid inspired by framer.link's pricing architecture: use a flex wrapper (max-width 1440px, padding 120px 20px, gap 40px) on background #000000 with #ffffff ink. Set the primary heading in GT Walsheim Medium (44px, letter-spacing -1.76px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #ffffff strictly for the primary focal action.",
+        "visualCraftScore": 94,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents"
+      ]
+    },
+    {
+      "id": "sec-framer-link-bento-features",
+      "siteUrl": "https://framer.link",
+      "pageUrl": "https://framer.link/",
+      "hostname": "framer.link",
+      "siteTitle": "Framer: Free website builder and AI design agent",
+      "kind": "bento-features",
+      "capturedAt": "2026-12-02T09:55:26.548Z",
+      "screenshotUrl": "/section-vault/framer-link-bento-features.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 1238
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#000000",
+        "ink": "#ffffff",
+        "accent": "#ffffff",
+        "borderColor": "#000000",
+        "width": 1440,
+        "height": 1238,
+        "layoutMode": "flex",
+        "gridColumns": null,
+        "gap": "40px",
+        "padding": "120px 20px",
+        "maxWidth": "1440px",
+        "radiusSample": "8px",
+        "headlineFont": "GT Walsheim Medium",
+        "headlineSize": "44px",
+        "headlineTracking": "-1.76px",
+        "backdropFilter": "none",
+        "childCardCount": 12,
+        "ctaTexts": [
+          "See Framer sites"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<section data-layout=\"flex column gap-40px\">\n  <header data-layout=\"flex\">\n    <div data-layout=\"flex column\">\n      <h2 data-type=\"GT Walsheim Medium 44px/-1.76px\">Shipped with Framer</h2>\n    </div>\n  </header>\n</section>",
+      "vision": {
+        "archetype": "Modular 12-Cell Bento Architecture",
+        "summary": "Live-rendered bento-features from framer.link combining high-contrast obsidian surfaces (#000000) with disciplined GT Walsheim Medium hierarchy and 12 structured sub-modules.",
+        "layoutMechanics": "FLEX container (1440×1238px, padding 120px 20px, gap 40px) using 4-column composition on a deep low-glare dark #000000 canvas.",
+        "microDetails": [
+          "Display typography set in GT Walsheim Medium at 44px (tracking -1.76px) paired with #ffffff primary ink.",
+          "Zero-clutter structural framing with 8px radii and subtle #000000 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Modular 12-Cell Bento Architecture inspired by framer.link's bento-features architecture: use a flex wrapper (max-width 1440px, padding 120px 20px, gap 40px) on background #000000 with #ffffff ink. Set the primary heading in GT Walsheim Medium (44px, letter-spacing -1.76px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #ffffff strictly for the primary focal action.",
+        "visualCraftScore": 94,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents"
+      ]
+    },
+    {
+      "id": "sec-terrafirma-inc-bento-features",
+      "siteUrl": "https://terrafirma.inc",
+      "pageUrl": "https://terrafirma.inc/",
+      "hostname": "terrafirma.inc",
+      "siteTitle": "TerraFirma · Redefining construction from the ground up",
+      "kind": "bento-features",
+      "capturedAt": "2026-12-02T09:55:57.769Z",
+      "screenshotUrl": "/section-vault/terrafirma-inc-bento-features.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 974
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#000000",
+        "ink": "#ffffff",
+        "accent": "#ffffff",
+        "borderColor": "#ffffff",
+        "width": 1440,
+        "height": 974,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "12px",
+        "headlineFont": "Apk Galeria",
+        "headlineSize": "38px",
+        "headlineTracking": "-1.52px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Replay",
+          "1 Drawing",
+          "2 Terrain",
+          "3 Cut / fill"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<section>\n  <div data-layout=\"flex column gap-40px\">\n    <div data-layout=\"flex column gap-20px\">\n      <p>Solutions</p>\n    </div>\n      <div>\n        <canvas width=\"1440\" height=\"974\" alt=\"visual-asset\" />\n        <canvas width=\"1440\" height=\"974\" alt=\"visual-asset\" />\n        <canvas width=\"1440\" height=\"974\" alt=\"visual-asset\" />\n      </div>\n    <div role=\"group\" data-layout=\"grid cols-3 gap-20px\">\n      <div data-layout=\"flex column gap-16px\">\n        <p role=\"region\">AI-enabled pre-construction software suite for project bidding, planning, simulation, and </p>\n      </div>\n    </div>\n  </div>\n</section>",
+      "vision": {
+        "archetype": "Editorial Feature Showcase Split",
+        "summary": "Live-rendered bento-features from terrafirma.inc combining high-contrast obsidian surfaces (#000000) with disciplined Apk Galeria hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×974px, padding 0px 0px) using centered single-rail composition on a deep low-glare dark #000000 canvas.",
+        "microDetails": [
+          "Display typography set in Apk Galeria at 38px (tracking -1.52px) paired with #ffffff primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle #ffffff hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Editorial Feature Showcase Split inspired by terrafirma.inc's bento-features architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #000000 with #ffffff ink. Set the primary heading in Apk Galeria (38px, letter-spacing -1.52px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #ffffff strictly for the primary focal action.",
+        "visualCraftScore": 94,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents"
       ]
     },
     {
@@ -9270,6 +9438,250 @@
       ]
     },
     {
+      "id": "sec-framer-link-navbar",
+      "siteUrl": "https://framer.link",
+      "pageUrl": "https://framer.link/",
+      "hostname": "framer.link",
+      "siteTitle": "Framer: Free website builder and AI design agent",
+      "kind": "navbar",
+      "capturedAt": "2026-12-02T09:55:24.610Z",
+      "screenshotUrl": "/section-vault/framer-link-navbar.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 64
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#000000",
+        "ink": "#000000",
+        "accent": "#ffffff",
+        "borderColor": "#000000",
+        "width": 1440,
+        "height": 64,
+        "layoutMode": "flex",
+        "gridColumns": null,
+        "gap": "0px",
+        "padding": "0px 20px",
+        "maxWidth": "1440px",
+        "radiusSample": "8px",
+        "headlineFont": "sans-serif",
+        "headlineSize": "12px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Framer",
+          "Platform",
+          "Solutions",
+          "Resources"
+        ],
+        "activeAnimations": [
+          {
+            "name": "transition",
+            "duration": 400,
+            "easing": "linear"
+          },
+          {
+            "name": "transition",
+            "duration": 400,
+            "easing": "linear"
+          },
+          {
+            "name": "transition",
+            "duration": 400,
+            "easing": "linear"
+          },
+          {
+            "name": "transition",
+            "duration": 400,
+            "easing": "linear"
+          }
+        ]
+      },
+      "cleanDom": "",
+      "vision": {
+        "archetype": "Minimal Hairline Top Navigation Bar (64px)",
+        "summary": "Live-rendered navbar from framer.link combining high-contrast obsidian surfaces (#000000) with disciplined sans-serif hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "FLEX container (1440×64px, padding 0px 20px, gap 0px) using centered single-rail composition on a deep low-glare dark #000000 canvas.",
+        "microDetails": [
+          "Display typography set in sans-serif at 12px (tracking normal) paired with #000000 primary ink.",
+          "Zero-clutter structural framing with 8px radii and subtle #000000 hairlines.",
+          "GPU-friendly motion choreography (4 live WAAPI timelines, primary easing linear)."
+        ],
+        "agentRecreationPrompt": "Build a Minimal Hairline Top Navigation Bar (64px) inspired by framer.link's navbar architecture: use a flex wrapper (max-width 1440px, padding 0px 20px, gap 0px) on background #000000 with #000000 ink. Set the primary heading in sans-serif (12px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #ffffff strictly for the primary focal action.",
+        "visualCraftScore": 92,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents"
+      ]
+    },
+    {
+      "id": "sec-framer-link-hero",
+      "siteUrl": "https://framer.link",
+      "pageUrl": "https://framer.link/",
+      "hostname": "framer.link",
+      "siteTitle": "Framer: Free website builder and AI design agent",
+      "kind": "hero",
+      "capturedAt": "2026-12-02T09:55:25.027Z",
+      "screenshotUrl": "/section-vault/framer-link-hero.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 1040
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#000000",
+        "ink": "#ffffff",
+        "accent": "#ffffff",
+        "borderColor": "#000000",
+        "width": 1440,
+        "height": 1040,
+        "layoutMode": "flex",
+        "gridColumns": null,
+        "gap": "0px",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "8px",
+        "headlineFont": "GT Walsheim Medium",
+        "headlineSize": "54px",
+        "headlineTracking": "-2.16px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Get started for free",
+          "Connect with",
+          "New:Agents: Design Controls"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "",
+      "vision": {
+        "archetype": "High-Contrast Centered Display Hero",
+        "summary": "Live-rendered hero from framer.link combining high-contrast obsidian surfaces (#000000) with disciplined GT Walsheim Medium hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "FLEX container (1440×1040px, padding 0px 0px, gap 0px) using centered single-rail composition on a deep low-glare dark #000000 canvas.",
+        "microDetails": [
+          "Display typography set in GT Walsheim Medium at 54px (tracking -2.16px) paired with #ffffff primary ink.",
+          "Zero-clutter structural framing with 8px radii and subtle #000000 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a High-Contrast Centered Display Hero inspired by framer.link's hero architecture: use a flex wrapper (max-width 1440px, padding 0px 0px, gap 0px) on background #000000 with #ffffff ink. Set the primary heading in GT Walsheim Medium (54px, letter-spacing -2.16px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #ffffff strictly for the primary focal action.",
+        "visualCraftScore": 92,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents"
+      ]
+    },
+    {
+      "id": "sec-terrafirma-inc-navbar",
+      "siteUrl": "https://terrafirma.inc",
+      "pageUrl": "https://terrafirma.inc/",
+      "hostname": "terrafirma.inc",
+      "siteTitle": "TerraFirma · Redefining construction from the ground up",
+      "kind": "navbar",
+      "capturedAt": "2026-12-02T09:55:32.087Z",
+      "screenshotUrl": "/section-vault/terrafirma-inc-navbar.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 82
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#000000",
+        "ink": "#ffffff",
+        "accent": "#ffffff",
+        "borderColor": "#474747",
+        "width": 1440,
+        "height": 82,
+        "layoutMode": "flex",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "32px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "12px",
+        "headlineFont": "Apk Galeria",
+        "headlineSize": "16px",
+        "headlineTracking": "-0.32px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Skip to content"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<header data-layout=\"flex\">\n    <a data-cta=\"bg:#000000 r:0px\">Skip to content</a>\n</header>",
+      "vision": {
+        "archetype": "Minimal Hairline Top Navigation Bar (82px)",
+        "summary": "Live-rendered navbar from terrafirma.inc combining high-contrast obsidian surfaces (#000000) with disciplined Apk Galeria hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "FLEX container (1440×82px, padding 32px 0px) using centered single-rail composition on a deep low-glare dark #000000 canvas.",
+        "microDetails": [
+          "Display typography set in Apk Galeria at 16px (tracking -0.32px) paired with #ffffff primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle #474747 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Minimal Hairline Top Navigation Bar (82px) inspired by terrafirma.inc's navbar architecture: use a flex wrapper (max-width 1440px, padding 32px 0px, gap normal) on background #000000 with #ffffff ink. Set the primary heading in Apk Galeria (16px, letter-spacing -0.32px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #ffffff strictly for the primary focal action.",
+        "visualCraftScore": 92,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "modern-saas"
+      ]
+    },
+    {
+      "id": "sec-terrafirma-inc-hero",
+      "siteUrl": "https://terrafirma.inc",
+      "pageUrl": "https://terrafirma.inc/",
+      "hostname": "terrafirma.inc",
+      "siteTitle": "TerraFirma · Redefining construction from the ground up",
+      "kind": "hero",
+      "capturedAt": "2026-12-02T09:55:42.315Z",
+      "screenshotUrl": "/section-vault/terrafirma-inc-hero.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#000000",
+        "ink": "#ffffff",
+        "accent": "#ffffff",
+        "borderColor": "#ffffff",
+        "width": 1440,
+        "height": 900,
+        "layoutMode": "flex",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "12px",
+        "headlineFont": "Apk Galeria",
+        "headlineSize": "75px",
+        "headlineTracking": "-3px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [],
+        "activeAnimations": []
+      },
+      "cleanDom": "<section data-layout=\"flex column\">\n    <div>\n        <video width=\"1440\" height=\"900\" alt=\"visual-asset\" />\n      <img width=\"1440\" height=\"900\" alt=\"Aerial view of excavators, bulldozers and roller\" />\n    </div>\n    <div data-layout=\"flex gap-32px\">\n      <p>TerraFirma is building the tools to unblock the bottlenecks in construction through softwa</p>\n    </div>\n</section>",
+      "vision": {
+        "archetype": "High-Contrast Centered Display Hero",
+        "summary": "Live-rendered hero from terrafirma.inc combining high-contrast obsidian surfaces (#000000) with disciplined Apk Galeria hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "FLEX container (1440×900px, padding 0px 0px) using centered single-rail composition on a deep low-glare dark #000000 canvas.",
+        "microDetails": [
+          "Display typography set in Apk Galeria at 75px (tracking -3px) paired with #ffffff primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle #ffffff hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a High-Contrast Centered Display Hero inspired by terrafirma.inc's hero architecture: use a flex wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #000000 with #ffffff ink. Set the primary heading in Apk Galeria (75px, letter-spacing -3px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #ffffff strictly for the primary focal action.",
+        "visualCraftScore": 92,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "modern-saas"
+      ]
+    },
+    {
       "id": "sec-zed-dev-bento-features",
       "siteUrl": "https://zed.dev",
       "pageUrl": "https://zed.dev/",
@@ -10009,7 +10421,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "navbar",
-      "capturedAt": "2026-12-01T08:21:28.109Z",
+      "capturedAt": "2026-12-02T09:55:31.459Z",
       "screenshotUrl": "/section-vault/treg-to-navbar.jpg",
       "dimensions": {
         "width": 1440,
@@ -10067,7 +10479,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "cta-footer",
-      "capturedAt": "2026-12-01T08:21:28.816Z",
+      "capturedAt": "2026-12-02T09:55:32.255Z",
       "screenshotUrl": "/section-vault/treg-to-cta-footer.jpg",
       "dimensions": {
         "width": 1440,
@@ -14169,6 +14581,64 @@
       "tags": [
         "ai-agents",
         "devtools"
+      ]
+    },
+    {
+      "id": "sec-framer-link-cta-footer",
+      "siteUrl": "https://framer.link",
+      "pageUrl": "https://framer.link/",
+      "hostname": "framer.link",
+      "siteTitle": "Framer: Free website builder and AI design agent",
+      "kind": "cta-footer",
+      "capturedAt": "2026-12-02T09:55:26.951Z",
+      "screenshotUrl": "/section-vault/framer-link-cta-footer.jpg",
+      "dimensions": {
+        "width": 1240,
+        "height": 638
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#000000",
+        "ink": "#ffffff",
+        "accent": "#ffffff",
+        "borderColor": "#767676",
+        "width": 1240,
+        "height": 638,
+        "layoutMode": "flex",
+        "gridColumns": null,
+        "gap": "0px",
+        "padding": "20px 20px",
+        "maxWidth": "100%",
+        "radiusSample": "8px",
+        "headlineFont": "Inter",
+        "headlineSize": "12px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Product",
+          "AI",
+          "Agents",
+          "MCPNew"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "",
+      "vision": {
+        "archetype": "Architectural Conversion Band & Multi-Column Sitemap Footer",
+        "summary": "Live-rendered cta-footer from framer.link combining high-contrast obsidian surfaces (#000000) with disciplined Inter hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "FLEX container (1240×638px, padding 20px 20px, gap 0px) using centered single-rail composition on a deep low-glare dark #000000 canvas.",
+        "microDetails": [
+          "Display typography set in Inter at 12px (tracking normal) paired with #ffffff primary ink.",
+          "Zero-clutter structural framing with 8px radii and subtle #767676 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Architectural Conversion Band & Multi-Column Sitemap Footer inspired by framer.link's cta-footer architecture: use a flex wrapper (max-width 100%, padding 20px 20px, gap 0px) on background #000000 with #ffffff ink. Set the primary heading in Inter (12px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #ffffff strictly for the primary focal action.",
+        "visualCraftScore": 89,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents"
       ]
     }
   ]
