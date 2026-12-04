@@ -1,13 +1,13 @@
 {
-  "lastVisualScanAt": "2026-12-03T14:18:10.255Z",
+  "lastVisualScanAt": "2026-12-04T09:27:51.189Z",
   "visionEngine": "playwright-computed-geometry (set GEMINI_API_KEY for Gemini 4 Hydrogen Vision)",
-  "totalSections": 241,
+  "totalSections": 245,
   "countsByKind": {
-    "pricing": 39,
+    "pricing": 40,
     "bento-features": 28,
-    "hero": 66,
-    "cta-footer": 54,
-    "navbar": 54
+    "hero": 67,
+    "cta-footer": 55,
+    "navbar": 55
   },
   "sections": [
     {
@@ -2641,7 +2641,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "hero",
-      "capturedAt": "2026-12-03T14:18:07.862Z",
+      "capturedAt": "2026-12-04T09:27:48.554Z",
       "screenshotUrl": "/section-vault/treg-to-hero.jpg",
       "dimensions": {
         "width": 1440,
@@ -2731,7 +2731,7 @@
       "hostname": "treg.to",
       "siteTitle": "Pricing — pay per call, no markup, first $1.00 free | treg.to",
       "kind": "pricing",
-      "capturedAt": "2026-12-03T14:18:10.181Z",
+      "capturedAt": "2026-12-04T09:27:50.698Z",
       "screenshotUrl": "/section-vault/treg-to-pricing.jpg",
       "dimensions": {
         "width": 1104,
@@ -2789,7 +2789,7 @@
       "hostname": "resiz.es",
       "siteTitle": "Products | Resizes",
       "kind": "pricing",
-      "capturedAt": "2026-12-03T14:18:09.247Z",
+      "capturedAt": "2026-12-04T09:27:50.455Z",
       "screenshotUrl": "/section-vault/resiz-es-pricing.jpg",
       "dimensions": {
         "width": 900,
@@ -5508,6 +5508,65 @@
       },
       "tags": [
         "ai-agents",
+        "productivity"
+      ]
+    },
+    {
+      "id": "sec-intercom-com-pricing",
+      "siteUrl": "https://www.intercom.com",
+      "pageUrl": "https://www.intercom.com/pricing",
+      "hostname": "intercom.com",
+      "siteTitle": "Intercom Pricing | Plans for every team size",
+      "kind": "pricing",
+      "capturedAt": "2026-12-04T09:27:39.339Z",
+      "screenshotUrl": "/section-vault/intercom-com-pricing.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 1164
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#111111",
+        "accent": "#111111",
+        "borderColor": "#d3cec6",
+        "width": 1440,
+        "height": 1164,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "4px",
+        "headlineFont": "Saans",
+        "headlineSize": "48px",
+        "headlineTracking": "-1.6px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "14-day cardless free trial",
+          "New customers save 35%",
+          "Start free trial",
+          "Start free trial"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "",
+      "vision": {
+        "archetype": "Structured Usage & Plan Comparison Grid",
+        "summary": "Live-rendered pricing from intercom.com combining airy neutral stone/white surfaces (#ffffff) with disciplined Saans hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×1164px, padding 0px 0px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in Saans at 48px (tracking -1.6px) paired with #111111 primary ink.",
+          "Zero-clutter structural framing with 4px radii and subtle #d3cec6 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Structured Usage & Plan Comparison Grid inspired by intercom.com's pricing architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #ffffff with #111111 ink. Set the primary heading in Saans (48px, letter-spacing -1.6px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #111111 strictly for the primary focal action.",
+        "visualCraftScore": 94,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "fintech-saas",
         "productivity"
       ]
     },
@@ -9880,6 +9939,63 @@
       ]
     },
     {
+      "id": "sec-intercom-com-hero",
+      "siteUrl": "https://www.intercom.com",
+      "pageUrl": "https://www.intercom.com/",
+      "hostname": "intercom.com",
+      "siteTitle": "Intercom | A complete system for human and AI customer service",
+      "kind": "hero",
+      "capturedAt": "2026-12-04T09:27:36.732Z",
+      "screenshotUrl": "/section-vault/intercom-com-hero.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 606
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#111111",
+        "accent": "#111111",
+        "borderColor": "#111111",
+        "width": 1440,
+        "height": 606,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "80px 16px",
+        "maxWidth": "1920px",
+        "radiusSample": "4px",
+        "headlineFont": "Saans",
+        "headlineSize": "64px",
+        "headlineTracking": "-2.4px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Fin",
+          "Start free trial",
+          "View demo"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "",
+      "vision": {
+        "archetype": "High-Contrast Centered Display Hero",
+        "summary": "Live-rendered hero from intercom.com combining airy neutral stone/white surfaces (#ffffff) with disciplined Saans hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×606px, padding 80px 16px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in Saans at 64px (tracking -2.4px) paired with #111111 primary ink.",
+          "Zero-clutter structural framing with 4px radii and subtle #111111 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a High-Contrast Centered Display Hero inspired by intercom.com's hero architecture: use a block wrapper (max-width 1920px, padding 80px 16px, gap normal) on background #ffffff with #111111 ink. Set the primary heading in Saans (64px, letter-spacing -2.4px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #111111 strictly for the primary focal action.",
+        "visualCraftScore": 92,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents"
+      ]
+    },
+    {
       "id": "sec-zed-dev-bento-features",
       "siteUrl": "https://zed.dev",
       "pageUrl": "https://zed.dev/",
@@ -10619,7 +10735,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "navbar",
-      "capturedAt": "2026-12-03T14:18:07.528Z",
+      "capturedAt": "2026-12-04T09:27:48.267Z",
       "screenshotUrl": "/section-vault/treg-to-navbar.jpg",
       "dimensions": {
         "width": 1440,
@@ -10677,7 +10793,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "cta-footer",
-      "capturedAt": "2026-12-03T14:18:08.174Z",
+      "capturedAt": "2026-12-04T09:27:48.882Z",
       "screenshotUrl": "/section-vault/treg-to-cta-footer.jpg",
       "dimensions": {
         "width": 1440,
@@ -10738,7 +10854,7 @@
       "hostname": "resiz.es",
       "siteTitle": "Platform, inference, services, and Resizes AI | Resizes",
       "kind": "navbar",
-      "capturedAt": "2026-12-03T14:18:07.086Z",
+      "capturedAt": "2026-12-04T09:27:48.041Z",
       "screenshotUrl": "/section-vault/resiz-es-navbar.jpg",
       "dimensions": {
         "width": 1440,
@@ -10796,7 +10912,7 @@
       "hostname": "resiz.es",
       "siteTitle": "Platform, inference, services, and Resizes AI | Resizes",
       "kind": "cta-footer",
-      "capturedAt": "2026-12-03T14:18:07.373Z",
+      "capturedAt": "2026-12-04T09:27:48.330Z",
       "screenshotUrl": "/section-vault/resiz-es-cta-footer.jpg",
       "dimensions": {
         "width": 1440,
@@ -14895,6 +15011,123 @@
       },
       "tags": [
         "ai-agents"
+      ]
+    },
+    {
+      "id": "sec-intercom-com-navbar",
+      "siteUrl": "https://www.intercom.com",
+      "pageUrl": "https://www.intercom.com/",
+      "hostname": "intercom.com",
+      "siteTitle": "Intercom | A complete system for human and AI customer service",
+      "kind": "navbar",
+      "capturedAt": "2026-12-04T09:27:36.489Z",
+      "screenshotUrl": "/section-vault/intercom-com-navbar.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 108
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#111111",
+        "accent": "#111111",
+        "borderColor": "#000000",
+        "width": 1440,
+        "height": 108,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "6px",
+        "headlineFont": "Saans",
+        "headlineSize": "16px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 1,
+        "ctaTexts": [
+          "Log in",
+          "Contact sales",
+          "View demo",
+          "Start free trial"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "",
+      "vision": {
+        "archetype": "Minimal Hairline Top Navigation Bar (108px)",
+        "summary": "Live-rendered navbar from intercom.com combining airy neutral stone/white surfaces (#ffffff) with disciplined Saans hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×108px, padding 0px 0px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in Saans at 16px (tracking normal) paired with #111111 primary ink.",
+          "Zero-clutter structural framing with 6px radii and subtle #000000 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Minimal Hairline Top Navigation Bar (108px) inspired by intercom.com's navbar architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #ffffff with #111111 ink. Set the primary heading in Saans (16px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #111111 strictly for the primary focal action.",
+        "visualCraftScore": 89,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents"
+      ]
+    },
+    {
+      "id": "sec-intercom-com-cta-footer",
+      "siteUrl": "https://www.intercom.com",
+      "pageUrl": "https://www.intercom.com/",
+      "hostname": "intercom.com",
+      "siteTitle": "Intercom | A complete system for human and AI customer service",
+      "kind": "cta-footer",
+      "capturedAt": "2026-12-04T09:27:37.028Z",
+      "screenshotUrl": "/section-vault/intercom-com-cta-footer.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 606
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#000000",
+        "accent": "#faf9f6",
+        "borderColor": "#111111",
+        "width": 1440,
+        "height": 606,
+        "layoutMode": "flex",
+        "gridColumns": null,
+        "gap": "0px",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "2px",
+        "headlineFont": "Saans",
+        "headlineSize": "16px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Inbox",
+          "Live Chat",
+          "Copilot",
+          "Tickets"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<footer data-layout=\"flex column\">\n  <div data-layout=\"grid cols-5 gap-24px\">\n    <div>\n      <div data-layout=\"flex column gap-12px\">\n        <span>Helpdesk features</span>\n      </div>\n      <div data-layout=\"flex column gap-12px\">\n        <span>Fin features</span>\n      </div>\n    </div>\n    <div>\n      <div data-layout=\"flex column gap-12px\">\n        <span>Pricing</span>\n      </div>\n      <div data-layout=\"flex column gap-12px\">\n        <span>Solutions</span>\n      </div>\n      <div data-layout=\"flex column gap-12px\">\n        <span>Learn</span>\n      </div>\n    </div>\n    <div>\n      <div data-layout=\"flex column gap-12px\">\n        <span>Evaluate</span>\n      </div>\n      <div data-layout=\"flex column gap-12px\">\n        <span>Support</span>\n      </div>\n      <div data-layout=\"flex column gap-12px\">\n        <span>Programs</span>\n      </div>\n    </div>\n    <div>\n      <div data-layout=\"flex column gap-12px\">\n        <span>Intercom in action</span>\n      </div>\n      <div data-layout=\"flex column gap-12px\">\n        <span>Company</span>\n      </div>\n    </div>\n  </div>\n  <div data-layout=\"flex\">\n    <div data-layout=\"flex gap-normal\">\n      <div data-layout=\"flex gap-12px\">\n        <a>Terms</a>\n        <a>Privacy</a>\n        <a>Security</a>\n      </div>\n      <div data-layout=\"flex\">\n        <button>Your Privacy Choices</button>\n      </div>\n    </div>\n  </div>\n</footer>",
+      "vision": {
+        "archetype": "Architectural Conversion Band & Multi-Column Sitemap Footer",
+        "summary": "Live-rendered cta-footer from intercom.com combining airy neutral stone/white surfaces (#ffffff) with disciplined Saans hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "FLEX container (1440×606px, padding 0px 0px, gap 0px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in Saans at 16px (tracking normal) paired with #000000 primary ink.",
+          "Zero-clutter structural framing with 2px radii and subtle #111111 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Architectural Conversion Band & Multi-Column Sitemap Footer inspired by intercom.com's cta-footer architecture: use a flex wrapper (max-width 1440px, padding 0px 0px, gap 0px) on background #ffffff with #000000 ink. Set the primary heading in Saans (16px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #faf9f6 strictly for the primary focal action.",
+        "visualCraftScore": 89,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents",
+        "fintech-saas"
       ]
     }
   ]
