@@ -1,11 +1,11 @@
 {
-  "lastVisualScanAt": "2026-12-04T09:27:51.189Z",
+  "lastVisualScanAt": "2026-12-04T20:11:11.998Z",
   "visionEngine": "playwright-computed-geometry (set GEMINI_API_KEY for Gemini 4 Hydrogen Vision)",
-  "totalSections": 245,
+  "totalSections": 247,
   "countsByKind": {
     "pricing": 40,
-    "bento-features": 28,
-    "hero": 67,
+    "bento-features": 29,
+    "hero": 68,
     "cta-footer": 55,
     "navbar": 55
   },
@@ -922,6 +922,70 @@
       },
       "tags": [
         "fintech-saas"
+      ]
+    },
+    {
+      "id": "sec-scootch-dev-bento-features",
+      "siteUrl": "https://www.scootch.dev",
+      "pageUrl": "https://www.scootch.dev/",
+      "hostname": "scootch.dev",
+      "siteTitle": "Scootch — Design QA inspector for agent-built React apps",
+      "kind": "bento-features",
+      "capturedAt": "2026-12-04T20:11:00.963Z",
+      "screenshotUrl": "/section-vault/scootch-dev-bento-features.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 1108
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#000000",
+        "accent": "#000000",
+        "borderColor": "#e9ecef",
+        "width": 1440,
+        "height": 1108,
+        "layoutMode": "grid",
+        "gridColumns": "2 tracks",
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "8px",
+        "headlineFont": "ABC Areal",
+        "headlineSize": "61px",
+        "headlineTracking": "-2.44224px",
+        "backdropFilter": "none",
+        "childCardCount": 4,
+        "ctaTexts": [
+          "Prompt",
+          "npm",
+          "Next.js",
+          "Vite"
+        ],
+        "activeAnimations": [
+          {
+            "name": "ui-shimmer",
+            "duration": 2000,
+            "easing": "linear"
+          }
+        ]
+      },
+      "cleanDom": "<section data-layout=\"grid cols-2\">\n  <div data-layout=\"flex column gap-20px\">\n    <h2 data-layout=\"flex column\" data-type=\"ABC Areal 61px/-2.44224px\">\n      <span>See what’s off</span>\n      <span>and fix it fast</span>\n    </h2>\n    <p>Keep the speed of building with an agent, without losing the fidelity. Here’s how to add i</p>\n  </div>\n</section>",
+      "vision": {
+        "archetype": "Modular 4-Cell Bento Architecture",
+        "summary": "Live-rendered bento-features from scootch.dev combining airy neutral stone/white surfaces (#ffffff) with disciplined ABC Areal hierarchy and 4 structured sub-modules.",
+        "layoutMechanics": "GRID container (1440×1108px, padding 0px 0px) using 4-column composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in ABC Areal at 61px (tracking -2.44224px) paired with #000000 primary ink.",
+          "Zero-clutter structural framing with 8px radii and subtle #e9ecef hairlines.",
+          "GPU-friendly motion choreography (1 live WAAPI timelines, primary easing linear)."
+        ],
+        "agentRecreationPrompt": "Build a Modular 4-Cell Bento Architecture inspired by scootch.dev's bento-features architecture: use a grid wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #ffffff with #000000 ink. Set the primary heading in ABC Areal (61px, letter-spacing -2.44224px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #000000 strictly for the primary focal action.",
+        "visualCraftScore": 97,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents"
       ]
     },
     {
@@ -2641,7 +2705,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "hero",
-      "capturedAt": "2026-12-04T09:27:48.554Z",
+      "capturedAt": "2026-12-04T20:11:09.692Z",
       "screenshotUrl": "/section-vault/treg-to-hero.jpg",
       "dimensions": {
         "width": 1440,
@@ -2731,7 +2795,7 @@
       "hostname": "treg.to",
       "siteTitle": "Pricing — pay per call, no markup, first $1.00 free | treg.to",
       "kind": "pricing",
-      "capturedAt": "2026-12-04T09:27:50.698Z",
+      "capturedAt": "2026-12-04T20:11:11.777Z",
       "screenshotUrl": "/section-vault/treg-to-pricing.jpg",
       "dimensions": {
         "width": 1104,
@@ -2789,7 +2853,7 @@
       "hostname": "resiz.es",
       "siteTitle": "Products | Resizes",
       "kind": "pricing",
-      "capturedAt": "2026-12-04T09:27:50.455Z",
+      "capturedAt": "2026-12-04T20:11:11.907Z",
       "screenshotUrl": "/section-vault/resiz-es-pricing.jpg",
       "dimensions": {
         "width": 900,
@@ -9996,6 +10060,66 @@
       ]
     },
     {
+      "id": "sec-scootch-dev-hero",
+      "siteUrl": "https://www.scootch.dev",
+      "pageUrl": "https://www.scootch.dev/",
+      "hostname": "scootch.dev",
+      "siteTitle": "Scootch — Design QA inspector for agent-built React apps",
+      "kind": "hero",
+      "capturedAt": "2026-12-04T20:11:00.666Z",
+      "screenshotUrl": "/section-vault/scootch-dev-hero.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 1168
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#000000",
+        "accent": "#000000",
+        "borderColor": "#e9ecef",
+        "width": 1440,
+        "height": 1168,
+        "layoutMode": "grid",
+        "gridColumns": "2 tracks",
+        "gap": "normal 16px",
+        "padding": "0px 12px",
+        "maxWidth": "1440px",
+        "radiusSample": "40px",
+        "headlineFont": "ABC Areal",
+        "headlineSize": "61px",
+        "headlineTracking": "-2.44224px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Documentation ↗",
+          "Changelog ↗",
+          "Install",
+          "( B )See your tokens in context"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<header data-layout=\"grid cols-2 gap-normal\">\n  <nav data-layout=\"flex\">\n    <a data-layout=\"flex\" data-cta=\"bg:#ffffff r:40px\">Documentation ↗</a>\n    <a data-layout=\"flex\" data-cta=\"bg:#ffffff r:40px\">Changelog ↗</a>\n    <a data-layout=\"flex\" data-cta=\"bg:#000000 r:0px\">Install</a>\n  </nav>\n  <div data-layout=\"flex\">\n    <p>\n      <span>+</span>\n      <span>+</span>\n      <span>+</span>\n      <span>+</span>\n    </p>\n    <h1 data-type=\"ABC Areal 61px/-2.44224px\">\n      <span>\n        ⁠\n        <span>Precision</span>\n        <span>design</span>\n        <span>feedback</span>\n        <span>for</span>\n      </span>\n    </h1>\n    <div data-layout=\"flex column gap-40px\">\n      <p>Scootch cuts design QA in half by bringing the design environment into your code. Change s</p>\n    </div>\n  </div>\n      <div data-layout=\"flex\">\n        <span>180</span>\n      </div>\n</header>",
+      "vision": {
+        "archetype": "High-Contrast Centered Display Hero",
+        "summary": "Live-rendered hero from scootch.dev combining airy neutral stone/white surfaces (#ffffff) with disciplined ABC Areal hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "GRID container (1440×1168px, padding 0px 12px, gap normal 16px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in ABC Areal at 61px (tracking -2.44224px) paired with #000000 primary ink.",
+          "Zero-clutter structural framing with 40px radii and subtle #e9ecef hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a High-Contrast Centered Display Hero inspired by scootch.dev's hero architecture: use a grid wrapper (max-width 1440px, padding 0px 12px, gap normal 16px) on background #ffffff with #000000 ink. Set the primary heading in ABC Areal (61px, letter-spacing -2.44224px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #000000 strictly for the primary focal action.",
+        "visualCraftScore": 92,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents",
+        "devtools",
+        "docs"
+      ]
+    },
+    {
       "id": "sec-zed-dev-bento-features",
       "siteUrl": "https://zed.dev",
       "pageUrl": "https://zed.dev/",
@@ -10735,7 +10859,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "navbar",
-      "capturedAt": "2026-12-04T09:27:48.267Z",
+      "capturedAt": "2026-12-04T20:11:09.337Z",
       "screenshotUrl": "/section-vault/treg-to-navbar.jpg",
       "dimensions": {
         "width": 1440,
@@ -10793,7 +10917,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "cta-footer",
-      "capturedAt": "2026-12-04T09:27:48.882Z",
+      "capturedAt": "2026-12-04T20:11:09.984Z",
       "screenshotUrl": "/section-vault/treg-to-cta-footer.jpg",
       "dimensions": {
         "width": 1440,
@@ -10854,7 +10978,7 @@
       "hostname": "resiz.es",
       "siteTitle": "Platform, inference, services, and Resizes AI | Resizes",
       "kind": "navbar",
-      "capturedAt": "2026-12-04T09:27:48.041Z",
+      "capturedAt": "2026-12-04T20:11:09.574Z",
       "screenshotUrl": "/section-vault/resiz-es-navbar.jpg",
       "dimensions": {
         "width": 1440,
@@ -10912,7 +11036,7 @@
       "hostname": "resiz.es",
       "siteTitle": "Platform, inference, services, and Resizes AI | Resizes",
       "kind": "cta-footer",
-      "capturedAt": "2026-12-04T09:27:48.330Z",
+      "capturedAt": "2026-12-04T20:11:09.875Z",
       "screenshotUrl": "/section-vault/resiz-es-cta-footer.jpg",
       "dimensions": {
         "width": 1440,
