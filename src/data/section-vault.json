@@ -1,13 +1,13 @@
 {
-  "lastVisualScanAt": "2026-12-04T20:11:11.998Z",
+  "lastVisualScanAt": "2026-12-05T05:30:34.252Z",
   "visionEngine": "playwright-computed-geometry (set GEMINI_API_KEY for Gemini 4 Hydrogen Vision)",
-  "totalSections": 247,
+  "totalSections": 253,
   "countsByKind": {
-    "pricing": 40,
+    "pricing": 41,
     "bento-features": 29,
-    "hero": 68,
-    "cta-footer": 55,
-    "navbar": 55
+    "hero": 70,
+    "cta-footer": 57,
+    "navbar": 56
   },
   "sections": [
     {
@@ -981,6 +981,70 @@
           "GPU-friendly motion choreography (1 live WAAPI timelines, primary easing linear)."
         ],
         "agentRecreationPrompt": "Build a Modular 4-Cell Bento Architecture inspired by scootch.dev's bento-features architecture: use a grid wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #ffffff with #000000 ink. Set the primary heading in ABC Areal (61px, letter-spacing -2.44224px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #000000 strictly for the primary focal action.",
+        "visualCraftScore": 97,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents"
+      ]
+    },
+    {
+      "id": "sec-nashra-ai-pricing",
+      "siteUrl": "https://nashra.ai",
+      "pageUrl": "https://nashra.ai/pricing",
+      "hostname": "nashra.ai",
+      "siteTitle": "Nashra · The Expert Hub",
+      "kind": "pricing",
+      "capturedAt": "2026-12-05T05:30:22.676Z",
+      "screenshotUrl": "/section-vault/nashra-ai-pricing.jpg",
+      "dimensions": {
+        "width": 1220,
+        "height": 1160
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#fdfcfc",
+        "ink": "#000000",
+        "accent": "#1a5cff",
+        "borderColor": "#e5e5e5",
+        "width": 1220,
+        "height": 1160,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "120px 0px",
+        "maxWidth": "1220px",
+        "radiusSample": "999px",
+        "headlineFont": "Thmanyah Sans",
+        "headlineSize": "46px",
+        "headlineTracking": "-1.012px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Continue with Google",
+          "Continue with email",
+          "Skip to content",
+          "Start hereStart here"
+        ],
+        "activeAnimations": [
+          {
+            "name": "v9-motion_rise__XXWPC",
+            "duration": 900,
+            "easing": "linear"
+          }
+        ]
+      },
+      "cleanDom": "<section>\n    <div data-layout=\"flex column\">\n      <h1 data-type=\"Thmanyah Sans 46px/-1.012px\">The Expert Hub.</h1>\n      <p>\n        A newsletter and website in one publishing hub, built for experts and\n        <mark>run by your AI agent.</mark>\n      </p>\n      <div data-layout=\"flex gap-10px\">\n        <a data-layout=\"flex gap-10px\" data-cta=\"bg:#1a5cff r:999px\">Continue with Google</a>\n        <a data-layout=\"flex gap-8px\" data-cta=\"bg:#ffffff r:999px\">Continue with email</a>\n      </div>\n      <p>Free up to 500 subscribers · Your Hub is live in 30 minutes</p>\n    </div>\n</section>",
+      "vision": {
+        "archetype": "Structured Usage & Plan Comparison Grid",
+        "summary": "Live-rendered pricing from nashra.ai combining airy neutral stone/white surfaces (#fdfcfc) with disciplined Thmanyah Sans hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1220×1160px, padding 120px 0px) using centered single-rail composition on a crisp editorial light #fdfcfc canvas.",
+        "microDetails": [
+          "Display typography set in Thmanyah Sans at 46px (tracking -1.012px) paired with #000000 primary ink.",
+          "Zero-clutter structural framing with 999px radii and subtle #e5e5e5 hairlines.",
+          "GPU-friendly motion choreography (1 live WAAPI timelines, primary easing linear)."
+        ],
+        "agentRecreationPrompt": "Build a Structured Usage & Plan Comparison Grid inspired by nashra.ai's pricing architecture: use a block wrapper (max-width 1220px, padding 120px 0px, gap normal) on background #fdfcfc with #000000 ink. Set the primary heading in Thmanyah Sans (46px, letter-spacing -1.012px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #1a5cff strictly for the primary focal action.",
         "visualCraftScore": 97,
         "analysisEngine": "playwright-computed-geometry"
       },
@@ -2699,13 +2763,167 @@
       ]
     },
     {
+      "id": "sec-nashra-ai-hero",
+      "siteUrl": "https://nashra.ai",
+      "pageUrl": "https://nashra.ai/",
+      "hostname": "nashra.ai",
+      "siteTitle": "Nashra · The Expert Hub",
+      "kind": "hero",
+      "capturedAt": "2026-12-05T05:30:20.776Z",
+      "screenshotUrl": "/section-vault/nashra-ai-hero.jpg",
+      "dimensions": {
+        "width": 1220,
+        "height": 1160
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#fdfcfc",
+        "ink": "#000000",
+        "accent": "#1a5cff",
+        "borderColor": "#e5e5e5",
+        "width": 1220,
+        "height": 1160,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "120px 0px",
+        "maxWidth": "1220px",
+        "radiusSample": "999px",
+        "headlineFont": "Thmanyah Sans",
+        "headlineSize": "46px",
+        "headlineTracking": "-1.012px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Continue with Google",
+          "Continue with email",
+          "Skip to content",
+          "Start hereStart here"
+        ],
+        "activeAnimations": [
+          {
+            "name": "v9-motion_rise__XXWPC",
+            "duration": 900,
+            "easing": "linear"
+          }
+        ]
+      },
+      "cleanDom": "<section>\n    <div data-layout=\"flex column\">\n      <h1 data-type=\"Thmanyah Sans 46px/-1.012px\">The Expert Hub.</h1>\n      <p>\n        A newsletter and website in one publishing hub, built for experts and\n        <mark>run by your AI agent.</mark>\n      </p>\n      <div data-layout=\"flex gap-10px\">\n        <a data-layout=\"flex gap-10px\" data-cta=\"bg:#1a5cff r:999px\">Continue with Google</a>\n        <a data-layout=\"flex gap-8px\" data-cta=\"bg:#ffffff r:999px\">Continue with email</a>\n      </div>\n      <p>Free up to 500 subscribers · Your Hub is live in 30 minutes</p>\n    </div>\n</section>",
+      "vision": {
+        "archetype": "High-Contrast Centered Display Hero",
+        "summary": "Live-rendered hero from nashra.ai combining airy neutral stone/white surfaces (#fdfcfc) with disciplined Thmanyah Sans hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1220×1160px, padding 120px 0px) using centered single-rail composition on a crisp editorial light #fdfcfc canvas.",
+        "microDetails": [
+          "Display typography set in Thmanyah Sans at 46px (tracking -1.012px) paired with #000000 primary ink.",
+          "Zero-clutter structural framing with 999px radii and subtle #e5e5e5 hairlines.",
+          "GPU-friendly motion choreography (1 live WAAPI timelines, primary easing linear)."
+        ],
+        "agentRecreationPrompt": "Build a High-Contrast Centered Display Hero inspired by nashra.ai's hero architecture: use a block wrapper (max-width 1220px, padding 120px 0px, gap normal) on background #fdfcfc with #000000 ink. Set the primary heading in Thmanyah Sans (46px, letter-spacing -1.012px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #1a5cff strictly for the primary focal action.",
+        "visualCraftScore": 95,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents"
+      ]
+    },
+    {
+      "id": "sec-plastic-audio-hero",
+      "siteUrl": "https://plastic.audio",
+      "pageUrl": "https://plastic.audio/",
+      "hostname": "plastic.audio",
+      "siteTitle": "Plastic: apps for people who make music",
+      "kind": "hero",
+      "capturedAt": "2026-12-05T05:30:26.765Z",
+      "screenshotUrl": "/section-vault/plastic-audio-hero.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 2636
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#0a0a0a",
+        "ink": "#ededed",
+        "accent": "#151515",
+        "borderColor": "#ededed",
+        "width": 1440,
+        "height": 2636,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 36px",
+        "maxWidth": "1440px",
+        "radiusSample": "22px",
+        "headlineFont": "Uncut Sans",
+        "headlineSize": "88px",
+        "headlineTracking": "-1.76px",
+        "backdropFilter": "none",
+        "childCardCount": 5,
+        "ctaTexts": [
+          "PlasticPlastic",
+          "Clips",
+          "DOT Audio Recorder",
+          "12345678Chord Pad"
+        ],
+        "activeAnimations": [
+          {
+            "name": "pxrise",
+            "duration": 900,
+            "easing": "linear"
+          },
+          {
+            "name": "pxrise",
+            "duration": 900,
+            "easing": "linear"
+          },
+          {
+            "name": "pxh1",
+            "duration": 24000,
+            "easing": "linear"
+          },
+          {
+            "name": "pxh2",
+            "duration": 24000,
+            "easing": "linear"
+          },
+          {
+            "name": "pxh3",
+            "duration": 24000,
+            "easing": "linear"
+          },
+          {
+            "name": "pxrise",
+            "duration": 900,
+            "easing": "linear"
+          }
+        ]
+      },
+      "cleanDom": "<div>\n  <header data-layout=\"flex gap-16px\">\n    <div data-layout=\"flex gap-6px\">\n      <button data-layout=\"flex gap-10px\" data-cta=\"ghost r:22px\">\n        <span>Plastic</span>\n      </button>\n    </div>\n  </header>\n  <main>\n    <h1 data-type=\"Uncut Sans 88px/-1.76px\">Apps for people who make music.</h1>\n    <p>Plastic is a small studio run by an artist. Each app does one job well.</p>\n    <section data-layout=\"grid cols-2 gap-24px\">\n      <a data-layout=\"flex column\" data-cta=\"bg:#151515 r:28px\">\n        <p>Turns one song into every ad worth testing, cut on the beat.</p>\n      </a>\n      <a data-layout=\"flex column\" data-cta=\"bg:#151515 r:28px\">\n        <p>Records whatever your Mac is playing, with its key, tempo and chords.</p>\n      </a>\n      <a data-layout=\"flex column\" data-cta=\"bg:#151515 r:28px\">\n        <p>Plays the chords of any key in your menu bar and saves what you play as audio, MIDI or vid</p>\n      </a>\n      <a data-layout=\"flex column\" data-cta=\"bg:#151515 r:28px\">\n        <p>Plays drums in your menu bar and saves each beat as audio, MIDI or video.</p>\n      </a>\n      <a data-layout=\"flex column\" data-cta=\"bg:#151515 r:28px\">\n        <p>Tags your songs right and saves the tags into your own files.</p>\n      </a>\n    </section>\n  </main>\n  <footer data-layout=\"flex gap-18px\">\n    <span>\n      © 2026 Made by\n      <a>Plastic</a>\n    </span>\n    <nav data-layout=\"flex gap-36px\">\n      <a>Support</a>\n      <a>Free tools</a>\n      <a>Guides</a>\n      <a>Privacy</a>\n      <a>Terms</a>\n      <a>Refunds</a>\n    </nav>\n  </footer>\n</div>",
+      "vision": {
+        "archetype": "Asymmetric Split Editorial Hero (4-column)",
+        "summary": "Live-rendered hero from plastic.audio combining high-contrast obsidian surfaces (#0a0a0a) with disciplined Uncut Sans hierarchy and 5 structured sub-modules.",
+        "layoutMechanics": "BLOCK container (1440×2636px, padding 0px 36px) using 4-column composition on a deep low-glare dark #0a0a0a canvas.",
+        "microDetails": [
+          "Display typography set in Uncut Sans at 88px (tracking -1.76px) paired with #ededed primary ink.",
+          "Zero-clutter structural framing with 22px radii and subtle #ededed hairlines.",
+          "GPU-friendly motion choreography (6 live WAAPI timelines, primary easing linear)."
+        ],
+        "agentRecreationPrompt": "Build a Asymmetric Split Editorial Hero (4-column) inspired by plastic.audio's hero architecture: use a block wrapper (max-width 1440px, padding 0px 36px, gap normal) on background #0a0a0a with #ededed ink. Set the primary heading in Uncut Sans (88px, letter-spacing -1.76px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #151515 strictly for the primary focal action.",
+        "visualCraftScore": 95,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents",
+        "docs"
+      ]
+    },
+    {
       "id": "sec-treg-to-hero",
       "siteUrl": "https://treg.to",
       "pageUrl": "https://treg.to/",
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "hero",
-      "capturedAt": "2026-12-04T20:11:09.692Z",
+      "capturedAt": "2026-12-05T05:30:32.003Z",
       "screenshotUrl": "/section-vault/treg-to-hero.jpg",
       "dimensions": {
         "width": 1440,
@@ -2795,7 +3013,7 @@
       "hostname": "treg.to",
       "siteTitle": "Pricing — pay per call, no markup, first $1.00 free | treg.to",
       "kind": "pricing",
-      "capturedAt": "2026-12-04T20:11:11.777Z",
+      "capturedAt": "2026-12-05T05:30:34.164Z",
       "screenshotUrl": "/section-vault/treg-to-pricing.jpg",
       "dimensions": {
         "width": 1104,
@@ -10859,7 +11077,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "navbar",
-      "capturedAt": "2026-12-04T20:11:09.337Z",
+      "capturedAt": "2026-12-05T05:30:31.592Z",
       "screenshotUrl": "/section-vault/treg-to-navbar.jpg",
       "dimensions": {
         "width": 1440,
@@ -10917,7 +11135,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "cta-footer",
-      "capturedAt": "2026-12-04T20:11:09.984Z",
+      "capturedAt": "2026-12-05T05:30:32.314Z",
       "screenshotUrl": "/section-vault/treg-to-cta-footer.jpg",
       "dimensions": {
         "width": 1440,
@@ -15252,6 +15470,179 @@
       "tags": [
         "ai-agents",
         "fintech-saas"
+      ]
+    },
+    {
+      "id": "sec-nashra-ai-cta-footer",
+      "siteUrl": "https://nashra.ai",
+      "pageUrl": "https://nashra.ai/",
+      "hostname": "nashra.ai",
+      "siteTitle": "Nashra · The Expert Hub",
+      "kind": "cta-footer",
+      "capturedAt": "2026-12-05T05:30:21.041Z",
+      "screenshotUrl": "/section-vault/nashra-ai-cta-footer.jpg",
+      "dimensions": {
+        "width": 1220,
+        "height": 143
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#fdfcfc",
+        "ink": "#000000",
+        "accent": "#000000",
+        "borderColor": "#e5e5e5",
+        "width": 1220,
+        "height": 143,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 40px",
+        "maxWidth": "1220px",
+        "radiusSample": "10px",
+        "headlineFont": "Thmanyah Sans",
+        "headlineSize": "16px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Terms",
+          "Privacy",
+          "Status"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<footer>\n    <a data-cta=\"ghost r:10px\">\n      <img width=\"185\" height=\"40\" alt=\"Nashra - A Hub to productize your expertise | Pr\" />\n    </a>\n  <div data-layout=\"flex gap-24px\">\n    <nav data-layout=\"flex gap-10px\">\n      <a>Terms</a>\n      <a>Privacy</a>\n      <a>Status</a>\n    </nav>\n  </div>\n</footer>",
+      "vision": {
+        "archetype": "Architectural Conversion Band & Multi-Column Sitemap Footer",
+        "summary": "Live-rendered cta-footer from nashra.ai combining airy neutral stone/white surfaces (#fdfcfc) with disciplined Thmanyah Sans hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1220×143px, padding 0px 40px) using centered single-rail composition on a crisp editorial light #fdfcfc canvas.",
+        "microDetails": [
+          "Display typography set in Thmanyah Sans at 16px (tracking normal) paired with #000000 primary ink.",
+          "Zero-clutter structural framing with 10px radii and subtle #e5e5e5 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Architectural Conversion Band & Multi-Column Sitemap Footer inspired by nashra.ai's cta-footer architecture: use a block wrapper (max-width 1220px, padding 0px 40px, gap normal) on background #fdfcfc with #000000 ink. Set the primary heading in Thmanyah Sans (16px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #000000 strictly for the primary focal action.",
+        "visualCraftScore": 89,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents"
+      ]
+    },
+    {
+      "id": "sec-plastic-audio-navbar",
+      "siteUrl": "https://plastic.audio",
+      "pageUrl": "https://plastic.audio/",
+      "hostname": "plastic.audio",
+      "siteTitle": "Plastic: apps for people who make music",
+      "kind": "navbar",
+      "capturedAt": "2026-12-05T05:30:26.304Z",
+      "screenshotUrl": "/section-vault/plastic-audio-navbar.jpg",
+      "dimensions": {
+        "width": 870,
+        "height": 56
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#0a0a0a",
+        "ink": "#ededed",
+        "accent": "#ededed",
+        "borderColor": "#ededed",
+        "width": 870,
+        "height": 56,
+        "layoutMode": "flex",
+        "gridColumns": null,
+        "gap": "16px",
+        "padding": "0px 0px",
+        "maxWidth": "870px",
+        "radiusSample": "22px",
+        "headlineFont": "Uncut Sans",
+        "headlineSize": "16px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "PlasticPlastic",
+          "Clips",
+          "DOT Audio Recorder",
+          "12345678Chord Pad"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<header data-layout=\"flex gap-16px\">\n  <div data-layout=\"flex gap-6px\">\n    <button data-layout=\"flex gap-10px\" data-cta=\"ghost r:22px\">\n      <span>Plastic</span>\n    </button>\n  </div>\n</header>",
+      "vision": {
+        "archetype": "Minimal Hairline Top Navigation Bar (56px)",
+        "summary": "Live-rendered navbar from plastic.audio combining high-contrast obsidian surfaces (#0a0a0a) with disciplined Uncut Sans hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "FLEX container (870×56px, padding 0px 0px, gap 16px) using centered single-rail composition on a deep low-glare dark #0a0a0a canvas.",
+        "microDetails": [
+          "Display typography set in Uncut Sans at 16px (tracking normal) paired with #ededed primary ink.",
+          "Zero-clutter structural framing with 22px radii and subtle #ededed hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Minimal Hairline Top Navigation Bar (56px) inspired by plastic.audio's navbar architecture: use a flex wrapper (max-width 870px, padding 0px 0px, gap 16px) on background #0a0a0a with #ededed ink. Set the primary heading in Uncut Sans (16px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #ededed strictly for the primary focal action.",
+        "visualCraftScore": 89,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "modern-saas"
+      ]
+    },
+    {
+      "id": "sec-plastic-audio-cta-footer",
+      "siteUrl": "https://plastic.audio",
+      "pageUrl": "https://plastic.audio/",
+      "hostname": "plastic.audio",
+      "siteTitle": "Plastic: apps for people who make music",
+      "kind": "cta-footer",
+      "capturedAt": "2026-12-05T05:30:27.021Z",
+      "screenshotUrl": "/section-vault/plastic-audio-cta-footer.jpg",
+      "dimensions": {
+        "width": 1368,
+        "height": 213
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#0a0a0a",
+        "ink": "#a8a8a8",
+        "accent": "#a8a8a8",
+        "borderColor": "#a8a8a8",
+        "width": 1368,
+        "height": 213,
+        "layoutMode": "flex",
+        "gridColumns": null,
+        "gap": "18px",
+        "padding": "157px 0px",
+        "maxWidth": "1368px",
+        "radiusSample": "12px",
+        "headlineFont": "Uncut Sans",
+        "headlineSize": "16px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Plastic",
+          "Support",
+          "Free tools",
+          "Guides"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<footer data-layout=\"flex gap-18px\">\n  <span>\n    © 2026 Made by\n    <a>Plastic</a>\n  </span>\n  <nav data-layout=\"flex gap-36px\">\n    <a>Support</a>\n    <a>Free tools</a>\n    <a>Guides</a>\n    <a>Privacy</a>\n    <a>Terms</a>\n    <a>Refunds</a>\n  </nav>\n</footer>",
+      "vision": {
+        "archetype": "Architectural Conversion Band & Multi-Column Sitemap Footer",
+        "summary": "Live-rendered cta-footer from plastic.audio combining high-contrast obsidian surfaces (#0a0a0a) with disciplined Uncut Sans hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "FLEX container (1368×213px, padding 157px 0px, gap 18px) using centered single-rail composition on a deep low-glare dark #0a0a0a canvas.",
+        "microDetails": [
+          "Display typography set in Uncut Sans at 16px (tracking normal) paired with #a8a8a8 primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle #a8a8a8 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Architectural Conversion Band & Multi-Column Sitemap Footer inspired by plastic.audio's cta-footer architecture: use a flex wrapper (max-width 1368px, padding 157px 0px, gap 18px) on background #0a0a0a with #a8a8a8 ink. Set the primary heading in Uncut Sans (16px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #a8a8a8 strictly for the primary focal action.",
+        "visualCraftScore": 89,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "docs"
       ]
     }
   ]
