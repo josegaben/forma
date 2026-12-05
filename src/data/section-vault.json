@@ -1,13 +1,13 @@
 {
-  "lastVisualScanAt": "2026-12-05T15:00:44.438Z",
+  "lastVisualScanAt": "2026-12-05T23:41:43.505Z",
   "visionEngine": "playwright-computed-geometry (set GEMINI_API_KEY for Gemini 4 Hydrogen Vision)",
-  "totalSections": 266,
+  "totalSections": 272,
   "countsByKind": {
-    "pricing": 43,
-    "bento-features": 32,
-    "hero": 72,
-    "cta-footer": 60,
-    "navbar": 59
+    "pricing": 44,
+    "bento-features": 33,
+    "hero": 74,
+    "cta-footer": 61,
+    "navbar": 60
   },
   "sections": [
     {
@@ -3133,7 +3133,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "hero",
-      "capturedAt": "2026-12-05T05:30:32.003Z",
+      "capturedAt": "2026-12-05T23:41:41.227Z",
       "screenshotUrl": "/section-vault/treg-to-hero.jpg",
       "dimensions": {
         "width": 1440,
@@ -3223,7 +3223,7 @@
       "hostname": "treg.to",
       "siteTitle": "Pricing — pay per call, no markup, first $1.00 free | treg.to",
       "kind": "pricing",
-      "capturedAt": "2026-12-05T05:30:34.164Z",
+      "capturedAt": "2026-12-05T23:41:43.432Z",
       "screenshotUrl": "/section-vault/treg-to-pricing.jpg",
       "dimensions": {
         "width": 1104,
@@ -6229,6 +6229,112 @@
       },
       "tags": [
         "ai-agents"
+      ]
+    },
+    {
+      "id": "sec-fruitful-com-bento-features",
+      "siteUrl": "https://www.fruitful.com",
+      "pageUrl": "https://www.fruitful.com/",
+      "hostname": "fruitful.com",
+      "siteTitle": "Fruitful - Your money, finally figured out",
+      "kind": "bento-features",
+      "capturedAt": "2026-12-05T23:41:40.569Z",
+      "screenshotUrl": "/section-vault/fruitful-com-bento-features.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 770
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#000000",
+        "accent": "#000000",
+        "borderColor": "#000000",
+        "width": 1440,
+        "height": 770,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "16px",
+        "headlineFont": "PP Neue Montreal",
+        "headlineSize": "40px",
+        "headlineTracking": "-0.4px",
+        "backdropFilter": "none",
+        "childCardCount": 1,
+        "ctaTexts": [],
+        "activeAnimations": []
+      },
+      "cleanDom": "",
+      "vision": {
+        "archetype": "Editorial Feature Showcase Split",
+        "summary": "Live-rendered bento-features from fruitful.com combining airy neutral stone/white surfaces (#ffffff) with disciplined PP Neue Montreal hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×770px, padding 0px 0px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in PP Neue Montreal at 40px (tracking -0.4px) paired with #000000 primary ink.",
+          "Zero-clutter structural framing with 16px radii and subtle #000000 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Editorial Feature Showcase Split inspired by fruitful.com's bento-features architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #ffffff with #000000 ink. Set the primary heading in PP Neue Montreal (40px, letter-spacing -0.4px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #000000 strictly for the primary focal action.",
+        "visualCraftScore": 94,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "modern-saas"
+      ]
+    },
+    {
+      "id": "sec-fruitful-com-pricing",
+      "siteUrl": "https://www.fruitful.com",
+      "pageUrl": "https://www.fruitful.com/pricing",
+      "hostname": "fruitful.com",
+      "siteTitle": "Fruitful — Pricing",
+      "kind": "pricing",
+      "capturedAt": "2026-12-05T23:41:42.503Z",
+      "screenshotUrl": "/section-vault/fruitful-com-pricing.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 1402
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#000000",
+        "accent": "#000000",
+        "borderColor": "#000000",
+        "width": 1440,
+        "height": 1402,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "32px",
+        "headlineFont": "Figtree Variable",
+        "headlineSize": "16px",
+        "headlineTracking": "-0.064px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [],
+        "activeAnimations": []
+      },
+      "cleanDom": "",
+      "vision": {
+        "archetype": "Structured Usage & Plan Comparison Grid",
+        "summary": "Live-rendered pricing from fruitful.com combining airy neutral stone/white surfaces (#ffffff) with disciplined Figtree Variable hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×1402px, padding 0px 0px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in Figtree Variable at 16px (tracking -0.064px) paired with #000000 primary ink.",
+          "Zero-clutter structural framing with 32px radii and subtle #000000 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Structured Usage & Plan Comparison Grid inspired by fruitful.com's pricing architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #ffffff with #000000 ink. Set the primary heading in Figtree Variable (16px, letter-spacing -0.064px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #000000 strictly for the primary focal action.",
+        "visualCraftScore": 94,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "fintech-saas"
       ]
     },
     {
@@ -10833,6 +10939,122 @@
       ]
     },
     {
+      "id": "sec-fruitful-com-hero",
+      "siteUrl": "https://www.fruitful.com",
+      "pageUrl": "https://www.fruitful.com/",
+      "hostname": "fruitful.com",
+      "siteTitle": "Fruitful - Your money, finally figured out",
+      "kind": "hero",
+      "capturedAt": "2026-12-05T23:41:40.227Z",
+      "screenshotUrl": "/section-vault/fruitful-com-hero.jpg",
+      "dimensions": {
+        "width": 746,
+        "height": 352
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#000000",
+        "accent": "#039855",
+        "borderColor": "#000000",
+        "width": 746,
+        "height": 352,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "746px",
+        "radiusSample": "24px",
+        "headlineFont": "Figtree Variable",
+        "headlineSize": "16px",
+        "headlineTracking": "-0.064px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Get organized",
+          "Save more",
+          "Pay off debt",
+          "Invest smarter"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<div>\n  <div data-layout=\"flex column gap-16px\">\n    <h1 data-type=\"PP Neue Montreal 68px/-0.68px\">\n      <div>Turn every paycheck</div>\n      <div>into peace of mind.</div>\n    </h1>\n      <p>Get a personalized money system that automatically puts every dollar to work. Bills, spend</p>\n  </div>\n  <div data-layout=\"flex column gap-24px\">\n    <div data-layout=\"flex gap-16px\">\n      <button data-layout=\"flex gap-8px\" data-cta=\"bg:#ffffff r:200px\">\n        <div>Get organized</div>\n      </button>\n      <button data-layout=\"flex gap-8px\" data-cta=\"bg:#ffffff r:200px\">\n        <div>Save more</div>\n      </button>\n      <button data-layout=\"flex gap-8px\" data-cta=\"bg:#ffffff r:200px\">\n        <div>Pay off debt</div>\n      </button>\n      <button data-layout=\"flex gap-8px\" data-cta=\"bg:#ffffff r:200px\">\n        <div>Invest smarter</div>\n      </button>\n      <button data-layout=\"flex gap-8px\" data-cta=\"bg:#ffffff r:200px\">\n        <div>End the stress</div>\n      </button>\n    </div>\n  </div>\n</div>",
+      "vision": {
+        "archetype": "High-Contrast Centered Display Hero",
+        "summary": "Live-rendered hero from fruitful.com combining airy neutral stone/white surfaces (#ffffff) with disciplined Figtree Variable hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (746×352px, padding 0px 0px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in Figtree Variable at 16px (tracking -0.064px) paired with #000000 primary ink.",
+          "Zero-clutter structural framing with 24px radii and subtle #000000 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a High-Contrast Centered Display Hero inspired by fruitful.com's hero architecture: use a block wrapper (max-width 746px, padding 0px 0px, gap normal) on background #ffffff with #000000 ink. Set the primary heading in Figtree Variable (16px, letter-spacing -0.064px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #039855 strictly for the primary focal action.",
+        "visualCraftScore": 92,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "modern-saas"
+      ]
+    },
+    {
+      "id": "sec-fruitful-com-cta-footer",
+      "siteUrl": "https://www.fruitful.com",
+      "pageUrl": "https://www.fruitful.com/",
+      "hostname": "fruitful.com",
+      "siteTitle": "Fruitful - Your money, finally figured out",
+      "kind": "cta-footer",
+      "capturedAt": "2026-12-05T23:41:40.834Z",
+      "screenshotUrl": "/section-vault/fruitful-com-cta-footer.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 452
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#000000",
+        "accent": "#000000",
+        "borderColor": "#000000",
+        "width": 1440,
+        "height": 452,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "12px",
+        "headlineFont": "Figtree Variable",
+        "headlineSize": "16px",
+        "headlineTracking": "-0.064px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Pricing",
+          "Save & Spend",
+          "Guidance",
+          "Invest"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "",
+      "vision": {
+        "archetype": "Architectural Conversion Band & Multi-Column Sitemap Footer",
+        "summary": "Live-rendered cta-footer from fruitful.com combining airy neutral stone/white surfaces (#ffffff) with disciplined Figtree Variable hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×452px, padding 0px 0px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in Figtree Variable at 16px (tracking -0.064px) paired with #000000 primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle #000000 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Architectural Conversion Band & Multi-Column Sitemap Footer inspired by fruitful.com's cta-footer architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #ffffff with #000000 ink. Set the primary heading in Figtree Variable (16px, letter-spacing -0.064px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #000000 strictly for the primary focal action.",
+        "visualCraftScore": 92,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "modern-saas"
+      ]
+    },
+    {
       "id": "sec-zed-dev-bento-features",
       "siteUrl": "https://zed.dev",
       "pageUrl": "https://zed.dev/",
@@ -11572,7 +11794,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "navbar",
-      "capturedAt": "2026-12-05T05:30:31.592Z",
+      "capturedAt": "2026-12-05T23:41:40.790Z",
       "screenshotUrl": "/section-vault/treg-to-navbar.jpg",
       "dimensions": {
         "width": 1440,
@@ -11630,7 +11852,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "cta-footer",
-      "capturedAt": "2026-12-05T05:30:32.314Z",
+      "capturedAt": "2026-12-05T23:41:41.616Z",
       "screenshotUrl": "/section-vault/treg-to-cta-footer.jpg",
       "dimensions": {
         "width": 1440,
@@ -16429,6 +16651,124 @@
       },
       "tags": [
         "modern-saas"
+      ]
+    },
+    {
+      "id": "sec-aitormurillo-com-navbar",
+      "siteUrl": "https://aitormurillo.com",
+      "pageUrl": "https://aitormurillo.com/",
+      "hostname": "aitormurillo.com",
+      "siteTitle": "Aitor Murillo – Front-end developer in Barcelona",
+      "kind": "navbar",
+      "capturedAt": "2026-12-05T23:41:29.746Z",
+      "screenshotUrl": "/section-vault/aitormurillo-com-navbar.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 72
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#000000",
+        "ink": "#ffffff",
+        "accent": "#ffffff",
+        "borderColor": "#ffffff",
+        "width": 1440,
+        "height": 72,
+        "layoutMode": "grid",
+        "gridColumns": "12 tracks",
+        "gap": "20px 10px",
+        "padding": "20px 20px",
+        "maxWidth": "100%",
+        "radiusSample": "12px",
+        "headlineFont": "Geist Mono",
+        "headlineSize": "12px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Aitor Murillo",
+          "+ Menu",
+          "Archive",
+          "About"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<header data-layout=\"grid cols-12 gap-20px\">\n  <h1 data-type=\"Geist Mono 12px/normal\">\n    <a>Aitor Murillo</a>\n  </h1>\n    <p>Design-accurate frontend. Based in Barcelona, available worldwide.</p>\n  <div data-layout=\"flex\">\n    <nav>\n      <a>en</a>\n      <a>es</a>\n      <a>ca</a>\n    </nav>\n  </div>\n  <time>\n    <span>Sun 6 Dec 00:41</span>\n    <span>GMT+1</span>\n  </time>\n</header>",
+      "vision": {
+        "archetype": "Minimal Hairline Top Navigation Bar (72px)",
+        "summary": "Live-rendered navbar from aitormurillo.com combining high-contrast obsidian surfaces (#000000) with disciplined Geist Mono hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "GRID container (1440×72px, padding 20px 20px, gap 20px 10px) using centered single-rail composition on a deep low-glare dark #000000 canvas.",
+        "microDetails": [
+          "Display typography set in Geist Mono at 12px (tracking normal) paired with #ffffff primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle #ffffff hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Minimal Hairline Top Navigation Bar (72px) inspired by aitormurillo.com's navbar architecture: use a grid wrapper (max-width 100%, padding 20px 20px, gap 20px 10px) on background #000000 with #ffffff ink. Set the primary heading in Geist Mono (12px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #ffffff strictly for the primary focal action.",
+        "visualCraftScore": 89,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents",
+        "devtools"
+      ]
+    },
+    {
+      "id": "sec-aitormurillo-com-hero",
+      "siteUrl": "https://aitormurillo.com",
+      "pageUrl": "https://aitormurillo.com/",
+      "hostname": "aitormurillo.com",
+      "siteTitle": "Aitor Murillo – Front-end developer in Barcelona",
+      "kind": "hero",
+      "capturedAt": "2026-12-05T23:41:29.952Z",
+      "screenshotUrl": "/section-vault/aitormurillo-com-hero.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#000000",
+        "ink": "#ffffff",
+        "accent": "#ffffff",
+        "borderColor": "#000000",
+        "width": 1440,
+        "height": 900,
+        "layoutMode": "flex",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "12px",
+        "headlineFont": "Geist Mono",
+        "headlineSize": "12px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Aitor Murillo",
+          "+ Menu",
+          "Archive",
+          "About"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<div data-layout=\"flex column\">\n  <header data-layout=\"grid cols-12 gap-20px\">\n    <h1 data-type=\"Geist Mono 12px/normal\">\n      <a>Aitor Murillo</a>\n    </h1>\n      <p>Design-accurate frontend. Based in Barcelona, available worldwide.</p>\n    <div data-layout=\"flex\">\n      <nav>\n        <a>en</a>\n        <a>es</a>\n        <a>ca</a>\n      </nav>\n    </div>\n    <time>\n      <span>Sun 6 Dec 00:41</span>\n      <span>GMT+1</span>\n    </time>\n  </header>\n  <main data-layout=\"flex column\">\n    <section>\n        <canvas width=\"1728\" height=\"1080\" alt=\"visual-asset\" />\n        <canvas width=\"1728\" height=\"1080\" alt=\"visual-asset\" />\n        <canvas width=\"1728\" height=\"1080\" alt=\"visual-asset\" />\n    </section>\n  </main>\n</div>",
+      "vision": {
+        "archetype": "High-Contrast Centered Display Hero",
+        "summary": "Live-rendered hero from aitormurillo.com combining high-contrast obsidian surfaces (#000000) with disciplined Geist Mono hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "FLEX container (1440×900px, padding 0px 0px) using centered single-rail composition on a deep low-glare dark #000000 canvas.",
+        "microDetails": [
+          "Display typography set in Geist Mono at 12px (tracking normal) paired with #ffffff primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle #000000 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a High-Contrast Centered Display Hero inspired by aitormurillo.com's hero architecture: use a flex wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #000000 with #ffffff ink. Set the primary heading in Geist Mono (12px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #ffffff strictly for the primary focal action.",
+        "visualCraftScore": 89,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents",
+        "devtools"
       ]
     }
   ]
