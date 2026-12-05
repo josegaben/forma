@@ -1,13 +1,13 @@
 {
-  "lastVisualScanAt": "2026-12-05T05:30:34.252Z",
+  "lastVisualScanAt": "2026-12-05T15:00:44.438Z",
   "visionEngine": "playwright-computed-geometry (set GEMINI_API_KEY for Gemini 4 Hydrogen Vision)",
-  "totalSections": 253,
+  "totalSections": 266,
   "countsByKind": {
-    "pricing": 41,
-    "bento-features": 29,
-    "hero": 70,
-    "cta-footer": 57,
-    "navbar": 56
+    "pricing": 43,
+    "bento-features": 32,
+    "hero": 72,
+    "cta-footer": 60,
+    "navbar": 59
   },
   "sections": [
     {
@@ -1050,6 +1050,129 @@
       },
       "tags": [
         "ai-agents"
+      ]
+    },
+    {
+      "id": "sec-pravex-app-pricing",
+      "siteUrl": "https://pravex.app",
+      "pageUrl": "https://pravex.app/",
+      "hostname": "pravex.app",
+      "siteTitle": "Free Pro Charts for Gold, Forex, Indices and Crypto | Pravex",
+      "kind": "pricing",
+      "capturedAt": "2026-12-05T15:00:01.535Z",
+      "screenshotUrl": "/section-vault/pravex-app-pricing.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 1468
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#000000",
+        "ink": "#ffffff",
+        "accent": "#ffffff",
+        "borderColor": "#262626",
+        "width": 1440,
+        "height": 1468,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "168px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "24px",
+        "headlineFont": "-apple-system",
+        "headlineSize": "72px",
+        "headlineTracking": "-2.88px",
+        "backdropFilter": "none",
+        "childCardCount": 1,
+        "ctaTexts": [
+          "Open chart",
+          "Show all 32 features",
+          "Open the chart"
+        ],
+        "activeAnimations": [
+          {
+            "name": "ring-turn",
+            "duration": 70000,
+            "easing": "linear"
+          }
+        ]
+      },
+      "cleanDom": "<section>\n  <div>\n    <div data-layout=\"flex column\">\n      <h2 data-type=\"-apple-system 72px/-2.88px\">\n        Their top plan.\n        <span data-layout=\"flex\">Pravex vs TradingView</span>\n        <em>Our free one.</em>\n      </h2>\n      <p>Pravex is a free alternative to TradingView's paid plans. Here is what only Pravex has, th</p>\n    </div>\n    <div data-layout=\"flex\">\n      <button data-layout=\"flex gap-10px\" data-cta=\"ghost r:999px\">Show all 32 features</button>\n    </div>\n  </div>\n</section>",
+      "vision": {
+        "archetype": "Structured Usage & Plan Comparison Grid",
+        "summary": "Live-rendered pricing from pravex.app combining high-contrast obsidian surfaces (#000000) with disciplined -apple-system hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×1468px, padding 168px 0px) using centered single-rail composition on a deep low-glare dark #000000 canvas.",
+        "microDetails": [
+          "Display typography set in -apple-system at 72px (tracking -2.88px) paired with #ffffff primary ink.",
+          "Zero-clutter structural framing with 24px radii and subtle #262626 hairlines.",
+          "GPU-friendly motion choreography (1 live WAAPI timelines, primary easing linear)."
+        ],
+        "agentRecreationPrompt": "Build a Structured Usage & Plan Comparison Grid inspired by pravex.app's pricing architecture: use a block wrapper (max-width 1440px, padding 168px 0px, gap normal) on background #000000 with #ffffff ink. Set the primary heading in -apple-system (72px, letter-spacing -2.88px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #ffffff strictly for the primary focal action.",
+        "visualCraftScore": 97,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents"
+      ]
+    },
+    {
+      "id": "sec-pravex-app-bento-features",
+      "siteUrl": "https://pravex.app",
+      "pageUrl": "https://pravex.app/",
+      "hostname": "pravex.app",
+      "siteTitle": "Free Pro Charts for Gold, Forex, Indices and Crypto | Pravex",
+      "kind": "bento-features",
+      "capturedAt": "2026-12-05T15:00:02.847Z",
+      "screenshotUrl": "/section-vault/pravex-app-bento-features.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 980
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#000000",
+        "ink": "#ffffff",
+        "accent": "#ffffff",
+        "borderColor": "#1c1c1c",
+        "width": 1440,
+        "height": 980,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "128px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "24px",
+        "headlineFont": "-apple-system",
+        "headlineSize": "72px",
+        "headlineTracking": "-2.88px",
+        "backdropFilter": "none",
+        "childCardCount": 4,
+        "ctaTexts": [],
+        "activeAnimations": [
+          {
+            "name": "ring-turn",
+            "duration": 70000,
+            "easing": "linear"
+          }
+        ]
+      },
+      "cleanDom": "<section>\n  <div>\n    <div data-layout=\"flex column\">\n      <h2 data-type=\"-apple-system 72px/-2.88px\">\n        Don't take our word.\n        <span data-layout=\"flex\">Proof</span>\n        <em>Take the numbers.</em>\n      </h2>\n    </div>\n    <div data-layout=\"grid cols-3\">\n      <article data-layout=\"flex column\">\n        <span>Paywalls</span>\n        <div>0</div>\n        <div>features behind a paywall</div>\n        <p>Every feature is on for everyone. There is no paid plan.</p>\n      </article>\n      <article data-layout=\"flex column\">\n        <span>Verified</span>\n        <div>129</div>\n        <div>indicators, counted in code</div>\n        <p>Every count on this page is read from the app's code and checked by a test.</p>\n      </article>\n      <article data-layout=\"flex column\">\n        <span>Drawing tools</span>\n        <div>87</div>\n        <div>drawing tools, from trend lines to patterns</div>\n        <p>Every tool works on every chart, and none of them is locked.</p>\n      </article>\n    </div>\n  </div>\n</section>",
+      "vision": {
+        "archetype": "Modular 4-Cell Bento Architecture",
+        "summary": "Live-rendered bento-features from pravex.app combining high-contrast obsidian surfaces (#000000) with disciplined -apple-system hierarchy and 4 structured sub-modules.",
+        "layoutMechanics": "BLOCK container (1440×980px, padding 128px 0px) using 4-column composition on a deep low-glare dark #000000 canvas.",
+        "microDetails": [
+          "Display typography set in -apple-system at 72px (tracking -2.88px) paired with #ffffff primary ink.",
+          "Zero-clutter structural framing with 24px radii and subtle #1c1c1c hairlines.",
+          "GPU-friendly motion choreography (1 live WAAPI timelines, primary easing linear)."
+        ],
+        "agentRecreationPrompt": "Build a Modular 4-Cell Bento Architecture inspired by pravex.app's bento-features architecture: use a block wrapper (max-width 1440px, padding 128px 0px, gap normal) on background #000000 with #ffffff ink. Set the primary heading in -apple-system (72px, letter-spacing -2.88px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #ffffff strictly for the primary focal action.",
+        "visualCraftScore": 97,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents",
+        "devtools"
       ]
     },
     {
@@ -2914,6 +3037,93 @@
       "tags": [
         "ai-agents",
         "docs"
+      ]
+    },
+    {
+      "id": "sec-pravex-app-hero",
+      "siteUrl": "https://pravex.app",
+      "pageUrl": "https://pravex.app/",
+      "hostname": "pravex.app",
+      "siteTitle": "Free Pro Charts for Gold, Forex, Indices and Crypto | Pravex",
+      "kind": "hero",
+      "capturedAt": "2026-12-05T14:59:56.286Z",
+      "screenshotUrl": "/section-vault/pravex-app-hero.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 3976
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#000000",
+        "ink": "#ffffff",
+        "accent": "#ffffff",
+        "borderColor": "#ffffff",
+        "width": 1440,
+        "height": 3976,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "140px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "999px",
+        "headlineFont": "-apple-system",
+        "headlineSize": "96px",
+        "headlineTracking": "-3.456px",
+        "backdropFilter": "none",
+        "childCardCount": 6,
+        "ctaTexts": [
+          "Open the chart",
+          "See what's inside"
+        ],
+        "activeAnimations": [
+          {
+            "name": "transition",
+            "duration": 500,
+            "easing": "ease"
+          },
+          {
+            "name": "transition",
+            "duration": 500,
+            "easing": "ease"
+          },
+          {
+            "name": "transition",
+            "duration": 500,
+            "easing": "ease"
+          },
+          {
+            "name": "transition",
+            "duration": 500,
+            "easing": "ease"
+          },
+          {
+            "name": "rim-turn",
+            "duration": 70000,
+            "easing": "linear"
+          },
+          {
+            "name": "rim-turn",
+            "duration": 70000,
+            "easing": "linear"
+          }
+        ]
+      },
+      "cleanDom": "<section>\n    <canvas width=\"1440\" height=\"900\" alt=\"visual-asset\" />\n  <div>\n    <h1 data-type=\"-apple-system 96px/-3.456px\">\n      Pro charts.\n      <em>Zero paywalls.</em>\n    </h1>\n    <p>Charts for Gold, Forex Majors, Oil, US Indices and Crypto, with every pro tool switched on</p>\n    <div data-layout=\"flex gap-10px\">\n      <a data-layout=\"flex gap-9px\" data-cta=\"bg:#ffffff r:999px\">Open the chart</a>\n      <a data-layout=\"flex gap-9px\" data-cta=\"ghost r:999px\">See what's inside</a>\n    </div>\n  </div>\n</section>",
+      "vision": {
+        "archetype": "Asymmetric Split Editorial Hero (4-column)",
+        "summary": "Live-rendered hero from pravex.app combining high-contrast obsidian surfaces (#000000) with disciplined -apple-system hierarchy and 6 structured sub-modules.",
+        "layoutMechanics": "BLOCK container (1440×3976px, padding 140px 0px) using 4-column composition on a deep low-glare dark #000000 canvas.",
+        "microDetails": [
+          "Display typography set in -apple-system at 96px (tracking -3.456px) paired with #ffffff primary ink.",
+          "Zero-clutter structural framing with 999px radii and subtle #ffffff hairlines.",
+          "GPU-friendly motion choreography (6 live WAAPI timelines, primary easing ease)."
+        ],
+        "agentRecreationPrompt": "Build a Asymmetric Split Editorial Hero (4-column) inspired by pravex.app's hero architecture: use a block wrapper (max-width 1440px, padding 140px 0px, gap normal) on background #000000 with #ffffff ink. Set the primary heading in -apple-system (96px, letter-spacing -3.456px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #ffffff strictly for the primary focal action.",
+        "visualCraftScore": 95,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "modern-saas"
       ]
     },
     {
@@ -5850,6 +6060,175 @@
       "tags": [
         "fintech-saas",
         "productivity"
+      ]
+    },
+    {
+      "id": "sec-tale-dev-pricing",
+      "siteUrl": "https://tale.dev",
+      "pageUrl": "https://tale.dev/",
+      "hostname": "tale.dev",
+      "siteTitle": "Tale: Project Workspace for Teams and AI Agents",
+      "kind": "pricing",
+      "capturedAt": "2026-12-05T15:00:15.924Z",
+      "screenshotUrl": "/section-vault/tale-dev-pricing.jpg",
+      "dimensions": {
+        "width": 1425,
+        "height": 705
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#fafafa",
+        "ink": "#18191b",
+        "accent": "#18191b",
+        "borderColor": "#e1e2e5",
+        "width": 1425,
+        "height": 705,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "96px 0px",
+        "maxWidth": "1425px",
+        "radiusSample": "16px",
+        "headlineFont": "Inter",
+        "headlineSize": "52px",
+        "headlineTracking": "-2.0736px",
+        "backdropFilter": "none",
+        "childCardCount": 1,
+        "ctaTexts": [
+          "Contact the team",
+          "What is Tale?",
+          "Who is Tale for?",
+          "Is Tale open source?"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "",
+      "vision": {
+        "archetype": "Structured Usage & Plan Comparison Grid",
+        "summary": "Live-rendered pricing from tale.dev combining airy neutral stone/white surfaces (#fafafa) with disciplined Inter hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1425×705px, padding 96px 0px) using centered single-rail composition on a crisp editorial light #fafafa canvas.",
+        "microDetails": [
+          "Display typography set in Inter at 52px (tracking -2.0736px) paired with #18191b primary ink.",
+          "Zero-clutter structural framing with 16px radii and subtle #e1e2e5 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Structured Usage & Plan Comparison Grid inspired by tale.dev's pricing architecture: use a block wrapper (max-width 1425px, padding 96px 0px, gap normal) on background #fafafa with #18191b ink. Set the primary heading in Inter (52px, letter-spacing -2.0736px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #18191b strictly for the primary focal action.",
+        "visualCraftScore": 94,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents",
+        "productivity"
+      ]
+    },
+    {
+      "id": "sec-tale-dev-bento-features",
+      "siteUrl": "https://tale.dev",
+      "pageUrl": "https://tale.dev/",
+      "hostname": "tale.dev",
+      "siteTitle": "Tale: Project Workspace for Teams and AI Agents",
+      "kind": "bento-features",
+      "capturedAt": "2026-12-05T15:00:16.306Z",
+      "screenshotUrl": "/section-vault/tale-dev-bento-features.jpg",
+      "dimensions": {
+        "width": 1425,
+        "height": 742
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#171c23",
+        "ink": "#fafafa",
+        "accent": "#fafafa",
+        "borderColor": "#404b59",
+        "width": 1425,
+        "height": 742,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "80px 0px",
+        "maxWidth": "1425px",
+        "radiusSample": "8px",
+        "headlineFont": "Inter",
+        "headlineSize": "52px",
+        "headlineTracking": "-2.0736px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Self-host Tale",
+          "Pricing"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<section>\n    <div data-layout=\"grid cols-2 gap-96px\">\n      <div data-layout=\"flex column gap-32px\">\n        <p>Ruler GmbH · ISO 27001 · Open source · Open Source</p>\n      </div>\n    </div>\n</section>",
+      "vision": {
+        "archetype": "Editorial Feature Showcase Split",
+        "summary": "Live-rendered bento-features from tale.dev combining high-contrast obsidian surfaces (#171c23) with disciplined Inter hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1425×742px, padding 80px 0px) using centered single-rail composition on a deep low-glare dark #171c23 canvas.",
+        "microDetails": [
+          "Display typography set in Inter at 52px (tracking -2.0736px) paired with #fafafa primary ink.",
+          "Zero-clutter structural framing with 8px radii and subtle #404b59 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Editorial Feature Showcase Split inspired by tale.dev's bento-features architecture: use a block wrapper (max-width 1425px, padding 80px 0px, gap normal) on background #171c23 with #fafafa ink. Set the primary heading in Inter (52px, letter-spacing -2.0736px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #fafafa strictly for the primary focal action.",
+        "visualCraftScore": 94,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents",
+        "productivity"
+      ]
+    },
+    {
+      "id": "sec-carbonapp-eu-bento-features",
+      "siteUrl": "https://carbonapp.eu",
+      "pageUrl": "https://carbonapp.eu/",
+      "hostname": "carbonapp.eu",
+      "siteTitle": "Carbon · Votre collection automobile dans votre iPhone",
+      "kind": "bento-features",
+      "capturedAt": "2026-12-05T15:00:36.988Z",
+      "screenshotUrl": "/section-vault/carbonapp-eu-bento-features.jpg",
+      "dimensions": {
+        "width": 1320,
+        "height": 803
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#f2ede4",
+        "accent": "#f2ede4",
+        "borderColor": "#f2ede4",
+        "width": 1320,
+        "height": 803,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "158px 63px",
+        "maxWidth": "1320px",
+        "radiusSample": "12px",
+        "headlineFont": "Cormorant Garamond",
+        "headlineSize": "84px",
+        "headlineTracking": "-1.6704px",
+        "backdropFilter": "none",
+        "childCardCount": 3,
+        "ctaTexts": [],
+        "activeAnimations": []
+      },
+      "cleanDom": "<section>\n  <div data-layout=\"flex gap-24px\">\n    <span>Pourquoi Carbon</span>\n    <span>Pour l’amour de l’automobile.</span>\n  </div>\n  <div data-layout=\"grid cols-2 gap-115.2px\">\n    <div>\n      <p>L’idée de Carbon</p>\n      <h2 data-type=\"Cormorant Garamond 84px/-1.6704px\">\n        <span>Une</span>\n        <span>passion</span>\n        <span>éparpillée,</span>\n      </h2>\n      <p>Des photos perdues dans le téléphone, des chiffres retenus de mémoire, des anecdotes jamai</p>\n    </div>\n    <ul>\n      <li data-layout=\"grid cols-2 gap-34.56px\">\n        <strong>9 342</strong>\n        <p>voitures déjà décrites</p>\n      </li>\n      <li data-layout=\"grid cols-2 gap-34.56px\">\n        <strong>400</strong>\n        <p>voitures racontées</p>\n      </li>\n      <li data-layout=\"grid cols-2 gap-34.56px\">\n        <strong>0</strong>\n        <p>compte à créer</p>\n      </li>\n    </ul>\n  </div>\n</section>",
+      "vision": {
+        "archetype": "Modular 3-Cell Bento Architecture",
+        "summary": "Live-rendered bento-features from carbonapp.eu combining airy neutral stone/white surfaces (#ffffff) with disciplined Cormorant Garamond hierarchy and 3 structured sub-modules.",
+        "layoutMechanics": "BLOCK container (1320×803px, padding 158px 63px) using 3-column composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in Cormorant Garamond at 84px (tracking -1.6704px) paired with #f2ede4 primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle #f2ede4 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Modular 3-Cell Bento Architecture inspired by carbonapp.eu's bento-features architecture: use a block wrapper (max-width 1320px, padding 158px 63px, gap normal) on background #ffffff with #f2ede4 ink. Set the primary heading in Cormorant Garamond (84px, letter-spacing -1.6704px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #f2ede4 strictly for the primary focal action.",
+        "visualCraftScore": 94,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents"
       ]
     },
     {
@@ -10335,6 +10714,122 @@
         "ai-agents",
         "devtools",
         "docs"
+      ]
+    },
+    {
+      "id": "sec-tale-dev-hero",
+      "siteUrl": "https://tale.dev",
+      "pageUrl": "https://tale.dev/",
+      "hostname": "tale.dev",
+      "siteTitle": "Tale: Project Workspace for Teams and AI Agents",
+      "kind": "hero",
+      "capturedAt": "2026-12-05T15:00:15.170Z",
+      "screenshotUrl": "/section-vault/tale-dev-hero.jpg",
+      "dimensions": {
+        "width": 1425,
+        "height": 671
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#fafafa",
+        "ink": "#18191b",
+        "accent": "#202124",
+        "borderColor": "#e1e2e5",
+        "width": 1425,
+        "height": 671,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "64px 0px",
+        "maxWidth": "1425px",
+        "radiusSample": "8px",
+        "headlineFont": "Inter",
+        "headlineSize": "66px",
+        "headlineTracking": "-3.312px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Request a demo",
+          "Self-host Tale"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<section>\n    <div data-layout=\"grid cols-2 gap-64px\">\n      <div data-layout=\"flex column gap-24px\">\n        <p>Plan the work, give agents their tasks, and review what they deliver. Your team shares the</p>\n      </div>\n    </div>\n</section>",
+      "vision": {
+        "archetype": "High-Contrast Centered Display Hero",
+        "summary": "Live-rendered hero from tale.dev combining airy neutral stone/white surfaces (#fafafa) with disciplined Inter hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1425×671px, padding 64px 0px) using centered single-rail composition on a crisp editorial light #fafafa canvas.",
+        "microDetails": [
+          "Display typography set in Inter at 66px (tracking -3.312px) paired with #18191b primary ink.",
+          "Zero-clutter structural framing with 8px radii and subtle #e1e2e5 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a High-Contrast Centered Display Hero inspired by tale.dev's hero architecture: use a block wrapper (max-width 1425px, padding 64px 0px, gap normal) on background #fafafa with #18191b ink. Set the primary heading in Inter (66px, letter-spacing -3.312px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #202124 strictly for the primary focal action.",
+        "visualCraftScore": 92,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents",
+        "productivity"
+      ]
+    },
+    {
+      "id": "sec-tale-dev-cta-footer",
+      "siteUrl": "https://tale.dev",
+      "pageUrl": "https://tale.dev/",
+      "hostname": "tale.dev",
+      "siteTitle": "Tale: Project Workspace for Teams and AI Agents",
+      "kind": "cta-footer",
+      "capturedAt": "2026-12-05T15:00:16.686Z",
+      "screenshotUrl": "/section-vault/tale-dev-cta-footer.jpg",
+      "dimensions": {
+        "width": 1425,
+        "height": 548
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#fafafa",
+        "ink": "#18191b",
+        "accent": "#ffffff",
+        "borderColor": "#e1e2e5",
+        "width": 1425,
+        "height": 548,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1425px",
+        "radiusSample": "6px",
+        "headlineFont": "Inter",
+        "headlineSize": "12px",
+        "headlineTracking": "-0.14px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Platform overview",
+          "Chats",
+          "Projects",
+          "Knowledge"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "",
+      "vision": {
+        "archetype": "Architectural Conversion Band & Multi-Column Sitemap Footer",
+        "summary": "Live-rendered cta-footer from tale.dev combining airy neutral stone/white surfaces (#fafafa) with disciplined Inter hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1425×548px, padding 0px 0px) using centered single-rail composition on a crisp editorial light #fafafa canvas.",
+        "microDetails": [
+          "Display typography set in Inter at 12px (tracking -0.14px) paired with #18191b primary ink.",
+          "Zero-clutter structural framing with 6px radii and subtle #e1e2e5 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Architectural Conversion Band & Multi-Column Sitemap Footer inspired by tale.dev's cta-footer architecture: use a block wrapper (max-width 1425px, padding 0px 0px, gap normal) on background #fafafa with #18191b ink. Set the primary heading in Inter (12px, letter-spacing -0.14px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #ffffff strictly for the primary focal action.",
+        "visualCraftScore": 92,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents",
+        "productivity"
       ]
     },
     {
@@ -15643,6 +16138,297 @@
       },
       "tags": [
         "docs"
+      ]
+    },
+    {
+      "id": "sec-pravex-app-navbar",
+      "siteUrl": "https://pravex.app",
+      "pageUrl": "https://pravex.app/",
+      "hostname": "pravex.app",
+      "siteTitle": "Free Pro Charts for Gold, Forex, Indices and Crypto | Pravex",
+      "kind": "navbar",
+      "capturedAt": "2026-12-05T14:59:52.902Z",
+      "screenshotUrl": "/section-vault/pravex-app-navbar.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 64
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#000000",
+        "ink": "#9a9a9a",
+        "accent": "#ffffff",
+        "borderColor": "#202020",
+        "width": 1440,
+        "height": 64,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "999px",
+        "headlineFont": "-apple-system",
+        "headlineSize": "15px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Pravex",
+          "Features",
+          "Markets",
+          "Pricing"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<header>\n  <div data-layout=\"grid cols-3\">\n    <a data-layout=\"flex gap-10px\">\n      <span>Pravex</span>\n    </a>\n    <nav data-layout=\"flex\">\n      <a data-cta=\"ghost r:999px\">Features</a>\n      <a data-cta=\"ghost r:999px\">Markets</a>\n      <a data-cta=\"ghost r:999px\">Pricing</a>\n      <a data-cta=\"ghost r:999px\">FAQ</a>\n    </nav>\n    <div data-layout=\"flex\">\n      <a data-layout=\"flex gap-7px\" data-cta=\"bg:#ffffff r:999px\">Open the chart</a>\n    </div>\n  </div>\n</header>",
+      "vision": {
+        "archetype": "Minimal Hairline Top Navigation Bar (64px)",
+        "summary": "Live-rendered navbar from pravex.app combining high-contrast obsidian surfaces (#000000) with disciplined -apple-system hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×64px, padding 0px 0px) using centered single-rail composition on a deep low-glare dark #000000 canvas.",
+        "microDetails": [
+          "Display typography set in -apple-system at 15px (tracking normal) paired with #9a9a9a primary ink.",
+          "Zero-clutter structural framing with 999px radii and subtle #202020 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Minimal Hairline Top Navigation Bar (64px) inspired by pravex.app's navbar architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #000000 with #9a9a9a ink. Set the primary heading in -apple-system (15px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #ffffff strictly for the primary focal action.",
+        "visualCraftScore": 89,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "fintech-saas"
+      ]
+    },
+    {
+      "id": "sec-pravex-app-cta-footer",
+      "siteUrl": "https://pravex.app",
+      "pageUrl": "https://pravex.app/",
+      "hostname": "pravex.app",
+      "siteTitle": "Free Pro Charts for Gold, Forex, Indices and Crypto | Pravex",
+      "kind": "cta-footer",
+      "capturedAt": "2026-12-05T15:00:09.639Z",
+      "screenshotUrl": "/section-vault/pravex-app-cta-footer.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 949
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#000000",
+        "ink": "#9a9a9a",
+        "accent": "#9a9a9a",
+        "borderColor": "#9a9a9a",
+        "width": 1440,
+        "height": 949,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "12px",
+        "headlineFont": "-apple-system",
+        "headlineSize": "15px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Pravex",
+          "Chart",
+          "Calculators",
+          "Calendar"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<footer>\n  <div>\n    <div data-layout=\"grid cols-4 gap-40px\">\n        <p>Pro charts. Zero paywalls. The full charting toolkit for gold, oil, indices and crypto, fr</p>\n        <h4 data-type=\"-apple-system 13px/normal\">Product</h4>\n        <h4 data-type=\"-apple-system 13px/normal\">Explore</h4>\n        <h4 data-type=\"-apple-system 13px/normal\">This page</h4>\n    </div>\n    <div data-layout=\"flex gap-10px\">\n      <span>\n        © 2026 Pravex · ·\n        <a data-layout=\"inline-flex gap-7px\">Terms</a>\n        <a data-layout=\"inline-flex gap-7px\">Privacy</a>\n      </span>\n      <span>\n        Listed on · ·\n        <a data-layout=\"inline-flex gap-7px\">Twelve Tools</a>\n        <a data-layout=\"inline-flex gap-7px\">Fazier</a>\n        <a data-layout=\"inline-flex gap-7px\">Startup Fame</a>\n      </span>\n      <span data-layout=\"flex gap-22px\">\n        <a data-layout=\"flex gap-7px\">@pravexapp</a>\n      </span>\n    </div>\n  </div>\n  <div>Pravex</div>\n</footer>",
+      "vision": {
+        "archetype": "Architectural Conversion Band & Multi-Column Sitemap Footer",
+        "summary": "Live-rendered cta-footer from pravex.app combining high-contrast obsidian surfaces (#000000) with disciplined -apple-system hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×949px, padding 0px 0px) using centered single-rail composition on a deep low-glare dark #000000 canvas.",
+        "microDetails": [
+          "Display typography set in -apple-system at 15px (tracking normal) paired with #9a9a9a primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle #9a9a9a hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Architectural Conversion Band & Multi-Column Sitemap Footer inspired by pravex.app's cta-footer architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #000000 with #9a9a9a ink. Set the primary heading in -apple-system (15px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #9a9a9a strictly for the primary focal action.",
+        "visualCraftScore": 89,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "modern-saas"
+      ]
+    },
+    {
+      "id": "sec-tale-dev-navbar",
+      "siteUrl": "https://tale.dev",
+      "pageUrl": "https://tale.dev/",
+      "hostname": "tale.dev",
+      "siteTitle": "Tale: Project Workspace for Teams and AI Agents",
+      "kind": "navbar",
+      "capturedAt": "2026-12-05T15:00:14.859Z",
+      "screenshotUrl": "/section-vault/tale-dev-navbar.jpg",
+      "dimensions": {
+        "width": 1425,
+        "height": 73
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#fafafa",
+        "ink": "#18191b",
+        "accent": "#202124",
+        "borderColor": "rgba(0,0,0,0.08)",
+        "width": 1425,
+        "height": 73,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1425px",
+        "radiusSample": "6px",
+        "headlineFont": "Inter",
+        "headlineSize": "16px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Platform",
+          "Pricing",
+          "Resources",
+          "Get started"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "",
+      "vision": {
+        "archetype": "Minimal Hairline Top Navigation Bar (73px)",
+        "summary": "Live-rendered navbar from tale.dev combining airy neutral stone/white surfaces (#fafafa) with disciplined Inter hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1425×73px, padding 0px 0px) using centered single-rail composition on a crisp editorial light #fafafa canvas.",
+        "microDetails": [
+          "Display typography set in Inter at 16px (tracking normal) paired with #18191b primary ink.",
+          "Zero-clutter structural framing with 6px radii and subtle rgba(0,0,0,0.08) hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Minimal Hairline Top Navigation Bar (73px) inspired by tale.dev's navbar architecture: use a block wrapper (max-width 1425px, padding 0px 0px, gap normal) on background #fafafa with #18191b ink. Set the primary heading in Inter (16px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #202124 strictly for the primary focal action.",
+        "visualCraftScore": 89,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents",
+        "productivity"
+      ]
+    },
+    {
+      "id": "sec-carbonapp-eu-navbar",
+      "siteUrl": "https://carbonapp.eu",
+      "pageUrl": "https://carbonapp.eu/",
+      "hostname": "carbonapp.eu",
+      "siteTitle": "Carbon · Votre collection automobile dans votre iPhone",
+      "kind": "navbar",
+      "capturedAt": "2026-12-05T15:00:29.182Z",
+      "screenshotUrl": "/section-vault/carbonapp-eu-navbar.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 68
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#f2ede4",
+        "accent": "#f2ede4",
+        "borderColor": "#f2ede4",
+        "width": 1440,
+        "height": 68,
+        "layoutMode": "flex",
+        "gridColumns": null,
+        "gap": "28px",
+        "padding": "0px 63px",
+        "maxWidth": "1440px",
+        "radiusSample": "9px",
+        "headlineFont": "-apple-system",
+        "headlineSize": "16px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "CARBON",
+          "01La collection",
+          "02Les Stories",
+          "03Spec Battle"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<header data-layout=\"flex gap-28px\">\n  <a data-layout=\"flex gap-11px\">\n    CARBON\n    <img width=\"26\" height=\"26\" alt=\"Carbon\" />\n  </a>\n  <nav data-layout=\"flex gap-30px\">\n    <a>La collection</a>\n    <a>Les Stories</a>\n    <a>Spec Battle</a>\n    <a>Premium</a>\n    <a>Assistance</a>\n    <a>English</a>\n  </nav>\n  <a data-cta=\"ghost r:999px\">\n    Télécharger\n    <span>l’app</span>\n    <span>↗</span>\n  </a>\n</header>",
+      "vision": {
+        "archetype": "Minimal Hairline Top Navigation Bar (68px)",
+        "summary": "Live-rendered navbar from carbonapp.eu combining airy neutral stone/white surfaces (#ffffff) with disciplined -apple-system hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "FLEX container (1440×68px, padding 0px 63px, gap 28px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in -apple-system at 16px (tracking normal) paired with #f2ede4 primary ink.",
+          "Zero-clutter structural framing with 9px radii and subtle #f2ede4 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Minimal Hairline Top Navigation Bar (68px) inspired by carbonapp.eu's navbar architecture: use a flex wrapper (max-width 1440px, padding 0px 63px, gap 28px) on background #ffffff with #f2ede4 ink. Set the primary heading in -apple-system (16px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #f2ede4 strictly for the primary focal action.",
+        "visualCraftScore": 89,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "modern-saas"
+      ]
+    },
+    {
+      "id": "sec-carbonapp-eu-cta-footer",
+      "siteUrl": "https://carbonapp.eu",
+      "pageUrl": "https://carbonapp.eu/",
+      "hostname": "carbonapp.eu",
+      "siteTitle": "Carbon · Votre collection automobile dans votre iPhone",
+      "kind": "cta-footer",
+      "capturedAt": "2026-12-05T15:00:39.538Z",
+      "screenshotUrl": "/section-vault/carbonapp-eu-cta-footer.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 356
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#f2ede4",
+        "accent": "#f2ede4",
+        "borderColor": "#f2ede4",
+        "width": 1440,
+        "height": 356,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "64px 63px",
+        "maxWidth": "1440px",
+        "radiusSample": "999px",
+        "headlineFont": "-apple-system",
+        "headlineSize": "16px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "CARBON",
+          "Instagram ↗",
+          "TikTok ↗",
+          "YouTube ↗"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<footer>\n  <div>\n    <div data-layout=\"flex gap-24px\">\n      <a data-layout=\"flex gap-11px\">\n        CARBON\n        <img width=\"26\" height=\"26\" alt=\"Carbon\" />\n      </a>\n      <p>Pour l’amour de l’automobile.</p>\n      <div data-layout=\"flex gap-14px\">\n        <a data-layout=\"flex gap-8px\">Instagram</a>\n        <a data-layout=\"flex gap-8px\">TikTok</a>\n        <a data-layout=\"flex gap-8px\">YouTube</a>\n        <a data-layout=\"flex gap-8px\">Retour en haut</a>\n      </div>\n    </div>\n    <div data-layout=\"flex gap-24px\">\n      <nav data-layout=\"flex gap-10px\">\n        <a>FAQ & assistance</a>\n        <a>Presse</a>\n        <a>Récits</a>\n        <a>Duels</a>\n        <a>Confidentialité</a>\n        <a>CGV</a>\n      </nav>\n      <button data-cta=\"ghost r:999px\">Réduire les animations</button>\n    </div>\n    <div data-layout=\"flex gap-12px\">\n      <span>© 2026 Carbon</span>\n      <a>contact@carbonapp.eu</a>\n      <span>Imaginé en France. Pour les passionnés.</span>\n    </div>\n    <p>Apple, le logo Apple, iPhone et Face ID sont des marques d’Apple Inc., déposées aux États-</p>\n  </div>\n</footer>",
+      "vision": {
+        "archetype": "Architectural Conversion Band & Multi-Column Sitemap Footer",
+        "summary": "Live-rendered cta-footer from carbonapp.eu combining airy neutral stone/white surfaces (#ffffff) with disciplined -apple-system hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×356px, padding 64px 63px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in -apple-system at 16px (tracking normal) paired with #f2ede4 primary ink.",
+          "Zero-clutter structural framing with 999px radii and subtle #f2ede4 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Architectural Conversion Band & Multi-Column Sitemap Footer inspired by carbonapp.eu's cta-footer architecture: use a block wrapper (max-width 1440px, padding 64px 63px, gap normal) on background #ffffff with #f2ede4 ink. Set the primary heading in -apple-system (16px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #f2ede4 strictly for the primary focal action.",
+        "visualCraftScore": 89,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "modern-saas"
       ]
     }
   ]

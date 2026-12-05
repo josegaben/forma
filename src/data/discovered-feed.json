@@ -1,5 +1,5 @@
 {
-  "lastCrawlAt": "2026-12-05T05:30:10.145Z",
+  "lastCrawlAt": "2026-12-05T14:59:26.774Z",
   "totalIndexed": 64,
   "galleriesMonitored": [
     "deadsimplesites.com",
@@ -23,7 +23,7 @@
       "title": "Trigger.dev | The open source platform for durable AI agents",
       "description": "Trigger.dev is the open source platform for durable AI agents and workflows in TypeScript. Long-running tasks with retries, queues, and LLM observability.",
       "sourceGallery": "21st.dev",
-      "scrapedAt": "2026-12-05T05:30:05.234Z",
+      "scrapedAt": "2026-12-05T14:59:21.902Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -144,7 +144,7 @@
       "title": "Mintlify - The documentation platform for agents",
       "description": "Self-updating documentation for startups, enterprises, and agents.",
       "sourceGallery": "curated.design",
-      "scrapedAt": "2026-12-05T05:30:04.053Z",
+      "scrapedAt": "2026-12-05T14:59:20.200Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -206,7 +206,7 @@
       "title": "Stripe | Financial Infrastructure to Grow Your Revenue",
       "description": "Stripe is a financial services platform that helps all types of businesses accept payments, build flexible billing models, and manage money movement.",
       "sourceGallery": "awwwards.com",
-      "scrapedAt": "2026-12-05T05:30:03.738Z",
+      "scrapedAt": "2026-12-05T14:59:19.884Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -267,7 +267,7 @@
       "title": "Clerk | Authentication and User Management",
       "description": "The easiest way to add authentication and user management to your application. Purpose-built for React, Next.js, Remix, and “The Modern Web”.",
       "sourceGallery": "21st.dev",
-      "scrapedAt": "2026-12-05T05:30:04.493Z",
+      "scrapedAt": "2026-12-05T14:59:20.842Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -328,7 +328,7 @@
       "title": "AI Coding Agent for Building Ambitious Software | Cursor",
       "description": "Built to make you extraordinarily productive, agents turn ideas into code. Accelerate development by handing off tasks to Cursor.",
       "sourceGallery": "godly.website",
-      "scrapedAt": "2026-12-05T05:30:04.547Z",
+      "scrapedAt": "2026-12-05T14:59:20.689Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -389,7 +389,7 @@
       "title": "Plain — Support infrastructure for humans &amp; agents",
       "description": "Plain is the agentic platform to orchestrate customer work. Turn every conversation into faster answers, better products, and customers who stay. Trusted by B2B",
       "sourceGallery": "minimal.gallery",
-      "scrapedAt": "2026-12-05T05:30:05.068Z",
+      "scrapedAt": "2026-12-05T14:59:21.811Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -450,7 +450,7 @@
       "title": "Cosmos",
       "description": "Your space for inspiration",
       "sourceGallery": "curated.design",
-      "scrapedAt": "2026-12-05T05:30:05.683Z",
+      "scrapedAt": "2026-12-05T14:59:22.454Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -512,7 +512,7 @@
       "title": "Neon — Postgres backends for apps and agents",
       "description": "The backend for apps and agents. Build with Lakebase Postgres, Auth, Functions, Storage, and an AI Gateway: instant, branchable, serverless.",
       "sourceGallery": "darkmodedesign.com",
-      "scrapedAt": "2026-12-05T05:30:05.749Z",
+      "scrapedAt": "2026-12-05T14:59:22.665Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -691,7 +691,7 @@
       "title": "Platform, inference, services, and Resizes AI | Resizes",
       "description": "Resizes is a Gijón platform engineering company. It builds Agentic, Platform, and Inference, delivers Kubernetes and GitOps, and publishes Resizes AI.",
       "sourceGallery": "resiz.es",
-      "scrapedAt": "2026-12-05T05:30:02.671Z",
+      "scrapedAt": "2026-12-05T14:59:18.716Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -738,7 +738,7 @@
       "title": "Daylight | A More Caring Computer",
       "description": "Daylight Computer (DC1) is a new kind of calm computer, designed for deep work and health.",
       "sourceGallery": "godly.website",
-      "scrapedAt": "2026-12-05T05:30:03.823Z",
+      "scrapedAt": "2026-12-05T14:59:19.901Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -799,7 +799,7 @@
       "title": "PlanetScale - the world’s fastest and most scalable cloud hosting for Vi",
       "description": "PlanetScale offers the world’s fastest and most scalable cloud hosting for Vitess, Neki, and Postgres.",
       "sourceGallery": "landings.dev",
-      "scrapedAt": "2026-12-05T05:30:04.451Z",
+      "scrapedAt": "2026-12-05T14:59:21.440Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -841,7 +841,7 @@
       "title": "Agentic Infrastructure - Vercel",
       "description": "The autonomous stack for every app and agent.",
       "sourceGallery": "a1.gallery",
-      "scrapedAt": "2026-12-05T05:30:03.669Z",
+      "scrapedAt": "2026-12-05T14:59:19.813Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -901,7 +901,7 @@
       "title": "Zed — Your last next editor",
       "description": "Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
       "sourceGallery": "deadsimplesites.com",
-      "scrapedAt": "2026-12-05T05:30:03.391Z",
+      "scrapedAt": "2026-12-05T14:59:19.476Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -961,7 +961,7 @@
       "title": "Supabase | The Postgres Development Platform",
       "description": "Build production-grade applications with a Postgres database, Authentication, instant APIs, Realtime, Functions, Storage and Vector embeddings. Start for free.",
       "sourceGallery": "darkmodedesign.com",
-      "scrapedAt": "2026-12-05T05:30:03.862Z",
+      "scrapedAt": "2026-12-05T14:59:19.942Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -1023,7 +1023,7 @@
       "title": "Liveblocks | Realtime and sync for the agentic web",
       "description": "Liveblocks provides the infrastructure to handle concurrent edits on shared data, so people and AI agents can collaborate without breaking your app.",
       "sourceGallery": "21st.dev",
-      "scrapedAt": "2026-12-05T05:30:06.263Z",
+      "scrapedAt": "2026-12-05T14:59:22.740Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -1383,7 +1383,7 @@
       "title": "Dub - The Modern Link Attribution Platform",
       "description": "Dub is the modern link attribution platform for short links, conversion tracking, and affiliate programs.",
       "sourceGallery": "landings.dev",
-      "scrapedAt": "2026-12-05T05:30:02.543Z",
+      "scrapedAt": "2026-12-05T14:59:18.526Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -1615,6 +1615,127 @@
       "honorsReducedMotion": true
     },
     {
+      "id": "live-pravex-app",
+      "url": "https://pravex.app/",
+      "hostname": "pravex.app",
+      "title": "Free Pro Charts for Gold, Forex, Indices and Crypto | Pravex",
+      "description": "A free TradingView alternative: live charts for gold, silver, the 7 forex majors, oil, US indices and crypto, with 129 indicators, 16-chart layouts, footprint a",
+      "sourceGallery": "darkmodedesign.com",
+      "scrapedAt": "2026-12-05T14:59:22.430Z",
+      "craftScore": 99,
+      "grade": "A+",
+      "strengths": [
+        "Custom motion curves (snappy out-expo (Linear/Vercel grade))",
+        "Honors @media (prefers-reduced-motion)",
+        "Uses tabular-nums for numeric alignment",
+        "Modern CSS intrinsic layout (@container / subgrid)",
+        "Tokenized CSS architecture (55+ custom properties)",
+        "OpenType features enabled (\"lnum\", \"tnum\")"
+      ],
+      "mode": "dark",
+      "bg": "#000",
+      "ink": "#fff",
+      "accent": "#262626",
+      "palette": [
+        "#fff",
+        "#000",
+        "#262626",
+        "#3a3a3a",
+        "#9c9ea5"
+      ],
+      "primaryFont": "InterV",
+      "primaryEasing": "cubic-bezier(.2,.9,.25,1)",
+      "bezierCurves": [
+        {
+          "curve": "cubic-bezier(.2,.9,.25,1)",
+          "count": 2,
+          "feel": "snappy out-expo (Linear/Vercel grade)"
+        },
+        {
+          "curve": "cubic-bezier(.16,1,.3,1)",
+          "count": 1,
+          "feel": "snappy out-expo (Linear/Vercel grade)"
+        },
+        {
+          "curve": "cubic-bezier(.32,.72,0,1)",
+          "count": 1,
+          "feel": "iOS sheet deceleration"
+        }
+      ],
+      "keyframes": [
+        "arr",
+        "ring-turn",
+        "light-in",
+        "rim-turn",
+        "dash-in",
+        "rise"
+      ],
+      "motionEngines": [
+        "Three.js / WebGL Shader"
+      ],
+      "honorsReducedMotion": true
+    },
+    {
+      "id": "live-tale-dev",
+      "url": "https://tale.dev/",
+      "hostname": "tale.dev",
+      "title": "Tale: Project Workspace for Teams and AI Agents",
+      "description": "Plan projects, delegate tasks to AI agents, and review results with your team. An open-source workspace with agent sandboxes, shared context, and workflows.",
+      "sourceGallery": "darkmodedesign.com",
+      "scrapedAt": "2026-12-05T14:59:24.301Z",
+      "craftScore": 99,
+      "grade": "A+",
+      "strengths": [
+        "Custom motion curves (snappy out-expo (Linear/Vercel grade))",
+        "Honors @media (prefers-reduced-motion)",
+        "Uses tabular-nums for numeric alignment",
+        "Modern CSS intrinsic layout (@container / subgrid)",
+        "Tokenized CSS architecture (60+ custom properties)",
+        "Perceptual OKLCH color space",
+        "OpenType features enabled (inherit)"
+      ],
+      "mode": "light",
+      "bg": "#fff",
+      "ink": "#000",
+      "accent": "#1f7a35",
+      "palette": [
+        "#fff",
+        "#000",
+        "#1f7a35",
+        "#b45309",
+        "#fafafa"
+      ],
+      "primaryFont": "Inter",
+      "primaryEasing": "cubic-bezier(.23,1,.32,1)",
+      "bezierCurves": [
+        {
+          "curve": "cubic-bezier(.23,1,.32,1)",
+          "count": 3,
+          "feel": "snappy out-expo (Linear/Vercel grade)"
+        },
+        {
+          "curve": "cubic-bezier(.22, 1, .36, 1)",
+          "count": 2,
+          "feel": "snappy out-expo (Linear/Vercel grade)"
+        },
+        {
+          "curve": "cubic-bezier(.32,.72,0,1)",
+          "count": 2,
+          "feel": "iOS sheet deceleration"
+        }
+      ],
+      "keyframes": [
+        "fade-in",
+        "rise",
+        "marquee",
+        "cursor-blink",
+        "stream-segment-in",
+        "stream-block-in"
+      ],
+      "motionEngines": [],
+      "honorsReducedMotion": true
+    },
+    {
       "id": "live-www-joinvitrine-com",
       "url": "https://www.joinvitrine.com/",
       "hostname": "www.joinvitrine.com",
@@ -1669,7 +1790,7 @@
       "title": "The platform for inference, training, and execution | Baseten",
       "description": "Train, serve, and scale open-source and custom AI models on the fastest, most reliable inference platform.",
       "sourceGallery": "footer.design",
-      "scrapedAt": "2026-12-05T05:30:06.532Z",
+      "scrapedAt": "2026-12-05T14:59:24.753Z",
       "craftScore": 98,
       "grade": "A+",
       "strengths": [
@@ -2016,6 +2137,66 @@
       "honorsReducedMotion": true
     },
     {
+      "id": "live-carbonapp-eu",
+      "url": "https://carbonapp.eu/",
+      "hostname": "carbonapp.eu",
+      "title": "Carbon · Votre collection automobile dans votre iPhone",
+      "description": "L’app iPhone des amoureux de l’automobile. Réunissez vos voitures et celles dont vous rêvez : tapez un nom, Carbon remplit la fiche technique.",
+      "sourceGallery": "darkmodedesign.com",
+      "scrapedAt": "2026-12-05T14:59:23.349Z",
+      "craftScore": 98,
+      "grade": "A+",
+      "strengths": [
+        "Custom motion curves (custom cubic-bezier)",
+        "Honors @media (prefers-reduced-motion)",
+        "Uses tabular-nums for numeric alignment",
+        "Modern CSS intrinsic layout (@container / subgrid)",
+        "Tokenized CSS architecture (48+ custom properties)"
+      ],
+      "mode": "dark",
+      "bg": "#000",
+      "ink": "#fff",
+      "accent": "#0a0a0a",
+      "palette": [
+        "#000",
+        "#0a0a0a",
+        "#1b1712",
+        "#0c0b09",
+        "#fff"
+      ],
+      "primaryFont": "Cormorant Garamond",
+      "primaryEasing": "cubic-bezier(.4,0,.2,1)",
+      "bezierCurves": [
+        {
+          "curve": "cubic-bezier(.4,0,.2,1)",
+          "count": 6,
+          "feel": "custom cubic-bezier"
+        },
+        {
+          "curve": "cubic-bezier(.2, .9, .3, 1.02)",
+          "count": 4,
+          "feel": "snappy out-expo (Linear/Vercel grade)"
+        },
+        {
+          "curve": "cubic-bezier(.16,1,.3,1)",
+          "count": 3,
+          "feel": "snappy out-expo (Linear/Vercel grade)"
+        }
+      ],
+      "keyframes": [
+        "vt-out",
+        "vt-in",
+        "sig-cue",
+        "dialog-in",
+        "dialog-out",
+        "backdrop-in"
+      ],
+      "motionEngines": [
+        "Native CSS View Transitions"
+      ],
+      "honorsReducedMotion": true
+    },
+    {
       "id": "live-kate-fm",
       "url": "https://kate.fm/",
       "hostname": "kate.fm",
@@ -2080,7 +2261,7 @@
       "title": "Midday — The business stack for modern founders",
       "description": "Invoicing, automatic reconciliation, time tracking, documents, and financial exports in one place. The business stack that replaces the tools you&#x27;ve outgro",
       "sourceGallery": "godly.website",
-      "scrapedAt": "2026-12-05T05:30:03.526Z",
+      "scrapedAt": "2026-12-05T14:59:19.705Z",
       "craftScore": 96,
       "grade": "A+",
       "strengths": [
@@ -2138,7 +2319,7 @@
       "title": "Emil Kowalski",
       "description": "Design engineer working on AI for UI.",
       "sourceGallery": "a1.gallery",
-      "scrapedAt": "2026-12-05T05:30:04.697Z",
+      "scrapedAt": "2026-12-05T14:59:20.958Z",
       "craftScore": 96,
       "grade": "A+",
       "strengths": [
@@ -2196,7 +2377,7 @@
       "title": "One Page Love — One Page Website Inspiration and Templates",
       "description": "One Page Love is a One Page website design gallery showcasing the best Single Page websites, templates and resources.",
       "sourceGallery": "onepagelove.com",
-      "scrapedAt": "2026-12-05T05:30:07.338Z",
+      "scrapedAt": "2026-12-05T14:59:25.097Z",
       "craftScore": 96,
       "grade": "A+",
       "strengths": [
@@ -2252,7 +2433,7 @@
       "title": "Bryn Taylor · Freelance Product &amp; Website Designer",
       "description": "Freelance product &amp; website designer with 12+ years experience. Worked with Monzo, Pleo, Mastercard &amp; Trustpilot. Based in Copenhagen, available worldwi",
       "sourceGallery": "a1.gallery",
-      "scrapedAt": "2026-12-05T05:30:06.928Z",
+      "scrapedAt": "2026-12-05T14:59:26.772Z",
       "craftScore": 96,
       "grade": "A+",
       "strengths": [
@@ -2357,7 +2538,7 @@
       "title": "Resend · Email for developers",
       "description": "The best way to reach humans instead of spam folders. Deliver transactional and marketing emails at scale.",
       "sourceGallery": "darkmodedesign.com",
-      "scrapedAt": "2026-12-05T05:30:02.619Z",
+      "scrapedAt": "2026-12-05T14:59:18.755Z",
       "craftScore": 95,
       "grade": "A+",
       "strengths": [
@@ -2420,7 +2601,7 @@
       "title": "Railway | The all-in-one intelligent cloud provider",
       "description": "Railway is a full-stack cloud for deploying web apps, servers, databases, and more with automatic scaling, monitoring, and security.",
       "sourceGallery": "darkmodedesign.com",
-      "scrapedAt": "2026-12-05T05:30:04.511Z",
+      "scrapedAt": "2026-12-05T14:59:20.741Z",
       "craftScore": 95,
       "grade": "A+",
       "strengths": [
@@ -2527,7 +2708,7 @@
       "title": "Durable Execution for Workflows &amp; AI | Inngest",
       "description": "Build reliable background jobs, workflows, and AI agents without extra infrastructure. Automatic retries, flow control, and step-level observability.",
       "sourceGallery": "landings.dev",
-      "scrapedAt": "2026-12-05T05:30:05.214Z",
+      "scrapedAt": "2026-12-05T14:59:21.973Z",
       "craftScore": 95,
       "grade": "A+",
       "strengths": [
@@ -2586,7 +2767,7 @@
       "title": "PostHog – Your product’s context layer",
       "description": "PostHog automatically diagnoses problems, fixes bugs, and generates pull requests – all without you having to prompt it.",
       "sourceGallery": "saaslandingpage.com",
-      "scrapedAt": "2026-12-05T05:30:04.940Z",
+      "scrapedAt": "2026-12-05T14:59:21.642Z",
       "craftScore": 95,
       "grade": "A+",
       "strengths": [
@@ -2645,7 +2826,7 @@
       "title": "Warren &amp; Mahoney Architects | Warren and Mahoney",
       "description": "We are an architecture practice based in Australia and New Zealand with approximately 350 highly engaged people from 35 countries, all eager to explore how desi",
       "sourceGallery": "httpster.net",
-      "scrapedAt": "2026-12-05T05:30:07.924Z",
+      "scrapedAt": "2026-12-05T14:59:24.421Z",
       "craftScore": 95,
       "grade": "A+",
       "strengths": [
@@ -2857,7 +3038,7 @@
       "title": "P de Pablo · Pablo González, Creative Director and Designer",
       "description": "P de Pablo is the studio of Pablo González, a creative director and designer building brand identities, visual systems and digital products for technology compa",
       "sourceGallery": "pdepablo.com",
-      "scrapedAt": "2026-12-05T05:30:02.578Z",
+      "scrapedAt": "2026-12-05T14:59:18.533Z",
       "craftScore": 93,
       "grade": "A+",
       "strengths": [
@@ -3113,7 +3294,7 @@
       "title": "TerraFirma · Redefining construction from the ground up",
       "description": "Extracted design & motion genome from terrafirma.inc",
       "sourceGallery": "footer.design",
-      "scrapedAt": "2026-12-05T05:30:06.462Z",
+      "scrapedAt": "2026-12-05T14:59:24.605Z",
       "craftScore": 93,
       "grade": "A+",
       "strengths": [
@@ -3169,13 +3350,132 @@
       "honorsReducedMotion": true
     },
     {
+      "id": "live-cal-com",
+      "url": "https://cal.com/",
+      "hostname": "cal.com",
+      "title": "Cal.com | Scheduling Software for Online Bookings",
+      "description": "The highest-rated scheduling system that helps you grow your business and better find time.",
+      "sourceGallery": "landings.dev",
+      "scrapedAt": "2026-12-05T14:59:19.974Z",
+      "craftScore": 93,
+      "grade": "A+",
+      "strengths": [
+        "Custom motion curves (snappy out-expo (Linear/Vercel grade))",
+        "Honors @media (prefers-reduced-motion)",
+        "Uses tabular-nums for numeric alignment",
+        "Modern CSS intrinsic layout (@container / subgrid)",
+        "Tokenized CSS architecture (60+ custom properties)",
+        "Perceptual OKLCH color space",
+        "OpenType features enabled (inherit)"
+      ],
+      "mode": "light",
+      "bg": "#fff",
+      "ink": "#000",
+      "accent": "#242424",
+      "palette": [
+        "#fff",
+        "#000",
+        "#242424",
+        "#fafafa",
+        "#171717"
+      ],
+      "primaryFont": "calSans",
+      "primaryEasing": "cubic-bezier(.22,1,.36,1)",
+      "bezierCurves": [
+        {
+          "curve": "cubic-bezier(.22,1,.36,1)",
+          "count": 15,
+          "feel": "snappy out-expo (Linear/Vercel grade)"
+        },
+        {
+          "curve": "cubic-bezier(.2,.8,.2,1)",
+          "count": 13,
+          "feel": "snappy out-expo (Linear/Vercel grade)"
+        },
+        {
+          "curve": "cubic-bezier(.22, 1, .36, 1)",
+          "count": 6,
+          "feel": "snappy out-expo (Linear/Vercel grade)"
+        }
+      ],
+      "keyframes": [
+        "appear-up",
+        "feature-fly-in",
+        "marquee-x",
+        "notif-cycle",
+        "notif-chip",
+        "value-pop"
+      ],
+      "motionEngines": [
+        "Native CSS View Transitions"
+      ],
+      "honorsReducedMotion": true
+    },
+    {
+      "id": "live-www-fruitful-com",
+      "url": "https://www.fruitful.com/",
+      "hostname": "www.fruitful.com",
+      "title": "Fruitful - Your money, finally figured out",
+      "description": "Extracted design & motion genome from www.fruitful.com",
+      "sourceGallery": "a1.gallery",
+      "scrapedAt": "2026-12-05T14:59:26.164Z",
+      "craftScore": 93,
+      "grade": "A+",
+      "strengths": [
+        "Custom motion curves (custom cubic-bezier)",
+        "Honors @media (prefers-reduced-motion)",
+        "Modern CSS intrinsic layout (@container / subgrid)",
+        "Tokenized CSS architecture (60+ custom properties)"
+      ],
+      "mode": "light",
+      "bg": "#fff",
+      "ink": "#000",
+      "accent": "#7a828f",
+      "palette": [
+        "#fff",
+        "#000",
+        "#7a828f",
+        "#f9fafb",
+        "#ddd"
+      ],
+      "primaryFont": "swiper-icons",
+      "primaryEasing": "cubic-bezier(0.625, 0.05, 0, 1)",
+      "bezierCurves": [
+        {
+          "curve": "cubic-bezier(0.625, 0.05, 0, 1)",
+          "count": 9,
+          "feel": "custom cubic-bezier"
+        },
+        {
+          "curve": "cubic-bezier(.175,.885,.32,1.275)",
+          "count": 9,
+          "feel": "overshoot spring"
+        },
+        {
+          "curve": "cubic-bezier(.77,0,.175,1)",
+          "count": 6,
+          "feel": "custom cubic-bezier"
+        }
+      ],
+      "keyframes": [
+        "translateX",
+        "swiper-preloader-spin",
+        "spin"
+      ],
+      "motionEngines": [
+        "Lenis Smooth Scroll",
+        "Lottie Vector Motion"
+      ],
+      "honorsReducedMotion": true
+    },
+    {
       "id": "live-arc-net",
       "url": "https://arc.net/",
       "hostname": "arc.net",
       "title": "A farewell to Arc",
       "description": "Arc is sunsetting on December 22, 2026. What happens next and the transition to Dia.",
       "sourceGallery": "awwwards.com",
-      "scrapedAt": "2026-12-05T05:30:05.461Z",
+      "scrapedAt": "2026-12-05T14:59:22.089Z",
       "craftScore": 91,
       "grade": "A+",
       "strengths": [
@@ -3232,7 +3532,7 @@
       "title": "Amie - AI Note Taker",
       "description": "Turn meeting notes into automated workflows. Handle meetings, summaries, todos and emails (soon) with your AI personal assistant.",
       "sourceGallery": "godly.website",
-      "scrapedAt": "2026-12-05T05:30:05.022Z",
+      "scrapedAt": "2026-12-05T14:59:21.955Z",
       "craftScore": 90,
       "grade": "A+",
       "strengths": [
@@ -3289,7 +3589,7 @@
       "title": "Raycast - Your shortcut to everything",
       "description": "Raycast is your shortcut to everything on Mac. Launch apps, ask AI and run thousands of free extensions. Also on Windows, plus an AI keyboard for iPhone.",
       "sourceGallery": "21st.dev",
-      "scrapedAt": "2026-12-05T05:30:02.801Z",
+      "scrapedAt": "2026-12-05T14:59:18.775Z",
       "craftScore": 89,
       "grade": "A",
       "strengths": [
@@ -3348,7 +3648,7 @@
       "title": "treg.to: OpenRouter for agent tools and data, pay per call",
       "description": "One MCP server, one key: 4,300+ tools across 140+ providers for SEO, enrichment, ads, social and scraping data at the provider",
       "sourceGallery": "treg.to",
-      "scrapedAt": "2026-12-05T05:30:02.626Z",
+      "scrapedAt": "2026-12-05T14:59:18.558Z",
       "craftScore": 88,
       "grade": "A",
       "strengths": [
@@ -3399,275 +3699,6 @@
         "Three.js / WebGL Shader"
       ],
       "honorsReducedMotion": true
-    },
-    {
-      "id": "live-teriksandersstudio-com",
-      "url": "https://teriksandersstudio.com/",
-      "hostname": "teriksandersstudio.com",
-      "title": "Teri Sanders | New York Visual Artist &amp; Portrait Painter",
-      "description": "Extracted design & motion genome from teriksandersstudio.com",
-      "sourceGallery": "minimal.gallery",
-      "scrapedAt": "2026-11-26T16:09:25.039Z",
-      "craftScore": 88,
-      "grade": "A",
-      "strengths": [
-        "Custom motion curves (custom cubic-bezier)",
-        "Honors @media (prefers-reduced-motion)",
-        "Tokenized CSS architecture (16+ custom properties)"
-      ],
-      "mode": "light",
-      "bg": "#fff",
-      "ink": "#251605",
-      "accent": "#3898ec",
-      "palette": [
-        "#fff",
-        "#3898ec",
-        "#ddd",
-        "#fafafa",
-        "#999"
-      ],
-      "primaryFont": "webflow-icons",
-      "primaryEasing": "cubic-bezier(.7,0,.2,1)",
-      "bezierCurves": [
-        {
-          "curve": "cubic-bezier(.7,0,.2,1)",
-          "count": 8,
-          "feel": "custom cubic-bezier"
-        },
-        {
-          "curve": "cubic-bezier(.2,.7,.2,1)",
-          "count": 5,
-          "feel": "custom cubic-bezier"
-        },
-        {
-          "curve": "cubic-bezier(.37, 0, .63, 1)",
-          "count": 1,
-          "feel": "custom cubic-bezier"
-        }
-      ],
-      "keyframes": [
-        "spin"
-      ],
-      "motionEngines": [
-        "GSAP / ScrollTrigger"
-      ],
-      "honorsReducedMotion": true
-    },
-    {
-      "id": "live-cal-com",
-      "url": "https://cal.com/",
-      "hostname": "cal.com",
-      "title": "Cal.com | Scheduling Software for Online Bookings",
-      "description": "The highest-rated scheduling system that helps you grow your business and better find time.",
-      "sourceGallery": "landings.dev",
-      "scrapedAt": "2026-12-05T05:30:03.805Z",
-      "craftScore": 87,
-      "grade": "A",
-      "strengths": [
-        "Custom motion curves (snappy out-expo (Linear/Vercel grade))",
-        "Honors @media (prefers-reduced-motion)",
-        "Uses tabular-nums for numeric alignment",
-        "Modern CSS intrinsic layout (@container / subgrid)",
-        "Tokenized CSS architecture (60+ custom properties)",
-        "Perceptual OKLCH color space",
-        "OpenType features enabled (inherit)"
-      ],
-      "mode": "light",
-      "bg": "#fff",
-      "ink": "#000",
-      "accent": "#242424",
-      "palette": [
-        "#fff",
-        "#000",
-        "#242424",
-        "#fafafa",
-        "#171717"
-      ],
-      "primaryFont": "calSans",
-      "primaryEasing": "cubic-bezier(.22,1,.36,1)",
-      "bezierCurves": [
-        {
-          "curve": "cubic-bezier(.22,1,.36,1)",
-          "count": 15,
-          "feel": "snappy out-expo (Linear/Vercel grade)"
-        },
-        {
-          "curve": "cubic-bezier(.2,.8,.2,1)",
-          "count": 13,
-          "feel": "snappy out-expo (Linear/Vercel grade)"
-        },
-        {
-          "curve": "cubic-bezier(.22, 1, .36, 1)",
-          "count": 6,
-          "feel": "snappy out-expo (Linear/Vercel grade)"
-        }
-      ],
-      "keyframes": [
-        "appear-up",
-        "feature-fly-in",
-        "marquee-x",
-        "notif-cycle",
-        "notif-chip",
-        "value-pop"
-      ],
-      "motionEngines": [
-        "Native CSS View Transitions"
-      ],
-      "honorsReducedMotion": true
-    },
-    {
-      "id": "live-attio-com",
-      "url": "https://attio.com/",
-      "hostname": "attio.com",
-      "title": "Attio: The CRM for agentic revenue",
-      "description": "The system for revenue teams to build pipeline, accelerate deals, and grow accounts around the clock.",
-      "sourceGallery": "landings.dev",
-      "scrapedAt": "2026-12-05T05:30:04.364Z",
-      "craftScore": 87,
-      "grade": "A",
-      "strengths": [
-        "Custom motion curves (custom cubic-bezier)",
-        "Honors @media (prefers-reduced-motion)",
-        "Uses tabular-nums for numeric alignment",
-        "Modern CSS intrinsic layout (@container / subgrid)",
-        "Tokenized CSS architecture (60+ custom properties)",
-        "Perceptual OKLCH color space",
-        "OpenType features enabled (inherit)"
-      ],
-      "mode": "dark",
-      "bg": "#000",
-      "ink": "#fff",
-      "accent": "#266df0",
-      "palette": [
-        "#000",
-        "#fff",
-        "#266df0",
-        "#e4e7ec",
-        "#eeeff1"
-      ],
-      "primaryFont": "JetBrains Mono",
-      "primaryEasing": "cubic-bezier(.65, 0, .35, 1)",
-      "bezierCurves": [
-        {
-          "curve": "cubic-bezier(.65, 0, .35, 1)",
-          "count": 3,
-          "feel": "custom cubic-bezier"
-        },
-        {
-          "curve": "cubic-bezier(.22,1,.36,1)",
-          "count": 3,
-          "feel": "snappy out-expo (Linear/Vercel grade)"
-        },
-        {
-          "curve": "cubic-bezier(.23,1,.32,1)",
-          "count": 3,
-          "feel": "snappy out-expo (Linear/Vercel grade)"
-        }
-      ],
-      "keyframes": [
-        "pipeline-radar-ring-inner",
-        "pipeline-radar-ring-outer",
-        "pipeline-radar-bob",
-        "target-highlight-fade",
-        "scroll-edge-reveal",
-        "spin"
-      ],
-      "motionEngines": [
-        "Native CSS Scroll-Driven Animations"
-      ],
-      "honorsReducedMotion": true
-    },
-    {
-      "id": "live-plantstotherescue-co",
-      "url": "https://plantstotherescue.co/",
-      "hostname": "plantstotherescue.co",
-      "title": "Plants to the Rescue. 100% Organic Plant Tinctures.",
-      "description": "At Plants to the Rescue, we blend Ayurvedic, TCM, and Western Herbalism wisdom to craft 100% Organic Herbal Tinctures. Our clean, vegan, non-GMO formulations su",
-      "sourceGallery": "a1.gallery",
-      "scrapedAt": "2026-11-27T01:22:11.470Z",
-      "craftScore": 87,
-      "grade": "A",
-      "strengths": [
-        "Custom motion curves (custom cubic-bezier)",
-        "Modern CSS intrinsic layout (@container / subgrid)",
-        "Tokenized CSS architecture (60+ custom properties)"
-      ],
-      "mode": "light",
-      "bg": "#ffffff",
-      "ink": "#000",
-      "accent": "#503217",
-      "palette": [
-        "#ffffff",
-        "#503217",
-        "#fff",
-        "#eee",
-        "#ab8c52"
-      ],
-      "primaryFont": "Inter",
-      "primaryEasing": "cubic-bezier(.215,.61,.355,1)",
-      "bezierCurves": [
-        {
-          "curve": "cubic-bezier(.215,.61,.355,1)",
-          "count": 31,
-          "feel": "custom cubic-bezier"
-        },
-        {
-          "curve": "cubic-bezier(.4,0,.22,1)",
-          "count": 8,
-          "feel": "custom cubic-bezier"
-        },
-        {
-          "curve": "cubic-bezier(.39,.575,.565,1)",
-          "count": 7,
-          "feel": "custom cubic-bezier"
-        }
-      ],
-      "keyframes": [
-        "jdgm-spin",
-        "shopify-rotator",
-        "shopify-dash",
-        "acceleratedCheckoutLoadingSkeleton",
-        "heroFadeIn",
-        "heroFadeOut"
-      ],
-      "motionEngines": [],
-      "honorsReducedMotion": false
-    },
-    {
-      "id": "live-slowrat-com",
-      "url": "https://slowrat.com/",
-      "hostname": "slowrat.com",
-      "title": "SLOWRAT • Brand Identity &amp; Web Design Studio in Prague",
-      "description": "We design brands and build websites for companies ready to be taken seriously. Strategy, design, and code – no handoffs. Based in Prague, working across Europe.",
-      "sourceGallery": "minimal.gallery",
-      "scrapedAt": "2026-11-28T14:51:16.896Z",
-      "craftScore": 87,
-      "grade": "A",
-      "strengths": [
-        "Uses tabular-nums for numeric alignment",
-        "Modern CSS intrinsic layout (@container / subgrid)",
-        "Tokenized CSS architecture (60+ custom properties)",
-        "OpenType features enabled (var(--framer-font-open-type-features,initial))"
-      ],
-      "mode": "dark",
-      "bg": "#2d2d2d",
-      "ink": "#fffcf2",
-      "accent": "#09f",
-      "palette": [
-        "#2d2d2d",
-        "#000",
-        "#09f",
-        "#fffcf2",
-        "#fd78ff"
-      ],
-      "primaryFont": "SuisseIntl-Book ¶",
-      "primaryEasing": "cubic-bezier(0.22, 1, 0.36, 1)",
-      "bezierCurves": [],
-      "keyframes": [],
-      "motionEngines": [
-        "Motion (Framer Motion)"
-      ],
-      "honorsReducedMotion": false
     }
   ]
 }
