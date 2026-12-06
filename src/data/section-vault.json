@@ -1,5 +1,5 @@
 {
-  "lastVisualScanAt": "2026-12-06T14:58:51.820Z",
+  "lastVisualScanAt": "2026-12-06T23:48:51.002Z",
   "visionEngine": "playwright-computed-geometry (set GEMINI_API_KEY for Gemini 4 Hydrogen Vision)",
   "totalSections": 272,
   "countsByKind": {
@@ -3133,7 +3133,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "hero",
-      "capturedAt": "2026-12-06T14:58:43.958Z",
+      "capturedAt": "2026-12-06T23:48:43.116Z",
       "screenshotUrl": "/section-vault/treg-to-hero.jpg",
       "dimensions": {
         "width": 1440,
@@ -3223,7 +3223,7 @@
       "hostname": "treg.to",
       "siteTitle": "Pricing — pay per call, no markup, first $1.00 free | treg.to",
       "kind": "pricing",
-      "capturedAt": "2026-12-06T14:58:45.954Z",
+      "capturedAt": "2026-12-06T23:48:45.298Z",
       "screenshotUrl": "/section-vault/treg-to-pricing.jpg",
       "dimensions": {
         "width": 1104,
@@ -3281,7 +3281,7 @@
       "hostname": "resiz.es",
       "siteTitle": "Products | Resizes",
       "kind": "pricing",
-      "capturedAt": "2026-12-06T14:58:51.736Z",
+      "capturedAt": "2026-12-06T23:48:50.914Z",
       "screenshotUrl": "/section-vault/resiz-es-pricing.jpg",
       "dimensions": {
         "width": 900,
@@ -6781,18 +6781,18 @@
       "hostname": "pdepablo.com",
       "siteTitle": "P de Pablo · Pablo González, Creative Director and Designer",
       "kind": "navbar",
-      "capturedAt": "2026-12-06T14:58:49.798Z",
+      "capturedAt": "2026-12-06T23:48:48.936Z",
       "screenshotUrl": "/section-vault/pdepablo-com-navbar.jpg",
       "dimensions": {
         "width": 1425,
         "height": 60
       },
       "computedSpec": {
-        "mode": "light",
-        "bg": "#ffffff",
-        "ink": "#0a0a0a",
-        "accent": "#f5f5f5",
-        "borderColor": "#0a0a0a",
+        "mode": "dark",
+        "bg": "#0a0a0a",
+        "ink": "#f5f5f5",
+        "accent": "#ffffff",
+        "borderColor": "#f5f5f5",
         "width": 1425,
         "height": 60,
         "layoutMode": "flex",
@@ -6820,17 +6820,17 @@
           }
         ]
       },
-      "cleanDom": "<header data-layout=\"flex\">\n  <a data-layout=\"flex\" data-cta=\"bg:#f5f5f5 r:999px\">P de Pablo</a>\n  <span data-layout=\"flex gap-8px\">\n    <a data-layout=\"flex\" data-cta=\"bg:#f5f5f5 r:999px\">Work</a>\n    <a data-layout=\"flex\" data-cta=\"bg:#f5f5f5 r:999px\">About</a>\n  </span>\n</header>",
+      "cleanDom": "<header data-layout=\"flex\">\n  <a data-layout=\"flex\" data-cta=\"bg:#ffffff r:999px\">P de Pablo</a>\n  <span data-layout=\"flex gap-8px\">\n    <a data-layout=\"flex\" data-cta=\"bg:#ffffff r:999px\">Work</a>\n    <a data-layout=\"flex\" data-cta=\"bg:#ffffff r:999px\">About</a>\n  </span>\n</header>",
       "vision": {
         "archetype": "Minimal Hairline Top Navigation Bar (60px)",
-        "summary": "Live-rendered navbar from pdepablo.com combining airy neutral stone/white surfaces (#ffffff) with disciplined Helvetica Now hierarchy and focused single-axis alignment.",
-        "layoutMechanics": "FLEX container (1425×60px, padding 16px 24px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "summary": "Live-rendered navbar from pdepablo.com combining high-contrast obsidian surfaces (#0a0a0a) with disciplined Helvetica Now hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "FLEX container (1425×60px, padding 16px 24px) using centered single-rail composition on a deep low-glare dark #0a0a0a canvas.",
         "microDetails": [
-          "Display typography set in Helvetica Now at 18px (tracking 0.18px) paired with #0a0a0a primary ink.",
-          "Zero-clutter structural framing with 999px radii and subtle #0a0a0a hairlines.",
+          "Display typography set in Helvetica Now at 18px (tracking 0.18px) paired with #f5f5f5 primary ink.",
+          "Zero-clutter structural framing with 999px radii and subtle #f5f5f5 hairlines.",
           "GPU-friendly motion choreography (1 live WAAPI timelines, primary easing linear)."
         ],
-        "agentRecreationPrompt": "Build a Minimal Hairline Top Navigation Bar (60px) inspired by pdepablo.com's navbar architecture: use a flex wrapper (max-width 1425px, padding 16px 24px, gap normal) on background #ffffff with #0a0a0a ink. Set the primary heading in Helvetica Now (18px, letter-spacing 0.18px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #f5f5f5 strictly for the primary focal action.",
+        "agentRecreationPrompt": "Build a Minimal Hairline Top Navigation Bar (60px) inspired by pdepablo.com's navbar architecture: use a flex wrapper (max-width 1425px, padding 16px 24px, gap normal) on background #0a0a0a with #f5f5f5 ink. Set the primary heading in Helvetica Now (18px, letter-spacing 0.18px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #ffffff strictly for the primary focal action.",
         "visualCraftScore": 92,
         "analysisEngine": "playwright-computed-geometry"
       },
@@ -11794,7 +11794,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "navbar",
-      "capturedAt": "2026-12-06T14:58:43.643Z",
+      "capturedAt": "2026-12-06T23:48:42.852Z",
       "screenshotUrl": "/section-vault/treg-to-navbar.jpg",
       "dimensions": {
         "width": 1440,
@@ -11852,7 +11852,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "cta-footer",
-      "capturedAt": "2026-12-06T14:58:44.197Z",
+      "capturedAt": "2026-12-06T23:48:43.358Z",
       "screenshotUrl": "/section-vault/treg-to-cta-footer.jpg",
       "dimensions": {
         "width": 1440,
@@ -11913,7 +11913,7 @@
       "hostname": "resiz.es",
       "siteTitle": "Platform, inference, services, and Resizes AI | Resizes",
       "kind": "navbar",
-      "capturedAt": "2026-12-06T14:58:49.687Z",
+      "capturedAt": "2026-12-06T23:48:48.873Z",
       "screenshotUrl": "/section-vault/resiz-es-navbar.jpg",
       "dimensions": {
         "width": 1440,
@@ -11971,7 +11971,7 @@
       "hostname": "resiz.es",
       "siteTitle": "Platform, inference, services, and Resizes AI | Resizes",
       "kind": "cta-footer",
-      "capturedAt": "2026-12-06T14:58:49.998Z",
+      "capturedAt": "2026-12-06T23:48:49.166Z",
       "screenshotUrl": "/section-vault/resiz-es-cta-footer.jpg",
       "dimensions": {
         "width": 1440,
