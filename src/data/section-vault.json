@@ -1,5 +1,5 @@
 {
-  "lastVisualScanAt": "2026-12-06T23:48:51.002Z",
+  "lastVisualScanAt": "2026-12-07T05:34:00.683Z",
   "visionEngine": "playwright-computed-geometry (set GEMINI_API_KEY for Gemini 4 Hydrogen Vision)",
   "totalSections": 272,
   "countsByKind": {
@@ -3133,7 +3133,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "hero",
-      "capturedAt": "2026-12-06T23:48:43.116Z",
+      "capturedAt": "2026-12-07T05:33:52.844Z",
       "screenshotUrl": "/section-vault/treg-to-hero.jpg",
       "dimensions": {
         "width": 1440,
@@ -3223,7 +3223,7 @@
       "hostname": "treg.to",
       "siteTitle": "Pricing — pay per call, no markup, first $1.00 free | treg.to",
       "kind": "pricing",
-      "capturedAt": "2026-12-06T23:48:45.298Z",
+      "capturedAt": "2026-12-07T05:33:54.966Z",
       "screenshotUrl": "/section-vault/treg-to-pricing.jpg",
       "dimensions": {
         "width": 1104,
@@ -3281,7 +3281,7 @@
       "hostname": "resiz.es",
       "siteTitle": "Products | Resizes",
       "kind": "pricing",
-      "capturedAt": "2026-12-06T23:48:50.914Z",
+      "capturedAt": "2026-12-07T05:34:00.613Z",
       "screenshotUrl": "/section-vault/resiz-es-pricing.jpg",
       "dimensions": {
         "width": 900,
@@ -6781,7 +6781,7 @@
       "hostname": "pdepablo.com",
       "siteTitle": "P de Pablo · Pablo González, Creative Director and Designer",
       "kind": "navbar",
-      "capturedAt": "2026-12-06T23:48:48.936Z",
+      "capturedAt": "2026-12-07T05:33:58.666Z",
       "screenshotUrl": "/section-vault/pdepablo-com-navbar.jpg",
       "dimensions": {
         "width": 1425,
@@ -11794,7 +11794,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "navbar",
-      "capturedAt": "2026-12-06T23:48:42.852Z",
+      "capturedAt": "2026-12-07T05:33:52.573Z",
       "screenshotUrl": "/section-vault/treg-to-navbar.jpg",
       "dimensions": {
         "width": 1440,
@@ -11852,7 +11852,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "cta-footer",
-      "capturedAt": "2026-12-06T23:48:43.358Z",
+      "capturedAt": "2026-12-07T05:33:53.125Z",
       "screenshotUrl": "/section-vault/treg-to-cta-footer.jpg",
       "dimensions": {
         "width": 1440,
@@ -11913,7 +11913,7 @@
       "hostname": "resiz.es",
       "siteTitle": "Platform, inference, services, and Resizes AI | Resizes",
       "kind": "navbar",
-      "capturedAt": "2026-12-06T23:48:48.873Z",
+      "capturedAt": "2026-12-07T05:33:58.574Z",
       "screenshotUrl": "/section-vault/resiz-es-navbar.jpg",
       "dimensions": {
         "width": 1440,
@@ -11971,7 +11971,7 @@
       "hostname": "resiz.es",
       "siteTitle": "Platform, inference, services, and Resizes AI | Resizes",
       "kind": "cta-footer",
-      "capturedAt": "2026-12-06T23:48:49.166Z",
+      "capturedAt": "2026-12-07T05:33:58.850Z",
       "screenshotUrl": "/section-vault/resiz-es-cta-footer.jpg",
       "dimensions": {
         "width": 1440,
