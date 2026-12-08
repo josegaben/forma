@@ -1,11 +1,11 @@
 {
-  "lastVisualScanAt": "2026-12-07T18:03:06.349Z",
+  "lastVisualScanAt": "2026-12-08T09:16:24.165Z",
   "visionEngine": "playwright-computed-geometry (set GEMINI_API_KEY for Gemini 4 Hydrogen Vision)",
-  "totalSections": 273,
+  "totalSections": 274,
   "countsByKind": {
     "pricing": 44,
     "bento-features": 34,
-    "hero": 74,
+    "hero": 75,
     "cta-footer": 61,
     "navbar": 60
   },
@@ -1182,7 +1182,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "bento-features",
-      "capturedAt": "2026-12-07T18:02:59.544Z",
+      "capturedAt": "2026-12-08T09:16:23.694Z",
       "screenshotUrl": "/section-vault/treg-to-bento-features.jpg",
       "dimensions": {
         "width": 1440,
@@ -3219,7 +3219,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "hero",
-      "capturedAt": "2026-12-07T18:02:58.821Z",
+      "capturedAt": "2026-12-08T09:16:23.066Z",
       "screenshotUrl": "/section-vault/treg-to-hero.jpg",
       "dimensions": {
         "width": 1280,
@@ -3307,7 +3307,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "pricing",
-      "capturedAt": "2026-12-07T18:02:59.208Z",
+      "capturedAt": "2026-12-08T09:16:23.369Z",
       "screenshotUrl": "/section-vault/treg-to-pricing.jpg",
       "dimensions": {
         "width": 1440,
@@ -3365,7 +3365,7 @@
       "hostname": "resiz.es",
       "siteTitle": "Products | Resizes",
       "kind": "pricing",
-      "capturedAt": "2026-12-07T18:03:06.262Z",
+      "capturedAt": "2026-12-08T09:16:24.082Z",
       "screenshotUrl": "/section-vault/resiz-es-pricing.jpg",
       "dimensions": {
         "width": 900,
@@ -11139,6 +11139,70 @@
       ]
     },
     {
+      "id": "sec-livinghouse-nz-hero",
+      "siteUrl": "https://livinghouse.nz",
+      "pageUrl": "https://livinghouse.nz/",
+      "hostname": "livinghouse.nz",
+      "siteTitle": "Living House",
+      "kind": "hero",
+      "capturedAt": "2026-12-08T09:16:16.377Z",
+      "screenshotUrl": "/section-vault/livinghouse-nz-hero.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 14103
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#000000",
+        "accent": "#000000",
+        "borderColor": "#ffffff",
+        "width": 1440,
+        "height": 14103,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "16px",
+        "headlineFont": "DieGrotesk",
+        "headlineSize": "176px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 9,
+        "ctaTexts": [
+          "PausePlay",
+          "UnmuteMute",
+          "Exit fullscreenEnter fullscreen",
+          "Play"
+        ],
+        "activeAnimations": [
+          {
+            "name": "transition",
+            "duration": 700,
+            "easing": "cubic-bezier(0.54, 0.15, 0.15, 1)"
+          }
+        ]
+      },
+      "cleanDom": "<div>\n  <div>\n    <section>\n      <h3 data-type=\"DieGrotesk 60px/normal\">\n        <span>Light, generous, warm, cheerful homes.</span>\n      </h3>\n    </section>\n    <section>\n      <h3 data-type=\"DieGrotesk 60px/normal\">\n        <span>Floorplan</span>\n        <div>m</div>\n      </h3>\n    </section>\n  </div>\n</div>",
+      "vision": {
+        "archetype": "Asymmetric Split Editorial Hero (4-column)",
+        "summary": "Live-rendered hero from livinghouse.nz combining airy neutral stone/white surfaces (#ffffff) with disciplined DieGrotesk hierarchy and 9 structured sub-modules.",
+        "layoutMechanics": "BLOCK container (1440×14103px, padding 0px 0px) using 4-column composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in DieGrotesk at 176px (tracking normal) paired with #000000 primary ink.",
+          "Zero-clutter structural framing with 16px radii and subtle #ffffff hairlines.",
+          "GPU-friendly motion choreography (1 live WAAPI timelines, primary easing cubic-bezier(0.54, 0.15, 0.15, 1))."
+        ],
+        "agentRecreationPrompt": "Build a Asymmetric Split Editorial Hero (4-column) inspired by livinghouse.nz's hero architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #ffffff with #000000 ink. Set the primary heading in DieGrotesk (176px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #000000 strictly for the primary focal action.",
+        "visualCraftScore": 92,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "modern-saas"
+      ]
+    },
+    {
       "id": "sec-zed-dev-bento-features",
       "siteUrl": "https://zed.dev",
       "pageUrl": "https://zed.dev/",
@@ -11878,7 +11942,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "navbar",
-      "capturedAt": "2026-12-07T18:02:58.297Z",
+      "capturedAt": "2026-12-08T09:16:22.757Z",
       "screenshotUrl": "/section-vault/treg-to-navbar.jpg",
       "dimensions": {
         "width": 1440,
@@ -11936,7 +12000,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "cta-footer",
-      "capturedAt": "2026-12-07T18:02:59.804Z",
+      "capturedAt": "2026-12-08T09:16:23.932Z",
       "screenshotUrl": "/section-vault/treg-to-cta-footer.jpg",
       "dimensions": {
         "width": 1440,
@@ -11997,7 +12061,7 @@
       "hostname": "resiz.es",
       "siteTitle": "Platform, inference, services, and Resizes AI | Resizes",
       "kind": "navbar",
-      "capturedAt": "2026-12-07T18:03:04.049Z",
+      "capturedAt": "2026-12-08T09:16:21.893Z",
       "screenshotUrl": "/section-vault/resiz-es-navbar.jpg",
       "dimensions": {
         "width": 1440,
@@ -12055,7 +12119,7 @@
       "hostname": "resiz.es",
       "siteTitle": "Platform, inference, services, and Resizes AI | Resizes",
       "kind": "cta-footer",
-      "capturedAt": "2026-12-07T18:03:04.347Z",
+      "capturedAt": "2026-12-08T09:16:22.234Z",
       "screenshotUrl": "/section-vault/resiz-es-cta-footer.jpg",
       "dimensions": {
         "width": 1440,
