@@ -1,13 +1,13 @@
 {
-  "lastVisualScanAt": "2026-12-08T09:16:24.165Z",
+  "lastVisualScanAt": "2026-12-08T22:54:44.135Z",
   "visionEngine": "playwright-computed-geometry (set GEMINI_API_KEY for Gemini 4 Hydrogen Vision)",
-  "totalSections": 274,
+  "totalSections": 279,
   "countsByKind": {
-    "pricing": 44,
-    "bento-features": 34,
-    "hero": 75,
-    "cta-footer": 61,
-    "navbar": 60
+    "pricing": 45,
+    "bento-features": 35,
+    "hero": 76,
+    "cta-footer": 62,
+    "navbar": 61
   },
   "sections": [
     {
@@ -1182,7 +1182,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "bento-features",
-      "capturedAt": "2026-12-08T09:16:23.694Z",
+      "capturedAt": "2026-12-08T22:54:43.138Z",
       "screenshotUrl": "/section-vault/treg-to-bento-features.jpg",
       "dimensions": {
         "width": 1440,
@@ -1259,6 +1259,65 @@
         "ai-agents",
         "devtools",
         "fintech-saas"
+      ]
+    },
+    {
+      "id": "sec-kelvin-8b-com-bento-features",
+      "siteUrl": "https://kelvin.8b.com",
+      "pageUrl": "https://kelvin.8b.com/",
+      "hostname": "kelvin.8b.com",
+      "siteTitle": "Kelvin — three nights of music, filmed in heat",
+      "kind": "bento-features",
+      "capturedAt": "2026-12-08T22:54:37.848Z",
+      "screenshotUrl": "/section-vault/kelvin-8b-com-bento-features.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 1272
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#110d19",
+        "ink": "#f1ede4",
+        "accent": "#f1ede4",
+        "borderColor": "#f1ede4",
+        "width": 1440,
+        "height": 1272,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 43px",
+        "maxWidth": "1440px",
+        "radiusSample": "12px",
+        "headlineFont": "Kalnia",
+        "headlineSize": "86px",
+        "headlineTracking": "-1.728px",
+        "backdropFilter": "none",
+        "childCardCount": 4,
+        "ctaTexts": [],
+        "activeAnimations": [
+          {
+            "name": "mirage-haze",
+            "duration": 5500,
+            "easing": "linear"
+          }
+        ]
+      },
+      "cleanDom": "<section>\n  <div data-layout=\"grid cols-12 gap-40px\">\n    <h2 data-type=\"Kalnia 86px/-1.728px\">Every set is filmed in heat. The room paints itself.</h2>\n    <p>Six thermal cameras hang from the gantry of an old turbine hall. They see no faces and no </p>\n    <ul data-layout=\"grid cols-4\">\n      <li data-layout=\"grid cols-1 gap-8px\">\n        <span>3</span>\n        <span>nights in July</span>\n      </li>\n      <li data-layout=\"grid cols-1 gap-8px\">\n        <span>41</span>\n        <span>acts on two floors</span>\n      </li>\n      <li data-layout=\"grid cols-1 gap-8px\">\n        <span>6</span>\n        <span>thermal cameras</span>\n      </li>\n      <li data-layout=\"grid cols-1 gap-8px\">\n        <span>40</span>\n        <span>metres of projection wall</span>\n      </li>\n    </ul>\n  </div>\n</section>",
+      "vision": {
+        "archetype": "Modular 4-Cell Bento Architecture",
+        "summary": "Live-rendered bento-features from kelvin.8b.com combining high-contrast obsidian surfaces (#110d19) with disciplined Kalnia hierarchy and 4 structured sub-modules.",
+        "layoutMechanics": "BLOCK container (1440×1272px, padding 0px 43px) using 4-column composition on a deep low-glare dark #110d19 canvas.",
+        "microDetails": [
+          "Display typography set in Kalnia at 86px (tracking -1.728px) paired with #f1ede4 primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle #f1ede4 hairlines.",
+          "GPU-friendly motion choreography (1 live WAAPI timelines, primary easing linear)."
+        ],
+        "agentRecreationPrompt": "Build a Modular 4-Cell Bento Architecture inspired by kelvin.8b.com's bento-features architecture: use a block wrapper (max-width 1440px, padding 0px 43px, gap normal) on background #110d19 with #f1ede4 ink. Set the primary heading in Kalnia (86px, letter-spacing -1.728px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #f1ede4 strictly for the primary focal action.",
+        "visualCraftScore": 97,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents"
       ]
     },
     {
@@ -3219,7 +3278,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "hero",
-      "capturedAt": "2026-12-08T09:16:23.066Z",
+      "capturedAt": "2026-12-08T22:54:42.574Z",
       "screenshotUrl": "/section-vault/treg-to-hero.jpg",
       "dimensions": {
         "width": 1280,
@@ -3307,7 +3366,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "pricing",
-      "capturedAt": "2026-12-08T09:16:23.369Z",
+      "capturedAt": "2026-12-08T22:54:42.871Z",
       "screenshotUrl": "/section-vault/treg-to-pricing.jpg",
       "dimensions": {
         "width": 1440,
@@ -3365,7 +3424,7 @@
       "hostname": "resiz.es",
       "siteTitle": "Products | Resizes",
       "kind": "pricing",
-      "capturedAt": "2026-12-08T09:16:24.082Z",
+      "capturedAt": "2026-12-08T22:54:44.076Z",
       "screenshotUrl": "/section-vault/resiz-es-pricing.jpg",
       "dimensions": {
         "width": 900,
@@ -6419,6 +6478,64 @@
       },
       "tags": [
         "fintech-saas"
+      ]
+    },
+    {
+      "id": "sec-kelvin-8b-com-pricing",
+      "siteUrl": "https://kelvin.8b.com",
+      "pageUrl": "https://kelvin.8b.com/",
+      "hostname": "kelvin.8b.com",
+      "siteTitle": "Kelvin — three nights of music, filmed in heat",
+      "kind": "pricing",
+      "capturedAt": "2026-12-08T22:54:37.546Z",
+      "screenshotUrl": "/section-vault/kelvin-8b-com-pricing.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 1068
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#110d19",
+        "ink": "#f1ede4",
+        "accent": "#f1ede4",
+        "borderColor": "#f1ede4",
+        "width": 1440,
+        "height": 1068,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 43px",
+        "maxWidth": "1440px",
+        "radiusSample": "12px",
+        "headlineFont": "Kalnia",
+        "headlineSize": "75px",
+        "headlineTracking": "-1.4976px",
+        "backdropFilter": "none",
+        "childCardCount": 3,
+        "ctaTexts": [
+          "Choose",
+          "Choose",
+          "Choose",
+          "hello@kelvin-festival.com"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<section>\n  <div data-layout=\"grid cols-1 gap-19.2px\">\n    <h2 data-type=\"Kalnia 75px/-1.4976px\">Pick your temperature</h2>\n    <p>Passes are named after colour temperatures: the warmer the light, the shorter the stay.</p>\n  </div>\n  <ul data-layout=\"grid cols-3 gap-20px\">\n    <li data-layout=\"grid cols-1\">\n      <div data-layout=\"grid cols-1 gap-9.6px\">\n        <p>Candle light</p>\n        <p>1900 K</p>\n      </div>\n      <div data-layout=\"grid cols-1 gap-16px\">\n        <h3 data-type=\"Hubot Sans 35px/0.1728px\">Friday pass</h3>\n      </div>\n      <div data-layout=\"flex gap-16px\">\n        <p>€54</p>\n      </div>\n    </li>\n    <li data-layout=\"grid cols-1\">\n      <div data-layout=\"grid cols-1 gap-9.6px\">\n        <p>Tungsten</p>\n        <p>3200 K</p>\n      </div>\n      <div data-layout=\"grid cols-1 gap-16px\">\n        <h3 data-type=\"Hubot Sans 35px/0.1728px\">Saturday pass</h3>\n      </div>\n      <div data-layout=\"flex gap-16px\">\n        <p>€68</p>\n      </div>\n    </li>\n    <li data-layout=\"grid cols-1\">\n      <div data-layout=\"grid cols-1 gap-9.6px\">\n        <p>Daylight</p>\n        <p>5600 K</p>\n      </div>\n      <div data-layout=\"grid cols-1 gap-16px\">\n        <h3 data-type=\"Hubot Sans 35px/0.1728px\">Weekend pass</h3>\n      </div>\n      <div data-layout=\"flex gap-16px\">\n        <p>€149</p>\n      </div>\n    </li>\n  </ul>\n  <p>\n    Students pay half on Sunday. Companions of disabled guests go free on every night; write t\n    <a>hello@kelvin-festival.com</a>\n  </p>\n</section>",
+      "vision": {
+        "archetype": "3-Tier Transparent Pricing Matrix",
+        "summary": "Live-rendered pricing from kelvin.8b.com combining high-contrast obsidian surfaces (#110d19) with disciplined Kalnia hierarchy and 3 structured sub-modules.",
+        "layoutMechanics": "BLOCK container (1440×1068px, padding 0px 43px) using 3-column composition on a deep low-glare dark #110d19 canvas.",
+        "microDetails": [
+          "Display typography set in Kalnia at 75px (tracking -1.4976px) paired with #f1ede4 primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle #f1ede4 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a 3-Tier Transparent Pricing Matrix inspired by kelvin.8b.com's pricing architecture: use a block wrapper (max-width 1440px, padding 0px 43px, gap normal) on background #110d19 with #f1ede4 ink. Set the primary heading in Kalnia (75px, letter-spacing -1.4976px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #f1ede4 strictly for the primary focal action.",
+        "visualCraftScore": 94,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "modern-saas"
       ]
     },
     {
@@ -11203,6 +11320,78 @@
       ]
     },
     {
+      "id": "sec-kelvin-8b-com-hero",
+      "siteUrl": "https://kelvin.8b.com",
+      "pageUrl": "https://kelvin.8b.com/",
+      "hostname": "kelvin.8b.com",
+      "siteTitle": "Kelvin — three nights of music, filmed in heat",
+      "kind": "hero",
+      "capturedAt": "2026-12-08T22:54:37.183Z",
+      "screenshotUrl": "/section-vault/kelvin-8b-com-hero.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#f1ede4",
+        "ink": "#110d19",
+        "accent": "#110d19",
+        "borderColor": "#110d19",
+        "width": 1440,
+        "height": 900,
+        "layoutMode": "grid",
+        "gridColumns": "1 tracks",
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "50%",
+        "headlineFont": "Hubot Sans",
+        "headlineSize": "34px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Get passes",
+          "See the lineup"
+        ],
+        "activeAnimations": [
+          {
+            "name": "hero-aura",
+            "duration": 7000,
+            "easing": "linear"
+          },
+          {
+            "name": "hero-band",
+            "duration": 6000,
+            "easing": "linear"
+          },
+          {
+            "name": "hero-band-in",
+            "duration": 6000,
+            "easing": "linear"
+          }
+        ]
+      },
+      "cleanDom": "<section data-layout=\"grid cols-1\">\n    <figure>\n      <img width=\"392\" height=\"522\" alt=\"A woman with long hair and pink-framed glasses, \" />\n      <span>\n        <img width=\"392\" height=\"522\" alt=\"visual-asset\" />\n      </span>\n      <figcaption>\n        <span>Live in heat</span>\n      </figcaption>\n    </figure>\n    <div data-layout=\"grid cols-1 gap-9.6px\">\n      <p>Centrale Noord · Rotterdam</p>\n      <p>23—25 July</p>\n      <p>2027 · three nights</p>\n    </div>\n  <div data-layout=\"grid cols-1 gap-17.6px\">\n    <p>Three nights of music, filmed through thermal cameras and projected back into a former pow</p>\n    <div data-layout=\"flex gap-14.4px\">\n      <a data-layout=\"flex\" data-cta=\"bg:#110d19 r:0px\">\n        <span>Get passes</span>\n      </a>\n      <a>See the lineup</a>\n    </div>\n  </div>\n</section>",
+      "vision": {
+        "archetype": "High-Contrast Centered Display Hero",
+        "summary": "Live-rendered hero from kelvin.8b.com combining airy neutral stone/white surfaces (#f1ede4) with disciplined Hubot Sans hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "GRID container (1440×900px, padding 0px 0px) using centered single-rail composition on a crisp editorial light #f1ede4 canvas.",
+        "microDetails": [
+          "Display typography set in Hubot Sans at 34px (tracking normal) paired with #110d19 primary ink.",
+          "Zero-clutter structural framing with 50% radii and subtle #110d19 hairlines.",
+          "GPU-friendly motion choreography (3 live WAAPI timelines, primary easing linear)."
+        ],
+        "agentRecreationPrompt": "Build a High-Contrast Centered Display Hero inspired by kelvin.8b.com's hero architecture: use a grid wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #f1ede4 with #110d19 ink. Set the primary heading in Hubot Sans (34px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #110d19 strictly for the primary focal action.",
+        "visualCraftScore": 92,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents"
+      ]
+    },
+    {
       "id": "sec-zed-dev-bento-features",
       "siteUrl": "https://zed.dev",
       "pageUrl": "https://zed.dev/",
@@ -11942,7 +12131,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "navbar",
-      "capturedAt": "2026-12-08T09:16:22.757Z",
+      "capturedAt": "2026-12-08T22:54:42.281Z",
       "screenshotUrl": "/section-vault/treg-to-navbar.jpg",
       "dimensions": {
         "width": 1440,
@@ -12000,7 +12189,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "cta-footer",
-      "capturedAt": "2026-12-08T09:16:23.932Z",
+      "capturedAt": "2026-12-08T22:54:43.367Z",
       "screenshotUrl": "/section-vault/treg-to-cta-footer.jpg",
       "dimensions": {
         "width": 1440,
@@ -12061,7 +12250,7 @@
       "hostname": "resiz.es",
       "siteTitle": "Platform, inference, services, and Resizes AI | Resizes",
       "kind": "navbar",
-      "capturedAt": "2026-12-08T09:16:21.893Z",
+      "capturedAt": "2026-12-08T22:54:41.831Z",
       "screenshotUrl": "/section-vault/resiz-es-navbar.jpg",
       "dimensions": {
         "width": 1440,
@@ -12119,7 +12308,7 @@
       "hostname": "resiz.es",
       "siteTitle": "Platform, inference, services, and Resizes AI | Resizes",
       "kind": "cta-footer",
-      "capturedAt": "2026-12-08T09:16:22.234Z",
+      "capturedAt": "2026-12-08T22:54:42.097Z",
       "screenshotUrl": "/section-vault/resiz-es-cta-footer.jpg",
       "dimensions": {
         "width": 1440,
@@ -16917,6 +17106,122 @@
       "tags": [
         "ai-agents",
         "devtools"
+      ]
+    },
+    {
+      "id": "sec-kelvin-8b-com-navbar",
+      "siteUrl": "https://kelvin.8b.com",
+      "pageUrl": "https://kelvin.8b.com/",
+      "hostname": "kelvin.8b.com",
+      "siteTitle": "Kelvin — three nights of music, filmed in heat",
+      "kind": "navbar",
+      "capturedAt": "2026-12-08T22:54:36.905Z",
+      "screenshotUrl": "/section-vault/kelvin-8b-com-navbar.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 64
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#f1ede4",
+        "ink": "#110d19",
+        "accent": "#110d19",
+        "borderColor": "#110d19",
+        "width": 1440,
+        "height": 64,
+        "layoutMode": "flex",
+        "gridColumns": null,
+        "gap": "24px",
+        "padding": "0px 43px",
+        "maxWidth": "1440px",
+        "radiusSample": "50%",
+        "headlineFont": "Hubot Sans",
+        "headlineSize": "17px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "KelvinSound in heat · 2027",
+          "Lineup",
+          "Nights",
+          "Archive"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<header data-layout=\"flex gap-24px\">\n  <a data-layout=\"flex gap-11.2px\">\n    <span>Kelvin</span>\n    <span>Sound in heat · 2027</span>\n  </a>\n  <nav data-layout=\"flex gap-25.6px\">\n    <a>Lineup</a>\n    <a>Nights</a>\n    <a>Archive</a>\n    <a>Visit</a>\n  </nav>\n  <a data-layout=\"flex\" data-cta=\"bg:#110d19 r:0px\">\n    <span>Passes</span>\n  </a>\n</header>",
+      "vision": {
+        "archetype": "Minimal Hairline Top Navigation Bar (64px)",
+        "summary": "Live-rendered navbar from kelvin.8b.com combining airy neutral stone/white surfaces (#f1ede4) with disciplined Hubot Sans hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "FLEX container (1440×64px, padding 0px 43px, gap 24px) using centered single-rail composition on a crisp editorial light #f1ede4 canvas.",
+        "microDetails": [
+          "Display typography set in Hubot Sans at 17px (tracking normal) paired with #110d19 primary ink.",
+          "Zero-clutter structural framing with 50% radii and subtle #110d19 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Minimal Hairline Top Navigation Bar (64px) inspired by kelvin.8b.com's navbar architecture: use a flex wrapper (max-width 1440px, padding 0px 43px, gap 24px) on background #f1ede4 with #110d19 ink. Set the primary heading in Hubot Sans (17px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #110d19 strictly for the primary focal action.",
+        "visualCraftScore": 89,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "modern-saas"
+      ]
+    },
+    {
+      "id": "sec-kelvin-8b-com-cta-footer",
+      "siteUrl": "https://kelvin.8b.com",
+      "pageUrl": "https://kelvin.8b.com/",
+      "hostname": "kelvin.8b.com",
+      "siteTitle": "Kelvin — three nights of music, filmed in heat",
+      "kind": "cta-footer",
+      "capturedAt": "2026-12-08T22:54:38.120Z",
+      "screenshotUrl": "/section-vault/kelvin-8b-com-cta-footer.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 1076
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#f1ede4",
+        "ink": "#110d19",
+        "accent": "#110d19",
+        "borderColor": "#110d19",
+        "width": 1440,
+        "height": 1076,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "158px 43px",
+        "maxWidth": "1440px",
+        "radiusSample": "12px",
+        "headlineFont": "Hubot Sans",
+        "headlineSize": "17px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Lineup",
+          "Three nights",
+          "Passes",
+          "Questions"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<footer>\n  <div data-layout=\"grid cols-3 gap-40px\">\n    <p>See you in the heat.</p>\n    <nav data-layout=\"grid cols-1 gap-11.2px\">\n      <p>Festival</p>\n      <a>Lineup</a>\n      <a>Three nights</a>\n      <a>Passes</a>\n      <a>Questions</a>\n    </nav>\n    <div data-layout=\"grid cols-1 gap-11.2px\">\n      <p>Follow</p>\n      <a>Instagram</a>\n      <a>YouTube</a>\n      <a>Press</a>\n    </div>\n    <div data-layout=\"flex gap-8px\">\n      <p>© 2027 Kelvin Festival Foundation, Rotterdam</p>\n      <a>Accessibility</a>\n      <a>Privacy and filming</a>\n    </div>\n  </div>\n</footer>",
+      "vision": {
+        "archetype": "Architectural Conversion Band & Multi-Column Sitemap Footer",
+        "summary": "Live-rendered cta-footer from kelvin.8b.com combining airy neutral stone/white surfaces (#f1ede4) with disciplined Hubot Sans hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×1076px, padding 158px 43px) using centered single-rail composition on a crisp editorial light #f1ede4 canvas.",
+        "microDetails": [
+          "Display typography set in Hubot Sans at 17px (tracking normal) paired with #110d19 primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle #110d19 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Architectural Conversion Band & Multi-Column Sitemap Footer inspired by kelvin.8b.com's cta-footer architecture: use a block wrapper (max-width 1440px, padding 158px 43px, gap normal) on background #f1ede4 with #110d19 ink. Set the primary heading in Hubot Sans (17px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #110d19 strictly for the primary focal action.",
+        "visualCraftScore": 89,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "modern-saas"
       ]
     }
   ]
