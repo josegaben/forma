@@ -1,5 +1,5 @@
 {
-  "lastVisualScanAt": "2026-12-08T22:54:44.135Z",
+  "lastVisualScanAt": "2026-12-09T08:53:56.127Z",
   "visionEngine": "playwright-computed-geometry (set GEMINI_API_KEY for Gemini 4 Hydrogen Vision)",
   "totalSections": 279,
   "countsByKind": {
@@ -1182,7 +1182,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "bento-features",
-      "capturedAt": "2026-12-08T22:54:43.138Z",
+      "capturedAt": "2026-12-09T08:53:49.708Z",
       "screenshotUrl": "/section-vault/treg-to-bento-features.jpg",
       "dimensions": {
         "width": 1440,
@@ -1211,13 +1211,8 @@
         "activeAnimations": [
           {
             "name": "transition",
-            "duration": 500,
-            "easing": "ease"
-          },
-          {
-            "name": "transition",
-            "duration": 450,
-            "easing": "cubic-bezier(0.65, 0, 0.35, 1)"
+            "duration": 1000,
+            "easing": "cubic-bezier(0.2, 0.8, 0.2, 1)"
           },
           {
             "name": "transition",
@@ -1238,6 +1233,11 @@
             "name": "transition",
             "duration": 450,
             "easing": "cubic-bezier(0.65, 0, 0.35, 1)"
+          },
+          {
+            "name": "transition",
+            "duration": 500,
+            "easing": "ease"
           }
         ]
       },
@@ -1249,7 +1249,7 @@
         "microDetails": [
           "Display typography set in Geist at 60px (tracking -2.4px) paired with #10110f primary ink.",
           "Zero-clutter structural framing with 20px radii and subtle #10110f hairlines.",
-          "GPU-friendly motion choreography (6 live WAAPI timelines, primary easing ease)."
+          "GPU-friendly motion choreography (6 live WAAPI timelines, primary easing cubic-bezier(0.2, 0.8, 0.2, 1))."
         ],
         "agentRecreationPrompt": "Build a Modular 3-Cell Bento Architecture inspired by treg.to's bento-features architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #fbfbf8 with #10110f ink. Set the primary heading in Geist (60px, letter-spacing -2.4px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #10110f strictly for the primary focal action.",
         "visualCraftScore": 97,
@@ -3278,7 +3278,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "hero",
-      "capturedAt": "2026-12-08T22:54:42.574Z",
+      "capturedAt": "2026-12-09T08:53:49.031Z",
       "screenshotUrl": "/section-vault/treg-to-hero.jpg",
       "dimensions": {
         "width": 1280,
@@ -3366,7 +3366,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "pricing",
-      "capturedAt": "2026-12-08T22:54:42.871Z",
+      "capturedAt": "2026-12-09T08:53:49.391Z",
       "screenshotUrl": "/section-vault/treg-to-pricing.jpg",
       "dimensions": {
         "width": 1440,
@@ -3424,7 +3424,7 @@
       "hostname": "resiz.es",
       "siteTitle": "Products | Resizes",
       "kind": "pricing",
-      "capturedAt": "2026-12-08T22:54:44.076Z",
+      "capturedAt": "2026-12-09T08:53:56.028Z",
       "screenshotUrl": "/section-vault/resiz-es-pricing.jpg",
       "dimensions": {
         "width": 900,
@@ -6982,7 +6982,7 @@
       "hostname": "pdepablo.com",
       "siteTitle": "P de Pablo · Pablo González, Creative Director and Designer",
       "kind": "navbar",
-      "capturedAt": "2026-12-07T18:03:03.823Z",
+      "capturedAt": "2026-12-09T08:53:54.202Z",
       "screenshotUrl": "/section-vault/pdepablo-com-navbar.jpg",
       "dimensions": {
         "width": 1425,
@@ -12131,7 +12131,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "navbar",
-      "capturedAt": "2026-12-08T22:54:42.281Z",
+      "capturedAt": "2026-12-09T08:53:48.635Z",
       "screenshotUrl": "/section-vault/treg-to-navbar.jpg",
       "dimensions": {
         "width": 1440,
@@ -12189,7 +12189,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "cta-footer",
-      "capturedAt": "2026-12-08T22:54:43.367Z",
+      "capturedAt": "2026-12-09T08:53:49.966Z",
       "screenshotUrl": "/section-vault/treg-to-cta-footer.jpg",
       "dimensions": {
         "width": 1440,
@@ -12250,7 +12250,7 @@
       "hostname": "resiz.es",
       "siteTitle": "Platform, inference, services, and Resizes AI | Resizes",
       "kind": "navbar",
-      "capturedAt": "2026-12-08T22:54:41.831Z",
+      "capturedAt": "2026-12-09T08:53:53.929Z",
       "screenshotUrl": "/section-vault/resiz-es-navbar.jpg",
       "dimensions": {
         "width": 1440,
@@ -12308,7 +12308,7 @@
       "hostname": "resiz.es",
       "siteTitle": "Platform, inference, services, and Resizes AI | Resizes",
       "kind": "cta-footer",
-      "capturedAt": "2026-12-08T22:54:42.097Z",
+      "capturedAt": "2026-12-09T08:53:54.220Z",
       "screenshotUrl": "/section-vault/resiz-es-cta-footer.jpg",
       "dimensions": {
         "width": 1440,
