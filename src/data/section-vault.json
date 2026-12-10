@@ -1,5 +1,5 @@
 {
-  "lastVisualScanAt": "2026-12-09T08:53:56.127Z",
+  "lastVisualScanAt": "2026-12-10T02:04:06.501Z",
   "visionEngine": "playwright-computed-geometry (set GEMINI_API_KEY for Gemini 4 Hydrogen Vision)",
   "totalSections": 279,
   "countsByKind": {
@@ -3278,80 +3278,82 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "hero",
-      "capturedAt": "2026-12-09T08:53:49.031Z",
+      "capturedAt": "2026-12-10T02:03:57.869Z",
       "screenshotUrl": "/section-vault/treg-to-hero.jpg",
       "dimensions": {
-        "width": 1280,
-        "height": 719
+        "width": 1440,
+        "height": 910
       },
       "computedSpec": {
         "mode": "light",
-        "bg": "#fbfbf8",
-        "ink": "#10110f",
-        "accent": "#10110f",
-        "borderColor": "#10110f",
-        "width": 1280,
-        "height": 719,
+        "bg": "#f8f8f8",
+        "ink": "#1a1a1a",
+        "accent": "#ffffff",
+        "borderColor": "#000000",
+        "width": 1440,
+        "height": 910,
         "layoutMode": "block",
         "gridColumns": null,
         "gap": "normal",
-        "padding": "0px 0px",
-        "maxWidth": "1280px",
-        "radiusSample": "14.058px",
-        "headlineFont": "Geist",
-        "headlineSize": "92px",
-        "headlineTracking": "-4.14072px",
+        "padding": "80px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "20px",
+        "headlineFont": "Geist Pixel",
+        "headlineSize": "55px",
+        "headlineTracking": "normal",
         "backdropFilter": "none",
         "childCardCount": 0,
         "ctaTexts": [
-          "Set up treg",
-          "Open source"
+          "open source ↗",
+          "Semrush",
+          "Moz",
+          "SerpApi"
         ],
         "activeAnimations": [
           {
-            "name": "run",
-            "duration": 3600,
+            "name": "blink",
+            "duration": 1150,
             "easing": "linear"
           },
           {
-            "name": "run",
-            "duration": 3600,
+            "name": "gateway-flow",
+            "duration": 3500,
             "easing": "linear"
           },
           {
-            "name": "run",
-            "duration": 3600,
+            "name": "gateway-flow",
+            "duration": 3500,
             "easing": "linear"
           },
           {
-            "name": "run",
-            "duration": 3600,
+            "name": "gateway-flow",
+            "duration": 3500,
             "easing": "linear"
           },
           {
-            "name": "run",
-            "duration": 3600,
+            "name": "gateway-flow",
+            "duration": 3500,
             "easing": "linear"
           },
           {
-            "name": "run",
-            "duration": 3600,
+            "name": "gateway-flow",
+            "duration": 3500,
             "easing": "linear"
           }
         ]
       },
-      "cleanDom": "<div>\n  <div>\n    <h1 data-type=\"Geist 92px/-4.14072px\">\n      <span>\n        <span>One API to</span>\n      </span>\n      <span>\n        <span>supercharge</span>\n      </span>\n      <span>\n        <span>your agent</span>\n      </span>\n    </h1>\n    <div data-layout=\"flex gap-10.224px\">\n      <button data-layout=\"flex gap-10.224px\" data-cta=\"bg:#10110f r:14.058px\">Set up treg</button>\n      <a data-layout=\"flex gap-10.224px\" data-cta=\"bg:#ffffff r:14.058px\">Open source</a>\n    </div>\n        <div data-layout=\"flex gap-6px\">ONE KEY</div>\n  </div>\n</div>",
+      "cleanDom": "<section>\n  <div data-layout=\"flex column\">\n    <span>\n      ·\n      <a>4,300+ endpoints · 140+ providers</a>\n      <a>open source ↗</a>\n    </span>\n    <h1 data-type=\"Geist Pixel 55px/normal\">\n      <span>OpenRouter for agent tools</span>\n      <span>\n        <span>Turn</span>\n        <span>into</span>\n      </span>\n    </h1>\n    <div data-layout=\"grid cols-3 gap-72px\">\n      <div data-layout=\"flex column gap-9px\">\n        <div>agent</div>\n      </div>\n      <div data-layout=\"flex column gap-6px\">\n        <div>treg call</div>\n      </div>\n      <div data-layout=\"flex column gap-9px\">\n        <div>the seo toolbelt</div>\n        <div>· cents per call</div>\n      </div>\n    </div>\n    <div>\n      <div data-layout=\"flex gap-8px\">Give this to your agent</div>\n      <div data-layout=\"flex gap-10px\">\n        <span>$</span>\n        <code>set up treg - https://treg.to/llms.txt</code>\n      </div>\n    </div>\n  </div>\n</section>",
       "vision": {
-        "archetype": "High-Contrast Centered Display Hero",
-        "summary": "Live-rendered hero from treg.to combining airy neutral stone/white surfaces (#fbfbf8) with disciplined Geist hierarchy and focused single-axis alignment.",
-        "layoutMechanics": "BLOCK container (1280×719px, padding 0px 0px) using centered single-rail composition on a crisp editorial light #fbfbf8 canvas.",
+        "archetype": "Agentic Hero with Live CLI / Interactive Surface (centered single-rail)",
+        "summary": "Live-rendered hero from treg.to combining airy neutral stone/white surfaces (#f8f8f8) with disciplined Geist Pixel hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×910px, padding 80px 0px) using centered single-rail composition on a crisp editorial light #f8f8f8 canvas.",
         "microDetails": [
-          "Display typography set in Geist at 92px (tracking -4.14072px) paired with #10110f primary ink.",
-          "Zero-clutter structural framing with 14.058px radii and subtle #10110f hairlines.",
+          "Display typography set in Geist Pixel at 55px (tracking normal) paired with #1a1a1a primary ink.",
+          "Zero-clutter structural framing with 20px radii and subtle #000000 hairlines.",
           "GPU-friendly motion choreography (6 live WAAPI timelines, primary easing linear)."
         ],
-        "agentRecreationPrompt": "Build a High-Contrast Centered Display Hero inspired by treg.to's hero architecture: use a block wrapper (max-width 1280px, padding 0px 0px, gap normal) on background #fbfbf8 with #10110f ink. Set the primary heading in Geist (92px, letter-spacing -4.14072px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #10110f strictly for the primary focal action.",
-        "visualCraftScore": 95,
+        "agentRecreationPrompt": "Build a Agentic Hero with Live CLI / Interactive Surface (centered single-rail) inspired by treg.to's hero architecture: use a block wrapper (max-width 1440px, padding 80px 0px, gap normal) on background #f8f8f8 with #1a1a1a ink. Set the primary heading in Geist Pixel (55px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #ffffff strictly for the primary focal action.",
+        "visualCraftScore": 94,
         "analysisEngine": "playwright-computed-geometry"
       },
       "tags": [
@@ -3362,59 +3364,59 @@
     {
       "id": "sec-treg-to-pricing",
       "siteUrl": "https://treg.to",
-      "pageUrl": "https://treg.to/",
+      "pageUrl": "https://treg.to/pricing",
       "hostname": "treg.to",
-      "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
+      "siteTitle": "Pricing — pay per call, no markup, first $1.00 free | treg.to",
       "kind": "pricing",
-      "capturedAt": "2026-12-09T08:53:49.391Z",
+      "capturedAt": "2026-12-10T02:04:00.150Z",
       "screenshotUrl": "/section-vault/treg-to-pricing.jpg",
       "dimensions": {
-        "width": 1440,
-        "height": 994
+        "width": 1104,
+        "height": 364
       },
       "computedSpec": {
         "mode": "light",
-        "bg": "#f3f3ef",
-        "ink": "#10110f",
-        "accent": "#ffffff",
-        "borderColor": "#10110f",
-        "width": 1440,
-        "height": 994,
+        "bg": "#f4f4f1",
+        "ink": "#1a1a1a",
+        "accent": "#191917",
+        "borderColor": "#252522",
+        "width": 1104,
+        "height": 364,
         "layoutMode": "block",
         "gridColumns": null,
         "gap": "normal",
-        "padding": "0px 0px",
-        "maxWidth": "1440px",
+        "padding": "34px 0px",
+        "maxWidth": "1104px",
         "radiusSample": "10px",
-        "headlineFont": "Geist",
-        "headlineSize": "60px",
-        "headlineTracking": "-2.4px",
+        "headlineFont": "Geist Pixel",
+        "headlineSize": "50px",
+        "headlineTracking": "-0.25px",
         "backdropFilter": "none",
         "childCardCount": 0,
         "ctaTexts": [
-          "View full catalog",
-          "People325from $0.10 /1k calls",
-          "Creators13from $17.94 /1k calls",
-          "Jobs4from $1.50 /1k records"
+          "treg",
+          "Start free — $1.00 credit",
+          "Browse the catalog"
         ],
         "activeAnimations": []
       },
-      "cleanDom": "<section>\n    <div data-layout=\"flex gap-40px\">\n      <h2 data-type=\"Geist 60px/-2.4px\">data & tools</h2>\n      <a data-layout=\"flex gap-10px\" data-cta=\"bg:#ffffff r:10px\">View full catalog</a>\n    </div>\n</section>",
+      "cleanDom": "<div>\n  <div>\n    / pricing\n    <a>treg</a>\n  </div>\n  <h1 data-type=\"Geist Pixel 50px/-0.25px\">Pricing</h1>\n  <p>A prepaid balance, metered per call at the provider's own rate, with no markup. The first </p>\n  <div data-layout=\"flex gap-10px\">\n    <a data-cta=\"bg:#191917 r:10px\">Start free — $1.00 credit</a>\n    <a data-cta=\"bg:#ffffff r:10px\">Browse the catalog</a>\n  </div>\n  <div data-layout=\"flex gap-8px\">\n    <span>\n      free to start\n      <b>$1.00</b>\n    </span>\n    <span>\n      markup\n      <b>0%</b>\n    </span>\n    <span>no seats</span>\n    <span>billed per call</span>\n  </div>\n</div>",
       "vision": {
         "archetype": "Structured Usage & Plan Comparison Grid",
-        "summary": "Live-rendered pricing from treg.to combining airy neutral stone/white surfaces (#f3f3ef) with disciplined Geist hierarchy and focused single-axis alignment.",
-        "layoutMechanics": "BLOCK container (1440×994px, padding 0px 0px) using centered single-rail composition on a crisp editorial light #f3f3ef canvas.",
+        "summary": "Live-rendered pricing from treg.to combining airy neutral stone/white surfaces (#f4f4f1) with disciplined Geist Pixel hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1104×364px, padding 34px 0px) using centered single-rail composition on a crisp editorial light #f4f4f1 canvas.",
         "microDetails": [
-          "Display typography set in Geist at 60px (tracking -2.4px) paired with #10110f primary ink.",
-          "Zero-clutter structural framing with 10px radii and subtle #10110f hairlines.",
+          "Display typography set in Geist Pixel at 50px (tracking -0.25px) paired with #1a1a1a primary ink.",
+          "Zero-clutter structural framing with 10px radii and subtle #252522 hairlines.",
           "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
         ],
-        "agentRecreationPrompt": "Build a Structured Usage & Plan Comparison Grid inspired by treg.to's pricing architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #f3f3ef with #10110f ink. Set the primary heading in Geist (60px, letter-spacing -2.4px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #ffffff strictly for the primary focal action.",
+        "agentRecreationPrompt": "Build a Structured Usage & Plan Comparison Grid inspired by treg.to's pricing architecture: use a block wrapper (max-width 1104px, padding 34px 0px, gap normal) on background #f4f4f1 with #1a1a1a ink. Set the primary heading in Geist Pixel (50px, letter-spacing -0.25px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #191917 strictly for the primary focal action.",
         "visualCraftScore": 94,
         "analysisEngine": "playwright-computed-geometry"
       },
       "tags": [
-        "ai-agents"
+        "ai-agents",
+        "fintech-saas"
       ]
     },
     {
@@ -3424,7 +3426,7 @@
       "hostname": "resiz.es",
       "siteTitle": "Products | Resizes",
       "kind": "pricing",
-      "capturedAt": "2026-12-09T08:53:56.028Z",
+      "capturedAt": "2026-12-10T02:04:06.399Z",
       "screenshotUrl": "/section-vault/resiz-es-pricing.jpg",
       "dimensions": {
         "width": 900,
@@ -6982,18 +6984,18 @@
       "hostname": "pdepablo.com",
       "siteTitle": "P de Pablo · Pablo González, Creative Director and Designer",
       "kind": "navbar",
-      "capturedAt": "2026-12-09T08:53:54.202Z",
+      "capturedAt": "2026-12-10T02:04:03.942Z",
       "screenshotUrl": "/section-vault/pdepablo-com-navbar.jpg",
       "dimensions": {
         "width": 1425,
         "height": 60
       },
       "computedSpec": {
-        "mode": "light",
-        "bg": "#ffffff",
-        "ink": "#0a0a0a",
-        "accent": "#f5f5f5",
-        "borderColor": "#0a0a0a",
+        "mode": "dark",
+        "bg": "#0a0a0a",
+        "ink": "#f5f5f5",
+        "accent": "#ffffff",
+        "borderColor": "#f5f5f5",
         "width": 1425,
         "height": 60,
         "layoutMode": "flex",
@@ -7021,17 +7023,17 @@
           }
         ]
       },
-      "cleanDom": "<header data-layout=\"flex\">\n  <a data-layout=\"flex\" data-cta=\"bg:#f5f5f5 r:999px\">P de Pablo</a>\n  <span data-layout=\"flex gap-8px\">\n    <a data-layout=\"flex\" data-cta=\"bg:#f5f5f5 r:999px\">Work</a>\n    <a data-layout=\"flex\" data-cta=\"bg:#f5f5f5 r:999px\">About</a>\n  </span>\n</header>",
+      "cleanDom": "<header data-layout=\"flex\">\n  <a data-layout=\"flex\" data-cta=\"bg:#ffffff r:999px\">P de Pablo</a>\n  <span data-layout=\"flex gap-8px\">\n    <a data-layout=\"flex\" data-cta=\"bg:#ffffff r:999px\">Work</a>\n    <a data-layout=\"flex\" data-cta=\"bg:#ffffff r:999px\">About</a>\n  </span>\n</header>",
       "vision": {
         "archetype": "Minimal Hairline Top Navigation Bar (60px)",
-        "summary": "Live-rendered navbar from pdepablo.com combining airy neutral stone/white surfaces (#ffffff) with disciplined Helvetica Now hierarchy and focused single-axis alignment.",
-        "layoutMechanics": "FLEX container (1425×60px, padding 16px 24px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "summary": "Live-rendered navbar from pdepablo.com combining high-contrast obsidian surfaces (#0a0a0a) with disciplined Helvetica Now hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "FLEX container (1425×60px, padding 16px 24px) using centered single-rail composition on a deep low-glare dark #0a0a0a canvas.",
         "microDetails": [
-          "Display typography set in Helvetica Now at 18px (tracking 0.18px) paired with #0a0a0a primary ink.",
-          "Zero-clutter structural framing with 999px radii and subtle #0a0a0a hairlines.",
+          "Display typography set in Helvetica Now at 18px (tracking 0.18px) paired with #f5f5f5 primary ink.",
+          "Zero-clutter structural framing with 999px radii and subtle #f5f5f5 hairlines.",
           "GPU-friendly motion choreography (1 live WAAPI timelines, primary easing linear)."
         ],
-        "agentRecreationPrompt": "Build a Minimal Hairline Top Navigation Bar (60px) inspired by pdepablo.com's navbar architecture: use a flex wrapper (max-width 1425px, padding 16px 24px, gap normal) on background #ffffff with #0a0a0a ink. Set the primary heading in Helvetica Now (18px, letter-spacing 0.18px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #f5f5f5 strictly for the primary focal action.",
+        "agentRecreationPrompt": "Build a Minimal Hairline Top Navigation Bar (60px) inspired by pdepablo.com's navbar architecture: use a flex wrapper (max-width 1425px, padding 16px 24px, gap normal) on background #0a0a0a with #f5f5f5 ink. Set the primary heading in Helvetica Now (18px, letter-spacing 0.18px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #ffffff strictly for the primary focal action.",
         "visualCraftScore": 92,
         "analysisEngine": "playwright-computed-geometry"
       },
@@ -12131,50 +12133,50 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "navbar",
-      "capturedAt": "2026-12-09T08:53:48.635Z",
+      "capturedAt": "2026-12-10T02:03:57.508Z",
       "screenshotUrl": "/section-vault/treg-to-navbar.jpg",
       "dimensions": {
         "width": 1440,
-        "height": 65
+        "height": 79
       },
       "computedSpec": {
         "mode": "light",
-        "bg": "#fbfbf8",
-        "ink": "#10110f",
-        "accent": "#10110f",
-        "borderColor": "#10110f",
+        "bg": "#f8f8f8",
+        "ink": "#1a1a1a",
+        "accent": "#1a1a1a",
+        "borderColor": "#1a1a1a",
         "width": 1440,
-        "height": 65,
-        "layoutMode": "block",
+        "height": 79,
+        "layoutMode": "flex",
         "gridColumns": null,
-        "gap": "normal",
-        "padding": "0px 0px",
+        "gap": "22px",
+        "padding": "24px 40px",
         "maxWidth": "1440px",
-        "radiusSample": "10px",
-        "headlineFont": "Geist",
+        "radiusSample": "999px",
+        "headlineFont": "Suisse Intl",
         "headlineSize": "15px",
         "headlineTracking": "normal",
         "backdropFilter": "none",
         "childCardCount": 0,
         "ctaTexts": [
-          "treg",
           "Repo",
           "Community",
-          "Tools"
+          "Tools",
+          "Catalog"
         ],
         "activeAnimations": []
       },
-      "cleanDom": "<nav>\n  <div data-layout=\"grid cols-3\">\n    <a data-layout=\"flex gap-9px\">\n      <img width=\"22\" height=\"22\" alt=\"visual-asset\" />\n      <b>treg</b>\n    </a>\n    <div data-layout=\"flex gap-28px\">\n      <a data-layout=\"flex gap-6px\">Repo</a>\n      <a data-layout=\"flex gap-6px\">Community</a>\n      <a>Tools</a>\n      <a>Catalog</a>\n    </div>\n    <div data-layout=\"flex gap-22px\">\n      <a>Sign in</a>\n      <button data-layout=\"flex gap-10px\" data-cta=\"bg:#10110f r:10px\">Start free</button>\n    </div>\n  </div>\n</nav>",
+      "cleanDom": "<nav data-layout=\"flex gap-22px\">\n  <div data-layout=\"flex gap-9px\">treg</div>\n  <div data-layout=\"flex gap-28px\">\n    <a data-layout=\"flex gap-6px\">Repo</a>\n    <a data-layout=\"flex gap-6px\">Community</a>\n    <a>Tools</a>\n    <a>Catalog</a>\n    <a>Sign in</a>\n    <button data-cta=\"bg:#1a1a1a r:999px\">Start free</button>\n  </div>\n</nav>",
       "vision": {
-        "archetype": "Minimal Hairline Top Navigation Bar (65px)",
-        "summary": "Live-rendered navbar from treg.to combining airy neutral stone/white surfaces (#fbfbf8) with disciplined Geist hierarchy and focused single-axis alignment.",
-        "layoutMechanics": "BLOCK container (1440×65px, padding 0px 0px) using centered single-rail composition on a crisp editorial light #fbfbf8 canvas.",
+        "archetype": "Minimal Hairline Top Navigation Bar (79px)",
+        "summary": "Live-rendered navbar from treg.to combining airy neutral stone/white surfaces (#f8f8f8) with disciplined Suisse Intl hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "FLEX container (1440×79px, padding 24px 40px, gap 22px) using centered single-rail composition on a crisp editorial light #f8f8f8 canvas.",
         "microDetails": [
-          "Display typography set in Geist at 15px (tracking normal) paired with #10110f primary ink.",
-          "Zero-clutter structural framing with 10px radii and subtle #10110f hairlines.",
+          "Display typography set in Suisse Intl at 15px (tracking normal) paired with #1a1a1a primary ink.",
+          "Zero-clutter structural framing with 999px radii and subtle #1a1a1a hairlines.",
           "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
         ],
-        "agentRecreationPrompt": "Build a Minimal Hairline Top Navigation Bar (65px) inspired by treg.to's navbar architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #fbfbf8 with #10110f ink. Set the primary heading in Geist (15px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #10110f strictly for the primary focal action.",
+        "agentRecreationPrompt": "Build a Minimal Hairline Top Navigation Bar (79px) inspired by treg.to's navbar architecture: use a flex wrapper (max-width 1440px, padding 24px 40px, gap 22px) on background #f8f8f8 with #1a1a1a ink. Set the primary heading in Suisse Intl (15px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #1a1a1a strictly for the primary focal action.",
         "visualCraftScore": 89,
         "analysisEngine": "playwright-computed-geometry"
       },
@@ -12189,50 +12191,50 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "cta-footer",
-      "capturedAt": "2026-12-09T08:53:49.966Z",
+      "capturedAt": "2026-12-10T02:03:58.120Z",
       "screenshotUrl": "/section-vault/treg-to-cta-footer.jpg",
       "dimensions": {
         "width": 1440,
-        "height": 627
+        "height": 582
       },
       "computedSpec": {
         "mode": "dark",
-        "bg": "#0b0c0b",
-        "ink": "#f3f3ef",
-        "accent": "#f3f3ef",
+        "bg": "#000000",
+        "ink": "#ffffff",
+        "accent": "#ffffff",
         "borderColor": "#ffffff",
         "width": 1440,
-        "height": 627,
+        "height": 582,
         "layoutMode": "block",
         "gridColumns": null,
         "gap": "normal",
         "padding": "0px 0px",
         "maxWidth": "1440px",
         "radiusSample": "12px",
-        "headlineFont": "Geist",
+        "headlineFont": "Suisse Intl",
         "headlineSize": "15px",
         "headlineTracking": "normal",
         "backdropFilter": "none",
         "childCardCount": 0,
         "ctaTexts": [
-          "treg",
           "Tools",
           "Catalog",
-          "Enrich Arena"
+          "Enrich Arena",
+          "Use cases"
         ],
         "activeAnimations": []
       },
-      "cleanDom": "<footer>\n  <div data-layout=\"flex gap-40px\">\n    <div data-layout=\"flex column gap-12px\">\n      <a data-layout=\"flex gap-9px\">\n        <img width=\"22\" height=\"22\" alt=\"visual-asset\" />\n        <b>treg</b>\n      </a>\n      <div>100% open source</div>\n    </div>\n    <nav data-layout=\"flex gap-56px\">\n      <div data-layout=\"flex column gap-10px\">\n        <div>Explore</div>\n        <a>Tools</a>\n        <a>Catalog</a>\n        <a>Enrich Arena</a>\n        <a>Use cases</a>\n        <a>Workflows</a>\n      </div>\n      <div data-layout=\"flex column gap-10px\">\n        <div>Build</div>\n        <a>Docs</a>\n        <a>API</a>\n        <a>llms.txt</a>\n        <a>GitHub ↗</a>\n      </div>\n      <div data-layout=\"flex column gap-10px\">\n        <div>Company</div>\n        <a>Resources</a>\n        <a>Support</a>\n        <a>Terms</a>\n        <a>Privacy</a>\n      </div>\n      <div data-layout=\"flex column gap-10px\">\n        <div>Compare</div>\n        <a>treg vs Clay</a>\n        <a>treg vs Composio</a>\n        <a>treg vs Zapier MCP</a>\n        <a>treg vs Apify</a>\n        <a>treg vs OpenRouter</a>\n      </div>\n      <div data-layout=\"flex column gap-10px\">\n        <div>Community</div>\n        <a>Discord ↗</a>\n        <a>X ↗</a>\n      </div>\n    </nav>\n  </div>\n  <div>treg</div>\n</footer>",
+      "cleanDom": "<footer>\n  <div data-layout=\"flex gap-40px\">\n    <div data-layout=\"flex column gap-10px\">\n      <div data-layout=\"flex gap-9px\">treg</div>\n      <div>100% open source</div>\n    </div>\n    <nav data-layout=\"flex gap-64px\">\n      <div data-layout=\"flex column gap-9px\">\n        <div>Explore</div>\n        <a>Tools</a>\n        <a>Catalog</a>\n        <a>Enrich Arena</a>\n        <a>Use cases</a>\n        <a>Workflows</a>\n      </div>\n      <div data-layout=\"flex column gap-9px\">\n        <div>Build</div>\n        <a>Docs</a>\n        <a>API</a>\n        <a>llms.txt</a>\n        <a>GitHub ↗</a>\n      </div>\n      <div data-layout=\"flex column gap-9px\">\n        <div>Company</div>\n        <a>Resources</a>\n        <a>Support</a>\n        <a>Terms</a>\n        <a>Privacy</a>\n        <a>Trust ↗</a>\n      </div>\n      <div data-layout=\"flex column gap-9px\">\n        <div>Compare</div>\n        <a>treg vs Clay</a>\n        <a>treg vs Composio</a>\n        <a>treg vs Zapier MCP</a>\n        <a>treg vs Apify</a>\n        <a>treg vs OpenRouter</a>\n      </div>\n      <div data-layout=\"flex column gap-9px\">\n        <div>Community</div>\n        <a>Discord ↗</a>\n        <a>X ↗</a>\n      </div>\n    </nav>\n  </div>\n  <div>treg</div>\n</footer>",
       "vision": {
         "archetype": "Architectural Conversion Band & Multi-Column Sitemap Footer",
-        "summary": "Live-rendered cta-footer from treg.to combining high-contrast obsidian surfaces (#0b0c0b) with disciplined Geist hierarchy and focused single-axis alignment.",
-        "layoutMechanics": "BLOCK container (1440×627px, padding 0px 0px) using centered single-rail composition on a deep low-glare dark #0b0c0b canvas.",
+        "summary": "Live-rendered cta-footer from treg.to combining high-contrast obsidian surfaces (#000000) with disciplined Suisse Intl hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×582px, padding 0px 0px) using centered single-rail composition on a deep low-glare dark #000000 canvas.",
         "microDetails": [
-          "Display typography set in Geist at 15px (tracking normal) paired with #f3f3ef primary ink.",
+          "Display typography set in Suisse Intl at 15px (tracking normal) paired with #ffffff primary ink.",
           "Zero-clutter structural framing with 12px radii and subtle #ffffff hairlines.",
           "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
         ],
-        "agentRecreationPrompt": "Build a Architectural Conversion Band & Multi-Column Sitemap Footer inspired by treg.to's cta-footer architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #0b0c0b with #f3f3ef ink. Set the primary heading in Geist (15px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #f3f3ef strictly for the primary focal action.",
+        "agentRecreationPrompt": "Build a Architectural Conversion Band & Multi-Column Sitemap Footer inspired by treg.to's cta-footer architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #000000 with #ffffff ink. Set the primary heading in Suisse Intl (15px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #ffffff strictly for the primary focal action.",
         "visualCraftScore": 89,
         "analysisEngine": "playwright-computed-geometry"
       },
@@ -12250,7 +12252,7 @@
       "hostname": "resiz.es",
       "siteTitle": "Platform, inference, services, and Resizes AI | Resizes",
       "kind": "navbar",
-      "capturedAt": "2026-12-09T08:53:53.929Z",
+      "capturedAt": "2026-12-10T02:04:04.135Z",
       "screenshotUrl": "/section-vault/resiz-es-navbar.jpg",
       "dimensions": {
         "width": 1440,
@@ -12308,7 +12310,7 @@
       "hostname": "resiz.es",
       "siteTitle": "Platform, inference, services, and Resizes AI | Resizes",
       "kind": "cta-footer",
-      "capturedAt": "2026-12-09T08:53:54.220Z",
+      "capturedAt": "2026-12-10T02:04:04.413Z",
       "screenshotUrl": "/section-vault/resiz-es-cta-footer.jpg",
       "dimensions": {
         "width": 1440,
