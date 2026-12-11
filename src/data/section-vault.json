@@ -1,13 +1,13 @@
 {
-  "lastVisualScanAt": "2026-12-10T21:44:16.058Z",
+  "lastVisualScanAt": "2026-12-11T13:03:18.646Z",
   "visionEngine": "playwright-computed-geometry (set GEMINI_API_KEY for Gemini 4 Hydrogen Vision)",
-  "totalSections": 283,
+  "totalSections": 294,
   "countsByKind": {
-    "pricing": 46,
-    "bento-features": 35,
-    "hero": 77,
-    "cta-footer": 63,
-    "navbar": 62
+    "pricing": 47,
+    "bento-features": 37,
+    "hero": 80,
+    "cta-footer": 66,
+    "navbar": 64
   },
   "sections": [
     {
@@ -1318,6 +1318,140 @@
       },
       "tags": [
         "ai-agents"
+      ]
+    },
+    {
+      "id": "sec-sandrabamboo-com-bento-features",
+      "siteUrl": "https://sandrabamboo.com",
+      "pageUrl": "https://sandrabamboo.com/",
+      "hostname": "sandrabamboo.com",
+      "siteTitle": "Sandra Bamboo — Marketing brain. Engineering mindset.",
+      "kind": "bento-features",
+      "capturedAt": "2026-12-11T13:03:06.878Z",
+      "screenshotUrl": "/section-vault/sandrabamboo-com-bento-features.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 1063
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#121213",
+        "ink": "#efeee8",
+        "accent": "#efeee8",
+        "borderColor": "#38383b",
+        "width": 1440,
+        "height": 1063,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "135px 37px",
+        "maxWidth": "1440px",
+        "radiusSample": "12px",
+        "headlineFont": "Manrope",
+        "headlineSize": "72px",
+        "headlineTracking": "-3.6px",
+        "backdropFilter": "none",
+        "childCardCount": 2,
+        "ctaTexts": [
+          "View project"
+        ],
+        "activeAnimations": [
+          {
+            "name": "transition",
+            "duration": 1100,
+            "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+          },
+          {
+            "name": "transition",
+            "duration": 1100,
+            "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+          }
+        ]
+      },
+      "cleanDom": "<section>\n  <p>\n    Personal lab\n    <span>Afterlab</span>\n    <span>/</span>\n  </p>\n  <h2 data-type=\"Manrope 72px/-3.6px\">\n    <span>\n      <span>Complexity,</span>\n    </span>\n    <span>\n      <span>\n        made\n        <span>readable.</span>\n      </span>\n    </span>\n  </h2>\n  <div data-layout=\"grid cols-12 gap-40px\">\n      <p>A self-hosted lab where infrastructure, physical devices, telemetry and AI share one syste</p>\n    <aside>\n      <p>One authority</p>\n      <p>Everything a device sends goes through the Agent, and only the Agent writes. The interface</p>\n    </aside>\n    <figure>\n      <div>\n        <span>MQTT · device token</span>\n        <span>verified reads</span>\n        <span>telemetry · state</span>\n        <span>history · memory</span>\n      </div>\n      <p>\n        Four parts, four relations, 20 components of the lab\n        <span>— select a part to trace it</span>\n      </p>\n    </figure>\n  </div>\n</section>",
+      "vision": {
+        "archetype": "Editorial Feature Showcase Split",
+        "summary": "Live-rendered bento-features from sandrabamboo.com combining high-contrast obsidian surfaces (#121213) with disciplined Manrope hierarchy and 2 structured sub-modules.",
+        "layoutMechanics": "BLOCK container (1440×1063px, padding 135px 37px) using 2-column split composition on a deep low-glare dark #121213 canvas.",
+        "microDetails": [
+          "Display typography set in Manrope at 72px (tracking -3.6px) paired with #efeee8 primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle #38383b hairlines.",
+          "GPU-friendly motion choreography (2 live WAAPI timelines, primary easing cubic-bezier(0.16, 1, 0.3, 1))."
+        ],
+        "agentRecreationPrompt": "Build a Editorial Feature Showcase Split inspired by sandrabamboo.com's bento-features architecture: use a block wrapper (max-width 1440px, padding 135px 37px, gap normal) on background #121213 with #efeee8 ink. Set the primary heading in Manrope (72px, letter-spacing -3.6px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #efeee8 strictly for the primary focal action.",
+        "visualCraftScore": 97,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents",
+        "devtools"
+      ]
+    },
+    {
+      "id": "sec-sniptide-com-pricing",
+      "siteUrl": "https://sniptide.com",
+      "pageUrl": "https://sniptide.com/pricing",
+      "hostname": "sniptide.com",
+      "siteTitle": "Pricing · Sniptide",
+      "kind": "pricing",
+      "capturedAt": "2026-12-11T13:03:14.019Z",
+      "screenshotUrl": "/section-vault/sniptide-com-pricing.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 2059
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#1b1919",
+        "accent": "#2a26ec",
+        "borderColor": "#e8e8e8",
+        "width": 1440,
+        "height": 2059,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "80px 120px",
+        "maxWidth": "1440px",
+        "radiusSample": "6px",
+        "headlineFont": "Archivo",
+        "headlineSize": "48px",
+        "headlineTracking": "-1.44px",
+        "backdropFilter": "none",
+        "childCardCount": 2,
+        "ctaTexts": [
+          "Open source",
+          "Get started",
+          "Self-hosting guide",
+          "privacy policy"
+        ],
+        "activeAnimations": [
+          {
+            "name": "pulse",
+            "duration": 2000,
+            "easing": "linear"
+          }
+        ]
+      },
+      "cleanDom": "<div>\n  <header data-layout=\"flex column gap-16px\">\n    <h1 data-type=\"Archivo 48px/-1.44px\">Pricing</h1>\n    <p>Sniptide is free on Sniptide Cloud and on your own server. There is no paid plan yet.</p>\n  </header>\n  <ul data-layout=\"flex gap-12px\">\n    <li data-layout=\"flex gap-8px\">Servers in Germany</li>\n    <li data-layout=\"flex gap-8px\">Analytics stored in the EU</li>\n    <li data-layout=\"flex gap-8px\">No analytics cookies unless you allow them</li>\n    <li data-layout=\"flex gap-8px\">No ads</li>\n    <li data-layout=\"flex gap-8px\">\n      <a>Open source</a>\n    </li>\n  </ul>\n  <ul data-layout=\"grid cols-2 gap-16px\">\n    <li data-layout=\"flex column\">\n      <div data-layout=\"flex column gap-24px\">\n        <a data-layout=\"flex gap-6px\" data-cta=\"bg:#2a26ec r:6px\">Get started</a>\n      </div>\n    </li>\n    <li data-layout=\"flex column\">\n      <div data-layout=\"flex column gap-4px\">\n        <p>curl -fsSL https://sniptide.com/install.sh | sh</p>\n      </div>\n      <div data-layout=\"flex column gap-24px\">\n        <a data-layout=\"flex gap-6px\" data-cta=\"bg:#ffffff r:6px\">Self-hosting guide</a>\n      </div>\n    </li>\n  </ul>\n  <section>\n    <h2 data-type=\"Archivo 24px/-0.48px\">What each one includes</h2>\n  </section>\n  <section>\n    <h2 data-type=\"Archivo 24px/-0.48px\">Questions</h2>\n    <dl data-layout=\"flex column gap-24px\">\n      <div data-layout=\"flex column gap-6px\">\n        <dt>Will Sniptide Cloud stay free?</dt>\n        <dd>Paid plans may come later for people who need more than a free account holds, such as more</dd>\n      </div>\n      <div data-layout=\"flex column gap-6px\">\n        <dt>Will self-hosting stay free?</dt>\n        <dd>Yes. Sniptide is open source under the AGPL-3.0 license and will stay open source, so runn</dd>\n      </div>\n      <div data-layout=\"flex column gap-6px\">\n        <dt>Where does Sniptide Cloud keep my data?</dt>\n        <dd>On a server from netcup GmbH in Germany . Cloudflare, Inc. sits in front of it and Resend,</dd>\n      </div>\n      <div data-layout=\"flex column gap-6px\">\n        <dt>Does Sniptide show ads?</dt>\n        <dd>No. Neither Sniptide Cloud nor a server you run shows ads, and nobody who opens one of you</dd>\n      </div>\n    </dl>\n  </section>\n</div>",
+      "vision": {
+        "archetype": "Structured Usage & Plan Comparison Grid",
+        "summary": "Live-rendered pricing from sniptide.com combining airy neutral stone/white surfaces (#ffffff) with disciplined Archivo hierarchy and 2 structured sub-modules.",
+        "layoutMechanics": "BLOCK container (1440×2059px, padding 80px 120px) using 2-column split composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in Archivo at 48px (tracking -1.44px) paired with #1b1919 primary ink.",
+          "Zero-clutter structural framing with 6px radii and subtle #e8e8e8 hairlines.",
+          "GPU-friendly motion choreography (1 live WAAPI timelines, primary easing linear)."
+        ],
+        "agentRecreationPrompt": "Build a Structured Usage & Plan Comparison Grid inspired by sniptide.com's pricing architecture: use a block wrapper (max-width 1440px, padding 80px 120px, gap normal) on background #ffffff with #1b1919 ink. Set the primary heading in Archivo (48px, letter-spacing -1.44px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #2a26ec strictly for the primary focal action.",
+        "visualCraftScore": 97,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents",
+        "devtools",
+        "fintech-saas",
+        "docs"
       ]
     },
     {
@@ -6684,6 +6818,62 @@
       ]
     },
     {
+      "id": "sec-sniptide-com-bento-features",
+      "siteUrl": "https://sniptide.com",
+      "pageUrl": "https://sniptide.com/",
+      "hostname": "sniptide.com",
+      "siteTitle": "Sniptide: the pastebin for your agents",
+      "kind": "bento-features",
+      "capturedAt": "2026-12-11T13:03:12.090Z",
+      "screenshotUrl": "/section-vault/sniptide-com-bento-features.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 898
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#1b1919",
+        "accent": "#fafafa",
+        "borderColor": "#e8e8e8",
+        "width": 1440,
+        "height": 898,
+        "layoutMode": "flex",
+        "gridColumns": null,
+        "gap": "56px",
+        "padding": "120px 120px",
+        "maxWidth": "1440px",
+        "radiusSample": "12px",
+        "headlineFont": "Archivo",
+        "headlineSize": "48px",
+        "headlineTracking": "-1.44px",
+        "backdropFilter": "none",
+        "childCardCount": 5,
+        "ctaTexts": [],
+        "activeAnimations": []
+      },
+      "cleanDom": "<section data-layout=\"flex column gap-56px\">\n  <h2 data-type=\"Archivo 48px/-1.44px\">\n    Keep your best code in one library.\n    <span>Agents, the CLI and your team all pull from it.</span>\n  </h2>\n  <ul data-layout=\"grid cols-4\">\n    <li>\n      <a data-layout=\"flex column gap-8px\">\n        <h3 data-type=\"Inter 16px/normal\">Folders become recipes</h3>\n        <span>Push a folder with its paths, order it in a collection and pull it into the next project.</span>\n        <code>sniptide pull collection:components</code>\n      </a>\n    </li>\n    <li>\n      <a data-layout=\"flex column gap-8px\">\n        <h3 data-type=\"Inter 16px/normal\">Env files stay in sync</h3>\n        <span>Encrypted env groups run your app on any machine without printing a value.</span>\n        <code>sniptide env run checkout</code>\n      </a>\n    </li>\n    <li>\n      <a data-layout=\"flex column gap-8px\">\n        <h3 data-type=\"Inter 16px/normal\">Links carry their own rules</h3>\n        <span>Expiry, passwords, invites, raw links, revisions and view counts come with every paste.</span>\n        <code>sniptide.com/xhz57h</code>\n      </a>\n    </li>\n    <li>\n      <a data-layout=\"flex column gap-8px\">\n        <h3 data-type=\"Inter 16px/normal\">Self-host with one command</h3>\n        <span>One image and a database run the app, the API and the MCP endpoint on your server.</span>\n        <code>docker compose up -d</code>\n      </a>\n    </li>\n  </ul>\n</section>",
+      "vision": {
+        "archetype": "Modular 5-Cell Bento Architecture",
+        "summary": "Live-rendered bento-features from sniptide.com combining airy neutral stone/white surfaces (#ffffff) with disciplined Archivo hierarchy and 5 structured sub-modules.",
+        "layoutMechanics": "FLEX container (1440×898px, padding 120px 120px, gap 56px) using 4-column composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in Archivo at 48px (tracking -1.44px) paired with #1b1919 primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle #e8e8e8 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Modular 5-Cell Bento Architecture inspired by sniptide.com's bento-features architecture: use a flex wrapper (max-width 1440px, padding 120px 120px, gap 56px) on background #ffffff with #1b1919 ink. Set the primary heading in Archivo (48px, letter-spacing -1.44px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #fafafa strictly for the primary focal action.",
+        "visualCraftScore": 94,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents",
+        "devtools",
+        "docs",
+        "productivity"
+      ]
+    },
+    {
       "id": "sec-linear-app-cta-footer",
       "siteUrl": "https://linear.app",
       "pageUrl": "https://linear.app/",
@@ -11529,6 +11719,184 @@
           "GPU-friendly motion choreography (3 live WAAPI timelines, primary easing linear)."
         ],
         "agentRecreationPrompt": "Build a High-Contrast Centered Display Hero inspired by kelvin.8b.com's hero architecture: use a grid wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #f1ede4 with #110d19 ink. Set the primary heading in Hubot Sans (34px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #110d19 strictly for the primary focal action.",
+        "visualCraftScore": 92,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents"
+      ]
+    },
+    {
+      "id": "sec-sandrabamboo-com-cta-footer",
+      "siteUrl": "https://sandrabamboo.com",
+      "pageUrl": "https://sandrabamboo.com/",
+      "hostname": "sandrabamboo.com",
+      "siteTitle": "Sandra Bamboo — Marketing brain. Engineering mindset.",
+      "kind": "cta-footer",
+      "capturedAt": "2026-12-11T13:03:07.227Z",
+      "screenshotUrl": "/section-vault/sandrabamboo-com-cta-footer.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 493
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#121213",
+        "ink": "#a9a8a3",
+        "accent": "#a9a8a3",
+        "borderColor": "#cfcdc5",
+        "width": 1440,
+        "height": 493,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "12px",
+        "headlineFont": "Manrope",
+        "headlineSize": "13px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Say hello",
+          "sandra/bamboo",
+          "LinkedIn (opens in a new tab)",
+          "Instagram (opens in a new tab)"
+        ],
+        "activeAnimations": [
+          {
+            "name": "footer-connect",
+            "duration": 200,
+            "easing": "linear"
+          }
+        ]
+      },
+      "cleanDom": "<footer>\n    <div data-layout=\"grid cols-12 gap-normal\">\n      <p>Have something to share?</p>\n      <a data-layout=\"flex gap-16px\">\n        <span>Say hello</span>\n      </a>\n    </div>\n    <a>\n      sandra bamboo\n      <span>/</span>\n    </a>\n  <div data-layout=\"flex gap-24px\">\n    <div data-layout=\"flex gap-34.56px\">\n      <p>© 2026 Sandra Bamboo</p>\n    </div>\n    <nav data-layout=\"flex gap-normal\">\n      <a data-layout=\"flex\">\n        <span>Recognition</span>\n      </a>\n      <a data-layout=\"flex\">\n        <span>How it's made</span>\n      </a>\n      <a data-layout=\"flex\">\n        <span>Legal notice</span>\n      </a>\n      <a data-layout=\"flex\">\n        <span>Privacy policy</span>\n      </a>\n      <a data-layout=\"flex\">\n        <span>Cookie policy</span>\n      </a>\n      <button data-layout=\"flex\">\n        <span>Cookie settings</span>\n      </button>\n    </nav>\n  </div>\n</footer>",
+      "vision": {
+        "archetype": "Architectural Conversion Band & Multi-Column Sitemap Footer",
+        "summary": "Live-rendered cta-footer from sandrabamboo.com combining high-contrast obsidian surfaces (#121213) with disciplined Manrope hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×493px, padding 0px 0px) using centered single-rail composition on a deep low-glare dark #121213 canvas.",
+        "microDetails": [
+          "Display typography set in Manrope at 13px (tracking normal) paired with #a9a8a3 primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle #cfcdc5 hairlines.",
+          "GPU-friendly motion choreography (1 live WAAPI timelines, primary easing linear)."
+        ],
+        "agentRecreationPrompt": "Build a Architectural Conversion Band & Multi-Column Sitemap Footer inspired by sandrabamboo.com's cta-footer architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #121213 with #a9a8a3 ink. Set the primary heading in Manrope (13px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #a9a8a3 strictly for the primary focal action.",
+        "visualCraftScore": 92,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents"
+      ]
+    },
+    {
+      "id": "sec-sniptide-com-hero",
+      "siteUrl": "https://sniptide.com",
+      "pageUrl": "https://sniptide.com/",
+      "hostname": "sniptide.com",
+      "siteTitle": "Sniptide: the pastebin for your agents",
+      "kind": "hero",
+      "capturedAt": "2026-12-11T13:03:11.800Z",
+      "screenshotUrl": "/section-vault/sniptide-com-hero.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 800
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#0a0a0a",
+        "accent": "#2a26ec",
+        "borderColor": "#e8e8e8",
+        "width": 1440,
+        "height": 800,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "6px",
+        "headlineFont": "Archivo",
+        "headlineSize": "72px",
+        "headlineTracking": "-2.5px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Create a paste",
+          "Set up your agent"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<section>\n    <canvas width=\"1440\" height=\"880\" alt=\"visual-asset\" />\n  <div data-layout=\"flex column gap-22px\">\n    <h1 data-type=\"Archivo 72px/-2.5px\">The pastebin for your agents.</h1>\n    <p>Let your coding agents search, read and save snippets. Open source and self-hostable.</p>\n    <div data-layout=\"flex gap-10px\">\n      <a data-layout=\"flex gap-10px\" data-cta=\"bg:#2a26ec r:6px\">Create a paste</a>\n      <button data-layout=\"flex gap-12px\" data-cta=\"bg:#f2f2f2 r:6px\">Set up your agent</button>\n    </div>\n  </div>\n</section>",
+      "vision": {
+        "archetype": "High-Contrast Centered Display Hero",
+        "summary": "Live-rendered hero from sniptide.com combining airy neutral stone/white surfaces (#ffffff) with disciplined Archivo hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×800px, padding 0px 0px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in Archivo at 72px (tracking -2.5px) paired with #0a0a0a primary ink.",
+          "Zero-clutter structural framing with 6px radii and subtle #e8e8e8 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a High-Contrast Centered Display Hero inspired by sniptide.com's hero architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #ffffff with #0a0a0a ink. Set the primary heading in Archivo (72px, letter-spacing -2.5px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #2a26ec strictly for the primary focal action.",
+        "visualCraftScore": 92,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents"
+      ]
+    },
+    {
+      "id": "sec-sniptide-com-cta-footer",
+      "siteUrl": "https://sniptide.com",
+      "pageUrl": "https://sniptide.com/",
+      "hostname": "sniptide.com",
+      "siteTitle": "Sniptide: the pastebin for your agents",
+      "kind": "cta-footer",
+      "capturedAt": "2026-12-11T13:03:12.322Z",
+      "screenshotUrl": "/section-vault/sniptide-com-cta-footer.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 1291
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#000000",
+        "accent": "#000000",
+        "borderColor": "#e8e8e8",
+        "width": 1440,
+        "height": 1291,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "4.8px",
+        "headlineFont": "Archivo",
+        "headlineSize": "24px",
+        "headlineTracking": "-0.48px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Snippet library",
+          "Folder sync",
+          "Revisions",
+          "Gist import"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<footer>\n  <img width=\"1440\" height=\"820\" alt=\"visual-asset\" />\n  <div data-layout=\"flex column\">\n    <div data-layout=\"flex gap-12px\">\n      <div data-layout=\"flex gap-16px\">\n        <p>© 2026 Sniptide</p>\n      </div>\n      <div data-layout=\"flex gap-24px\">\n        <a>Terms</a>\n        <a>Acceptable use</a>\n        <a>Privacy</a>\n        <a>Impressum</a>\n        <a>Copyright</a>\n        <button>Cookies</button>\n      </div>\n    </div>\n  </div>\n</footer>",
+      "vision": {
+        "archetype": "Architectural Conversion Band & Multi-Column Sitemap Footer",
+        "summary": "Live-rendered cta-footer from sniptide.com combining airy neutral stone/white surfaces (#ffffff) with disciplined Archivo hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×1291px, padding 0px 0px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in Archivo at 24px (tracking -0.48px) paired with #000000 primary ink.",
+          "Zero-clutter structural framing with 4.8px radii and subtle #e8e8e8 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Architectural Conversion Band & Multi-Column Sitemap Footer inspired by sniptide.com's cta-footer architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #ffffff with #000000 ink. Set the primary heading in Archivo (24px, letter-spacing -0.48px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #000000 strictly for the primary focal action.",
         "visualCraftScore": 92,
         "analysisEngine": "playwright-computed-geometry"
       },
@@ -17485,6 +17853,289 @@
       "tags": [
         "ai-agents",
         "devtools"
+      ]
+    },
+    {
+      "id": "sec-sandrabamboo-com-hero",
+      "siteUrl": "https://sandrabamboo.com",
+      "pageUrl": "https://sandrabamboo.com/",
+      "hostname": "sandrabamboo.com",
+      "siteTitle": "Sandra Bamboo — Marketing brain. Engineering mindset.",
+      "kind": "hero",
+      "capturedAt": "2026-12-11T13:03:06.574Z",
+      "screenshotUrl": "/section-vault/sandrabamboo-com-hero.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 1485
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#121213",
+        "ink": "#efeee8",
+        "accent": "#efeee8",
+        "borderColor": "#efeee8",
+        "width": 1440,
+        "height": 1485,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "12px",
+        "headlineFont": "Manrope",
+        "headlineSize": "18px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [],
+        "activeAnimations": []
+      },
+      "cleanDom": "",
+      "vision": {
+        "archetype": "High-Contrast Centered Display Hero",
+        "summary": "Live-rendered hero from sandrabamboo.com combining high-contrast obsidian surfaces (#121213) with disciplined Manrope hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×1485px, padding 0px 0px) using centered single-rail composition on a deep low-glare dark #121213 canvas.",
+        "microDetails": [
+          "Display typography set in Manrope at 18px (tracking normal) paired with #efeee8 primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle #efeee8 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a High-Contrast Centered Display Hero inspired by sandrabamboo.com's hero architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #121213 with #efeee8 ink. Set the primary heading in Manrope (18px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #efeee8 strictly for the primary focal action.",
+        "visualCraftScore": 89,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents"
+      ]
+    },
+    {
+      "id": "sec-sniptide-com-navbar",
+      "siteUrl": "https://sniptide.com",
+      "pageUrl": "https://sniptide.com/",
+      "hostname": "sniptide.com",
+      "siteTitle": "Sniptide: the pastebin for your agents",
+      "kind": "navbar",
+      "capturedAt": "2026-12-11T13:03:11.550Z",
+      "screenshotUrl": "/section-vault/sniptide-com-navbar.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 65
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#0a0a0a",
+        "accent": "#2a26ec",
+        "borderColor": "#d8d8d8",
+        "width": 1440,
+        "height": 65,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "4.8px",
+        "headlineFont": "Inter",
+        "headlineSize": "16px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Sniptide",
+          "Product",
+          "Developers",
+          "Resources"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<header>\n  <div data-layout=\"flex\">\n    <div data-layout=\"flex gap-8px\">\n      <a data-layout=\"flex\" data-cta=\"bg:#ffffff r:6px\">Sign in</a>\n      <a data-layout=\"flex gap-6px\" data-cta=\"bg:#2a26ec r:6px\">Get started</a>\n    </div>\n  </div>\n</header>",
+      "vision": {
+        "archetype": "Minimal Hairline Top Navigation Bar (65px)",
+        "summary": "Live-rendered navbar from sniptide.com combining airy neutral stone/white surfaces (#ffffff) with disciplined Inter hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×65px, padding 0px 0px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in Inter at 16px (tracking normal) paired with #0a0a0a primary ink.",
+          "Zero-clutter structural framing with 4.8px radii and subtle #d8d8d8 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Minimal Hairline Top Navigation Bar (65px) inspired by sniptide.com's navbar architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #ffffff with #0a0a0a ink. Set the primary heading in Inter (16px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #2a26ec strictly for the primary focal action.",
+        "visualCraftScore": 89,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents"
+      ]
+    },
+    {
+      "id": "sec-blond-cc-navbar",
+      "siteUrl": "https://www.blond.cc",
+      "pageUrl": "https://www.blond.cc/",
+      "hostname": "blond.cc",
+      "siteTitle": "BLOND — Industrial Design and Product Design",
+      "kind": "navbar",
+      "capturedAt": "2026-12-11T13:03:17.628Z",
+      "screenshotUrl": "/section-vault/blond-cc-navbar.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 47
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#f9f9f9",
+        "ink": "#1d1717",
+        "accent": "#1d1717",
+        "borderColor": "#1d1717",
+        "width": 1440,
+        "height": 47,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "12px",
+        "headlineFont": "monumentGrotesk",
+        "headlineSize": "10px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Work",
+          "Office"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<header>\n  <nav data-layout=\"flex\">\n    <span>\n      <a>Work</a>\n    </span>\n    <span>\n      <a>Office</a>\n    </span>\n  </nav>\n</header>",
+      "vision": {
+        "archetype": "Minimal Hairline Top Navigation Bar (47px)",
+        "summary": "Live-rendered navbar from blond.cc combining airy neutral stone/white surfaces (#f9f9f9) with disciplined monumentGrotesk hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×47px, padding 0px 0px) using centered single-rail composition on a crisp editorial light #f9f9f9 canvas.",
+        "microDetails": [
+          "Display typography set in monumentGrotesk at 10px (tracking normal) paired with #1d1717 primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle #1d1717 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Minimal Hairline Top Navigation Bar (47px) inspired by blond.cc's navbar architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #f9f9f9 with #1d1717 ink. Set the primary heading in monumentGrotesk (10px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #1d1717 strictly for the primary focal action.",
+        "visualCraftScore": 89,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "modern-saas"
+      ]
+    },
+    {
+      "id": "sec-blond-cc-hero",
+      "siteUrl": "https://www.blond.cc",
+      "pageUrl": "https://www.blond.cc/",
+      "hostname": "blond.cc",
+      "siteTitle": "BLOND — Industrial Design and Product Design",
+      "kind": "hero",
+      "capturedAt": "2026-12-11T13:03:17.864Z",
+      "screenshotUrl": "/section-vault/blond-cc-hero.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 18045
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#f9f9f9",
+        "ink": "#1d1717",
+        "accent": "#1d1717",
+        "borderColor": "#1d1717",
+        "width": 1440,
+        "height": 18045,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "10px",
+        "headlineFont": "monumentGrotesk",
+        "headlineSize": "10px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "hello@blond.ccCopyCopiedCopy",
+          "jobs@blond.ccCopyCopiedCopy",
+          "press@blond.ccCopyCopiedCopy",
+          "25B Vyner StreetLondon E2 9DG"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "",
+      "vision": {
+        "archetype": "High-Contrast Centered Display Hero",
+        "summary": "Live-rendered hero from blond.cc combining airy neutral stone/white surfaces (#f9f9f9) with disciplined monumentGrotesk hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×18045px, padding 0px 0px) using centered single-rail composition on a crisp editorial light #f9f9f9 canvas.",
+        "microDetails": [
+          "Display typography set in monumentGrotesk at 10px (tracking normal) paired with #1d1717 primary ink.",
+          "Zero-clutter structural framing with 10px radii and subtle #1d1717 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a High-Contrast Centered Display Hero inspired by blond.cc's hero architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #f9f9f9 with #1d1717 ink. Set the primary heading in monumentGrotesk (10px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #1d1717 strictly for the primary focal action.",
+        "visualCraftScore": 89,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "modern-saas"
+      ]
+    },
+    {
+      "id": "sec-blond-cc-cta-footer",
+      "siteUrl": "https://www.blond.cc",
+      "pageUrl": "https://www.blond.cc/",
+      "hostname": "blond.cc",
+      "siteTitle": "BLOND — Industrial Design and Product Design",
+      "kind": "cta-footer",
+      "capturedAt": "2026-12-11T13:03:18.139Z",
+      "screenshotUrl": "/section-vault/blond-cc-cta-footer.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#e9fe79",
+        "ink": "#1d1717",
+        "accent": "#1d1717",
+        "borderColor": "#1d1717",
+        "width": 1440,
+        "height": 900,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "12px",
+        "headlineFont": "monumentGrotesk",
+        "headlineSize": "10px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "hello@blond.ccCopyCopiedCopy",
+          "jobs@blond.ccCopyCopiedCopy",
+          "press@blond.ccCopyCopiedCopy",
+          "25B Vyner StreetLondon E2 9DG"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<footer>\n  <div data-layout=\"flex column gap-60px\">\n    <div data-layout=\"grid cols-12 gap-normal\">\n        <p>Good design makes life better. So we stay curious about culture. We ask deeper questions. </p>\n      <div>\n        <button>hello@blond.cc</button>\n        <button>jobs@blond.cc</button>\n        <button>press@blond.cc</button>\n        <p>020 3737 9008</p>\n      </div>\n    </div>\n  </div>\n</footer>",
+      "vision": {
+        "archetype": "Architectural Conversion Band & Multi-Column Sitemap Footer",
+        "summary": "Live-rendered cta-footer from blond.cc combining airy neutral stone/white surfaces (#e9fe79) with disciplined monumentGrotesk hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×900px, padding 0px 0px) using centered single-rail composition on a crisp editorial light #e9fe79 canvas.",
+        "microDetails": [
+          "Display typography set in monumentGrotesk at 10px (tracking normal) paired with #1d1717 primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle #1d1717 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Architectural Conversion Band & Multi-Column Sitemap Footer inspired by blond.cc's cta-footer architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #e9fe79 with #1d1717 ink. Set the primary heading in monumentGrotesk (10px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #1d1717 strictly for the primary focal action.",
+        "visualCraftScore": 89,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "modern-saas"
       ]
     }
   ]
