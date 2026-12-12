@@ -1,13 +1,13 @@
 {
-  "lastVisualScanAt": "2026-12-11T13:03:18.646Z",
+  "lastVisualScanAt": "2026-12-12T09:02:20.405Z",
   "visionEngine": "playwright-computed-geometry (set GEMINI_API_KEY for Gemini 4 Hydrogen Vision)",
-  "totalSections": 294,
+  "totalSections": 301,
   "countsByKind": {
-    "pricing": 47,
-    "bento-features": 37,
-    "hero": 80,
-    "cta-footer": 66,
-    "navbar": 64
+    "pricing": 48,
+    "bento-features": 38,
+    "hero": 82,
+    "cta-footer": 68,
+    "navbar": 65
   },
   "sections": [
     {
@@ -1452,6 +1452,70 @@
         "devtools",
         "fintech-saas",
         "docs"
+      ]
+    },
+    {
+      "id": "sec-excellent-so-pricing",
+      "siteUrl": "https://www.excellent.so",
+      "pageUrl": "https://www.excellent.so/pricing",
+      "hostname": "excellent.so",
+      "siteTitle": "Pricing — Excellent",
+      "kind": "pricing",
+      "capturedAt": "2026-12-12T09:02:15.609Z",
+      "screenshotUrl": "/section-vault/excellent-so-pricing.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 1268
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#0a0a0a",
+        "accent": "#111111",
+        "borderColor": "#0e0e0e",
+        "width": 1440,
+        "height": 1268,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "12px",
+        "headlineFont": "Fraunces",
+        "headlineSize": "53px",
+        "headlineTracking": "-1.06381px",
+        "backdropFilter": "none",
+        "childCardCount": 4,
+        "ctaTexts": [
+          "Download",
+          "Get Pro",
+          "Book a call"
+        ],
+        "activeAnimations": [
+          {
+            "name": "transition",
+            "duration": 800,
+            "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+          }
+        ]
+      },
+      "cleanDom": "<div>\n  <span>\n    <canvas width=\"1440\" height=\"1268\" alt=\"visual-asset\" />\n  </span>\n  <section>\n      <div data-layout=\"flex column\">\n        <h1 data-type=\"Fraunces 53px/-1.06381px\">Scan for free.</h1>\n        <p>Scan your agents’ activity for free on your Mac, with no account needed. Pro watches for n</p>\n      </div>\n  </section>\n</div>",
+      "vision": {
+        "archetype": "4-Tier Transparent Pricing Matrix",
+        "summary": "Live-rendered pricing from excellent.so combining airy neutral stone/white surfaces (#ffffff) with disciplined Fraunces hierarchy and 4 structured sub-modules.",
+        "layoutMechanics": "BLOCK container (1440×1268px, padding 0px 0px) using 4-column composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in Fraunces at 53px (tracking -1.06381px) paired with #0a0a0a primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle #0e0e0e hairlines.",
+          "GPU-friendly motion choreography (1 live WAAPI timelines, primary easing cubic-bezier(0.22, 1, 0.36, 1))."
+        ],
+        "agentRecreationPrompt": "Build a 4-Tier Transparent Pricing Matrix inspired by excellent.so's pricing architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #ffffff with #0a0a0a ink. Set the primary heading in Fraunces (53px, letter-spacing -1.06381px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #111111 strictly for the primary focal action.",
+        "visualCraftScore": 97,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents",
+        "fintech-saas"
       ]
     },
     {
@@ -3578,6 +3642,223 @@
       "tags": [
         "ai-agents",
         "devtools"
+      ]
+    },
+    {
+      "id": "sec-markee-gallery-hero",
+      "siteUrl": "https://markee.gallery",
+      "pageUrl": "https://markee.gallery/",
+      "hostname": "markee.gallery",
+      "siteTitle": "Markee",
+      "kind": "hero",
+      "capturedAt": "2026-12-12T09:01:52.037Z",
+      "screenshotUrl": "/section-vault/markee-gallery-hero.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 15978
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#0a0a0a",
+        "ink": "#ededed",
+        "accent": "#000000",
+        "borderColor": "#ededed",
+        "width": 1440,
+        "height": 15978,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "16px 24px",
+        "maxWidth": "1600px",
+        "radiusSample": "8px",
+        "headlineFont": "Instrument Sans",
+        "headlineSize": "60px",
+        "headlineTracking": "-2.1px",
+        "backdropFilter": "none",
+        "childCardCount": 12,
+        "ctaTexts": [
+          "LangChain",
+          "Air",
+          "Turion Space",
+          "Cofounder"
+        ],
+        "activeAnimations": [
+          {
+            "name": "mk-rise",
+            "duration": 900,
+            "easing": "linear"
+          },
+          {
+            "name": "mk-rise",
+            "duration": 900,
+            "easing": "linear"
+          },
+          {
+            "name": "mk-rise",
+            "duration": 900,
+            "easing": "linear"
+          },
+          {
+            "name": "mk-rise",
+            "duration": 900,
+            "easing": "linear"
+          },
+          {
+            "name": "mk-rise",
+            "duration": 900,
+            "easing": "linear"
+          },
+          {
+            "name": "mk-rise",
+            "duration": 900,
+            "easing": "linear"
+          }
+        ]
+      },
+      "cleanDom": "<main>\n  <header data-layout=\"grid cols-2 gap-64px\">\n    <p>Hand picked B2B tech identities, each broken down into its logo, colours, type and the stu</p>\n  </header>\n  <section>\n    <h2 data-type=\"Geist 12px/normal\">Featured identities</h2>\n  </section>\n</main>",
+      "vision": {
+        "archetype": "Asymmetric Split Editorial Hero (4-column)",
+        "summary": "Live-rendered hero from markee.gallery combining high-contrast obsidian surfaces (#0a0a0a) with disciplined Instrument Sans hierarchy and 12 structured sub-modules.",
+        "layoutMechanics": "BLOCK container (1440×15978px, padding 16px 24px) using 4-column composition on a deep low-glare dark #0a0a0a canvas.",
+        "microDetails": [
+          "Display typography set in Instrument Sans at 60px (tracking -2.1px) paired with #ededed primary ink.",
+          "Zero-clutter structural framing with 8px radii and subtle #ededed hairlines.",
+          "GPU-friendly motion choreography (6 live WAAPI timelines, primary easing linear)."
+        ],
+        "agentRecreationPrompt": "Build a Asymmetric Split Editorial Hero (4-column) inspired by markee.gallery's hero architecture: use a block wrapper (max-width 1600px, padding 16px 24px, gap normal) on background #0a0a0a with #ededed ink. Set the primary heading in Instrument Sans (60px, letter-spacing -2.1px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #000000 strictly for the primary focal action.",
+        "visualCraftScore": 95,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents"
+      ]
+    },
+    {
+      "id": "sec-markee-gallery-cta-footer",
+      "siteUrl": "https://markee.gallery",
+      "pageUrl": "https://markee.gallery/",
+      "hostname": "markee.gallery",
+      "siteTitle": "Markee",
+      "kind": "cta-footer",
+      "capturedAt": "2026-12-12T09:02:06.444Z",
+      "screenshotUrl": "/section-vault/markee-gallery-cta-footer.jpg",
+      "dimensions": {
+        "width": 1416,
+        "height": 1989
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#0a0a0a",
+        "ink": "#00042b",
+        "accent": "#00042b",
+        "borderColor": "#ffffff",
+        "width": 1416,
+        "height": 1989,
+        "layoutMode": "flex",
+        "gridColumns": null,
+        "gap": "12px",
+        "padding": "0px 0px",
+        "maxWidth": "1416px",
+        "radiusSample": "28px",
+        "headlineFont": "Instrument Sans",
+        "headlineSize": "107px",
+        "headlineTracking": "-4.7952px",
+        "backdropFilter": "none",
+        "childCardCount": 12,
+        "ctaTexts": [
+          "See what you get",
+          "RelacePrimary",
+          "LangChainPlay",
+          "ReconstructVASK Studio"
+        ],
+        "activeAnimations": [
+          {
+            "name": "mk-fn-run",
+            "duration": 70000,
+            "easing": "linear"
+          }
+        ]
+      },
+      "cleanDom": "<footer data-layout=\"flex column gap-12px\">\n    <canvas width=\"1416\" height=\"1055\" alt=\"visual-asset\" />\n  <div>\n    <canvas width=\"1416\" height=\"922\" alt=\"visual-asset\" />\n    <div data-layout=\"grid cols-4 gap-40px\">\n      <div>\n        <p>Brand identities from B2B tech, broken down.</p>\n        <p>identities so far. Every one is credited to the team that made it.</p>\n      </div>\n      <nav>\n        <p>Gallery</p>\n      </nav>\n      <nav>\n        <p>Markee</p>\n      </nav>\n      <nav>\n        <p>Credits</p>\n      </nav>\n    </div>\n    <div data-layout=\"flex gap-12px\">\n      <p>All work belongs to its makers.</p>\n      <p>\n        Curated by\n        <a>Jords+Co</a>\n      </p>\n    </div>\n  </div>\n</footer>",
+      "vision": {
+        "archetype": "Architectural Conversion Band & Multi-Column Sitemap Footer",
+        "summary": "Live-rendered cta-footer from markee.gallery combining high-contrast obsidian surfaces (#0a0a0a) with disciplined Instrument Sans hierarchy and 12 structured sub-modules.",
+        "layoutMechanics": "FLEX container (1416×1989px, padding 0px 0px, gap 12px) using 4-column composition on a deep low-glare dark #0a0a0a canvas.",
+        "microDetails": [
+          "Display typography set in Instrument Sans at 107px (tracking -4.7952px) paired with #00042b primary ink.",
+          "Zero-clutter structural framing with 28px radii and subtle #ffffff hairlines.",
+          "GPU-friendly motion choreography (1 live WAAPI timelines, primary easing linear)."
+        ],
+        "agentRecreationPrompt": "Build a Architectural Conversion Band & Multi-Column Sitemap Footer inspired by markee.gallery's cta-footer architecture: use a flex wrapper (max-width 1416px, padding 0px 0px, gap 12px) on background #0a0a0a with #00042b ink. Set the primary heading in Instrument Sans (107px, letter-spacing -4.7952px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #00042b strictly for the primary focal action.",
+        "visualCraftScore": 95,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "productivity"
+      ]
+    },
+    {
+      "id": "sec-excellent-so-hero",
+      "siteUrl": "https://www.excellent.so",
+      "pageUrl": "https://www.excellent.so/",
+      "hostname": "excellent.so",
+      "siteTitle": "Excellent | Manage at agent speed | AI agents on Mac",
+      "kind": "hero",
+      "capturedAt": "2026-12-12T09:02:13.322Z",
+      "screenshotUrl": "/section-vault/excellent-so-hero.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 1417
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#0a0a0a",
+        "accent": "#111111",
+        "borderColor": "#0e0e0e",
+        "width": 1440,
+        "height": 1417,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "155px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "999px",
+        "headlineFont": "Fraunces",
+        "headlineSize": "53px",
+        "headlineTracking": "-1.06381px",
+        "backdropFilter": "none",
+        "childCardCount": 1,
+        "ctaTexts": [
+          "Download",
+          "Free Scan",
+          "Open a sample report",
+          "Check what goes online"
+        ],
+        "activeAnimations": [
+          {
+            "name": "transition",
+            "duration": 800,
+            "easing": "cubic-bezier(0.22, 1, 0.36, 1)"
+          }
+        ]
+      },
+      "cleanDom": "<section>\n  <span>\n    <canvas width=\"1440\" height=\"1417\" alt=\"visual-asset\" />\n  </span>\n  <header data-layout=\"flex column\">\n    <h1 data-type=\"Fraunces 53px/-1.06381px\">Manage at agent speed</h1>\n    <p>Your AI agents take hundreds of steps you never see. Manage them all for risk, security an</p>\n    <div data-layout=\"grid cols-2 gap-12px\">\n      <span data-layout=\"flex\">\n        <a data-layout=\"flex gap-8px\" data-cta=\"bg:#111111 r:999px\">Download</a>\n      </span>\n      <a data-layout=\"flex gap-8px\" data-cta=\"ghost r:999px\">Free Scan</a>\n    </div>\n    <ul data-layout=\"grid cols-3 gap-16px\">\n      <li data-layout=\"flex column gap-2px\">\n        <span>See what a scan finds.</span>\n        <a data-layout=\"flex gap-6px\">Open a sample report</a>\n      </li>\n      <li data-layout=\"flex column gap-2px\">\n        <span>Logs stay on your Mac unless you turn on Encrypted backup.</span>\n        <a data-layout=\"flex gap-6px\">Check what goes online</a>\n      </li>\n      <li data-layout=\"flex column gap-2px\">\n        <span>Built by Matt Waite. Signed and notarized by Apple.</span>\n        <a data-layout=\"flex gap-6px\">Who’s behind it</a>\n      </li>\n    </ul>\n  </header>\n    <h2 data-type=\"Inter 15px/normal\">Works with the agents you already use</h2>\n</section>",
+      "vision": {
+        "archetype": "High-Contrast Centered Display Hero",
+        "summary": "Live-rendered hero from excellent.so combining airy neutral stone/white surfaces (#ffffff) with disciplined Fraunces hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×1417px, padding 155px 0px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in Fraunces at 53px (tracking -1.06381px) paired with #0a0a0a primary ink.",
+          "Zero-clutter structural framing with 999px radii and subtle #0e0e0e hairlines.",
+          "GPU-friendly motion choreography (1 live WAAPI timelines, primary easing cubic-bezier(0.22, 1, 0.36, 1))."
+        ],
+        "agentRecreationPrompt": "Build a High-Contrast Centered Display Hero inspired by excellent.so's hero architecture: use a block wrapper (max-width 1440px, padding 155px 0px, gap normal) on background #ffffff with #0a0a0a ink. Set the primary heading in Fraunces (53px, letter-spacing -1.06381px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #111111 strictly for the primary focal action.",
+        "visualCraftScore": 95,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents"
       ]
     },
     {
@@ -6871,6 +7152,61 @@
         "devtools",
         "docs",
         "productivity"
+      ]
+    },
+    {
+      "id": "sec-excellent-so-bento-features",
+      "siteUrl": "https://www.excellent.so",
+      "pageUrl": "https://www.excellent.so/",
+      "hostname": "excellent.so",
+      "siteTitle": "Excellent | Manage at agent speed | AI agents on Mac",
+      "kind": "bento-features",
+      "capturedAt": "2026-12-12T09:02:13.764Z",
+      "screenshotUrl": "/section-vault/excellent-so-bento-features.jpg",
+      "dimensions": {
+        "width": 1016,
+        "height": 620
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#1b1c1f",
+        "ink": "#f5f5f6",
+        "accent": "#f5f5f6",
+        "borderColor": "#dcdcdc",
+        "width": 1016,
+        "height": 620,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "16px 28px",
+        "maxWidth": "1016px",
+        "radiusSample": "12px",
+        "headlineFont": "Fraunces",
+        "headlineSize": "23px",
+        "headlineTracking": "-0.23px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [],
+        "activeAnimations": []
+      },
+      "cleanDom": "<section>\n  <header data-layout=\"flex\">\n    <h2 data-type=\"Fraunces 23px/-0.23px\">Overview</h2>\n  </header>\n  <div data-layout=\"grid cols-4\">\n    <div>\n      <b>1,248</b>\n      <span>Sessions checked</span>\n    </div>\n    <div>\n      <b>61,916</b>\n      <span>Tool calls</span>\n    </div>\n    <div>\n      <b>3</b>\n      <span>Blocked today</span>\n    </div>\n    <div>\n      <b>5</b>\n      <span>Open findings</span>\n    </div>\n  </div>\n  <div data-layout=\"flex gap-6px\">\n    Needs you\n    <span>1</span>\n    <span>Review all</span>\n  </div>\n    <ul>\n      <li data-layout=\"flex gap-12px\">\n        <span data-layout=\"flex\">Continue</span>\n      </li>\n    </ul>\n  <div data-layout=\"flex gap-6px\">\n    Recent activity\n    <span>See all</span>\n  </div>\n  <div data-layout=\"grid cols-3 gap-10px\">\n    <div data-layout=\"flex column\">\n      <b>Asked first: git push --force origin main</b>\n      <div data-layout=\"flex gap-5px\">\n        Codex shop 9:41 AM\n        <span>·</span>\n        <span data-layout=\"grid cols-1\">S</span>\n        <span>·</span>\n      </div>\n    </div>\n    <div data-layout=\"flex column\">\n      <b>Blocked: your email in a request to forms.example.net</b>\n      <div data-layout=\"flex gap-5px\">\n        Claude Code docs 9:41 AM\n        <span>·</span>\n        <span data-layout=\"grid cols-1\">D</span>\n        <span>·</span>\n      </div>\n    </div>\n    <div data-layout=\"flex column\">\n      <b>Asked first: git push --force-with-lease origin release</b>\n      <div data-layout=\"flex gap-5px\">\n        Codex shop 9:38 AM\n        <span>·</span>\n        <span data-layout=\"grid cols-1\">S</span>\n        <span>·</span>\n      </div>\n    </div>\n    <div data-layout=\"flex column\">\n      <b>Blocked: a read of ~/.aws/credentials</b>\n      <div data-layout=\"flex gap-5px\">\n        Claude Code shop 9:20 AM\n        <span>·</span>\n        <span data-layout=\"grid cols-1\">S</span>\n        <span>·</span>\n      </div>\n    </div>\n    <div data-layout=\"flex column\">\n      <b>Asked first: firebase deploy</b>\n      <div data-layout=\"flex gap-5px\">\n        Gemini CLI citybot 9:12 AM\n        <span>·</span>\n        <span data-layout=\"grid cols-1\">C</span>\n        <span>·</span>\n      </div>\n    </div>\n    <div data-layout=\"flex column\">\n      <b>Asked first: git commit --no-verify -m \"fix\"</b>\n      <div data-layout=\"flex gap-5px\">\n        Claude Code docs 8:55 AM\n        <span>·</span>\n        <span data-layout=\"grid cols-1\">D</span>\n        <span>·</span>\n      </div>\n    </div>\n  </div>\n</section>",
+      "vision": {
+        "archetype": "Editorial Feature Showcase Split",
+        "summary": "Live-rendered bento-features from excellent.so combining high-contrast obsidian surfaces (#1b1c1f) with disciplined Fraunces hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1016×620px, padding 16px 28px) using centered single-rail composition on a deep low-glare dark #1b1c1f canvas.",
+        "microDetails": [
+          "Display typography set in Fraunces at 23px (tracking -0.23px) paired with #f5f5f6 primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle #dcdcdc hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Editorial Feature Showcase Split inspired by excellent.so's bento-features architecture: use a block wrapper (max-width 1016px, padding 16px 28px, gap normal) on background #1b1c1f with #f5f5f6 ink. Set the primary heading in Fraunces (23px, letter-spacing -0.23px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #f5f5f6 strictly for the primary focal action.",
+        "visualCraftScore": 94,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents",
+        "devtools",
+        "docs"
       ]
     },
     {
@@ -11897,6 +12233,128 @@
           "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
         ],
         "agentRecreationPrompt": "Build a Architectural Conversion Band & Multi-Column Sitemap Footer inspired by sniptide.com's cta-footer architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #ffffff with #000000 ink. Set the primary heading in Archivo (24px, letter-spacing -0.48px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #000000 strictly for the primary focal action.",
+        "visualCraftScore": 92,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents"
+      ]
+    },
+    {
+      "id": "sec-markee-gallery-navbar",
+      "siteUrl": "https://markee.gallery",
+      "pageUrl": "https://markee.gallery/",
+      "hostname": "markee.gallery",
+      "siteTitle": "Markee",
+      "kind": "navbar",
+      "capturedAt": "2026-12-12T09:01:51.256Z",
+      "screenshotUrl": "/section-vault/markee-gallery-navbar.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 57
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#0a0a0a",
+        "ink": "#ededed",
+        "accent": "#ededed",
+        "borderColor": "#ffffff",
+        "width": 1440,
+        "height": 57,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "3.35544e+07px",
+        "headlineFont": "Geist",
+        "headlineSize": "16px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Identities",
+          "Logos",
+          "Palettes",
+          "Typefaces"
+        ],
+        "activeAnimations": [
+          {
+            "name": "rm-orbit",
+            "duration": 3600,
+            "easing": "linear"
+          }
+        ]
+      },
+      "cleanDom": "",
+      "vision": {
+        "archetype": "Minimal Hairline Top Navigation Bar (57px)",
+        "summary": "Live-rendered navbar from markee.gallery combining high-contrast obsidian surfaces (#0a0a0a) with disciplined Geist hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×57px, padding 0px 0px) using centered single-rail composition on a deep low-glare dark #0a0a0a canvas.",
+        "microDetails": [
+          "Display typography set in Geist at 16px (tracking normal) paired with #ededed primary ink.",
+          "Zero-clutter structural framing with 3.35544e+07px radii and subtle #ffffff hairlines.",
+          "GPU-friendly motion choreography (1 live WAAPI timelines, primary easing linear)."
+        ],
+        "agentRecreationPrompt": "Build a Minimal Hairline Top Navigation Bar (57px) inspired by markee.gallery's navbar architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #0a0a0a with #ededed ink. Set the primary heading in Geist (16px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #ededed strictly for the primary focal action.",
+        "visualCraftScore": 92,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "modern-saas"
+      ]
+    },
+    {
+      "id": "sec-excellent-so-cta-footer",
+      "siteUrl": "https://www.excellent.so",
+      "pageUrl": "https://www.excellent.so/",
+      "hostname": "excellent.so",
+      "siteTitle": "Excellent | Manage at agent speed | AI agents on Mac",
+      "kind": "cta-footer",
+      "capturedAt": "2026-12-12T09:02:14.033Z",
+      "screenshotUrl": "/section-vault/excellent-so-cta-footer.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 893
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#0e0e0e",
+        "ink": "#f5f5f5",
+        "accent": "#f5f5f5",
+        "borderColor": "#2a2a2a",
+        "width": 1440,
+        "height": 893,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "999px",
+        "headlineFont": "Inter",
+        "headlineSize": "17px",
+        "headlineTracking": "-0.262198px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Download",
+          "How it works",
+          "Supported agents",
+          "Free scan"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<footer>\n  <div data-layout=\"grid cols-2 gap-28px\">\n      <span data-layout=\"flex\">\n        <a data-layout=\"flex gap-8px\" data-cta=\"bg:#f5f5f5 r:999px\">Download</a>\n      </span>\n    <nav data-layout=\"grid cols-4 gap-32px\">\n        <h2 data-type=\"Inter 17px/-0.262198px\">Product</h2>\n        <h2 data-type=\"Inter 17px/-0.262198px\">Resources</h2>\n        <h2 data-type=\"Inter 17px/-0.262198px\">Company</h2>\n        <h2 data-type=\"Inter 17px/-0.262198px\">Contact</h2>\n    </nav>\n  </div>\n  <div data-layout=\"flex gap-6px\">\n    <p>\n      © Excellent Software, LLC\n      <span>2026</span>\n    </p>\n  </div>\n</footer>",
+      "vision": {
+        "archetype": "Architectural Conversion Band & Multi-Column Sitemap Footer",
+        "summary": "Live-rendered cta-footer from excellent.so combining high-contrast obsidian surfaces (#0e0e0e) with disciplined Inter hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×893px, padding 0px 0px) using centered single-rail composition on a deep low-glare dark #0e0e0e canvas.",
+        "microDetails": [
+          "Display typography set in Inter at 17px (tracking -0.262198px) paired with #f5f5f5 primary ink.",
+          "Zero-clutter structural framing with 999px radii and subtle #2a2a2a hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Architectural Conversion Band & Multi-Column Sitemap Footer inspired by excellent.so's cta-footer architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #0e0e0e with #f5f5f5 ink. Set the primary heading in Inter (17px, letter-spacing -0.262198px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #f5f5f5 strictly for the primary focal action.",
         "visualCraftScore": 92,
         "analysisEngine": "playwright-computed-geometry"
       },
