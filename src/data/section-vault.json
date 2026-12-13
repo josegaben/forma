@@ -1,11 +1,11 @@
 {
-  "lastVisualScanAt": "2026-12-12T09:02:20.405Z",
+  "lastVisualScanAt": "2026-12-13T03:40:38.121Z",
   "visionEngine": "playwright-computed-geometry (set GEMINI_API_KEY for Gemini 4 Hydrogen Vision)",
-  "totalSections": 301,
+  "totalSections": 303,
   "countsByKind": {
     "pricing": 48,
-    "bento-features": 38,
-    "hero": 82,
+    "bento-features": 39,
+    "hero": 83,
     "cta-footer": 68,
     "navbar": 65
   },
@@ -1182,7 +1182,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "bento-features",
-      "capturedAt": "2026-12-10T21:44:15.718Z",
+      "capturedAt": "2026-12-13T03:40:36.398Z",
       "screenshotUrl": "/section-vault/treg-to-bento-features.jpg",
       "dimensions": {
         "width": 1440,
@@ -1516,6 +1516,70 @@
       "tags": [
         "ai-agents",
         "fintech-saas"
+      ]
+    },
+    {
+      "id": "sec-resiz-es-hero",
+      "siteUrl": "https://resiz.es",
+      "pageUrl": "https://resiz.es/",
+      "hostname": "resiz.es",
+      "siteTitle": "Platform engineering and sovereign AI, on AWS or in the EU | Resizes",
+      "kind": "hero",
+      "capturedAt": "2026-12-13T03:40:35.071Z",
+      "screenshotUrl": "/section-vault/resiz-es-hero.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 1114
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#212121",
+        "ink": "#f5f7f3",
+        "accent": "#f5f7f3",
+        "borderColor": "#b7c0bc",
+        "width": 1440,
+        "height": 1114,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "180px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "8px",
+        "headlineFont": "Switzer",
+        "headlineSize": "72px",
+        "headlineTracking": "-3.24px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Talk to us →",
+          "Start a three-month AI pilot →"
+        ],
+        "activeAnimations": [
+          {
+            "name": "home-blink",
+            "duration": 1100,
+            "easing": "linear"
+          }
+        ]
+      },
+      "cleanDom": "<section>\n  <div data-layout=\"grid cols-2 gap-64px\">\n    <div>\n      <p>Your experts in infrastructure · AWS and Scaleway partner</p>\n      <h1 data-type=\"Switzer 72px/-3.24px\">\n        Run your infrastructure on the big clouds.\n        <em>Or keep your infrastructure in Europe.</em>\n      </h1>\n      <p>Resizes builds and operates the platform under your applications and the AI your team work</p>\n      <p data-layout=\"flex gap-14px\">\n        <a data-cta=\"ghost r:8px\">Talk to us →</a>\n        <a>Start a three-month AI pilot →</a>\n      </p>\n      <ul data-layout=\"flex gap-10px\">\n        <li>ISO/IEC 27001</li>\n        <li>ENS medium</li>\n        <li>Prompts never stored</li>\n      </ul>\n    </div>\n    <div role=\"img\">\n      <div data-layout=\"flex gap-7px\">\n        <b>inference.resizes.eu</b>\n      </div>\n      <pre>\n        /v1/chat/completions eu/chat Paris · Scaleway · NVIDIA H100 nothing\n        <i>POST</i>\n        <i>model</i>\n        <i>served in</i>\n        <i>stored</i>\n        <u>200 OK</u>\n      </pre>\n      <div data-layout=\"flex gap-7px\">\n        <b>platform · fr-par</b>\n      </div>\n      <pre>\n        kubectl get nodes pool-apps-1 Ready fr-par pool-apps-2 Ready fr-par pool-gpu-1 Ready fr-pa\n        <i>$</i>\n        <i>NAME</i>\n        <i>STATUS</i>\n        <i>REGION</i>\n      </pre>\n    </div>\n  </div>\n</section>",
+      "vision": {
+        "archetype": "Agentic Hero with Live CLI / Interactive Surface (centered single-rail)",
+        "summary": "Live-rendered hero from resiz.es combining high-contrast obsidian surfaces (#212121) with disciplined Switzer hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×1114px, padding 180px 0px) using centered single-rail composition on a deep low-glare dark #212121 canvas.",
+        "microDetails": [
+          "Display typography set in Switzer at 72px (tracking -3.24px) paired with #f5f7f3 primary ink.",
+          "Zero-clutter structural framing with 8px radii and subtle #b7c0bc hairlines.",
+          "GPU-friendly motion choreography (1 live WAAPI timelines, primary easing linear)."
+        ],
+        "agentRecreationPrompt": "Build a Agentic Hero with Live CLI / Interactive Surface (centered single-rail) inspired by resiz.es's hero architecture: use a block wrapper (max-width 1440px, padding 180px 0px, gap normal) on background #212121 with #f5f7f3 ink. Set the primary heading in Switzer (72px, letter-spacing -3.24px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #f5f7f3 strictly for the primary focal action.",
+        "visualCraftScore": 97,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents",
+        "devtools",
+        "productivity"
       ]
     },
     {
@@ -3476,7 +3540,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "hero",
-      "capturedAt": "2026-12-10T21:44:15.108Z",
+      "capturedAt": "2026-12-13T03:40:35.755Z",
       "screenshotUrl": "/section-vault/treg-to-hero.jpg",
       "dimensions": {
         "width": 1280,
@@ -3868,7 +3932,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "pricing",
-      "capturedAt": "2026-12-10T21:44:15.404Z",
+      "capturedAt": "2026-12-13T03:40:36.089Z",
       "screenshotUrl": "/section-vault/treg-to-pricing.jpg",
       "dimensions": {
         "width": 1440,
@@ -3926,7 +3990,7 @@
       "hostname": "resiz.es",
       "siteTitle": "Products | Resizes",
       "kind": "pricing",
-      "capturedAt": "2026-12-10T21:44:15.869Z",
+      "capturedAt": "2026-12-13T03:40:37.684Z",
       "screenshotUrl": "/section-vault/resiz-es-pricing.jpg",
       "dimensions": {
         "width": 900,
@@ -7207,6 +7271,62 @@
         "ai-agents",
         "devtools",
         "docs"
+      ]
+    },
+    {
+      "id": "sec-resiz-es-bento-features",
+      "siteUrl": "https://resiz.es",
+      "pageUrl": "https://resiz.es/",
+      "hostname": "resiz.es",
+      "siteTitle": "Platform engineering and sovereign AI, on AWS or in the EU | Resizes",
+      "kind": "bento-features",
+      "capturedAt": "2026-12-13T03:40:35.449Z",
+      "screenshotUrl": "/section-vault/resiz-es-bento-features.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 1274
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#212121",
+        "ink": "#f5f7f3",
+        "accent": "#121818",
+        "borderColor": "#2c3232",
+        "width": 1440,
+        "height": 1274,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "104px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "20px",
+        "headlineFont": "Switzer",
+        "headlineSize": "52px",
+        "headlineTracking": "-1.82px",
+        "backdropFilter": "none",
+        "childCardCount": 1,
+        "ctaTexts": [],
+        "activeAnimations": []
+      },
+      "cleanDom": "<section>\n  <div>\n    <p>Everything we offer</p>\n    <h2 data-type=\"Switzer 52px/-1.82px\">\n      Four products, one team,\n      <em>and services when you need hands.</em>\n    </h2>\n    <div data-layout=\"grid cols-4 gap-20px\">\n      <a data-layout=\"grid cols-2 gap-40px\" data-cta=\"bg:#121818 r:20px\">\n        <img width=\"558\" height=\"315\" alt=\"Agentic showing an interactive map of the servic\" />\n      </a>\n      <a data-layout=\"flex column gap-12px\" data-cta=\"bg:#121818 r:20px\">\n        <small>Platform</small>\n        <h3 data-type=\"Switzer 26px/-0.52px\">Your internal developer platform, operated</h3>\n        <p>Kubernetes, GitOps, secrets, observability, inference and delivery, installed and operated</p>\n        <span>See Platform →</span>\n      </a>\n      <a data-layout=\"flex column gap-12px\" data-cta=\"bg:#121818 r:20px\">\n        <small>Inference</small>\n        <h3 data-type=\"Switzer 26px/-0.52px\">Coding and chat at a flat price</h3>\n        <p>80 € per user per month, unlimited tokens, no surprises. Open models served from Paris.</p>\n        <span>See Inference →</span>\n      </a>\n      <a data-layout=\"flex column gap-12px\" data-cta=\"bg:#121818 r:20px\">\n        <small>Resizes AI</small>\n        <h3 data-type=\"Switzer 26px/-0.52px\">AI workers for the rest of the company</h3>\n        <p>Chat, invite colleagues and keep billing in one organisation. The trial is at resizes.ai.</p>\n        <span>See Resizes AI →</span>\n      </a>\n      <a data-layout=\"flex column gap-12px\" data-cta=\"bg:#121818 r:20px\">\n        <small>Services</small>\n        <h3 data-type=\"Switzer 26px/-0.52px\">Infrastructure built for your needs</h3>\n        <p>Kubernetes, GitOps, FinOps and inference, run by engineers in your account. Workshops for </p>\n        <span>See services →</span>\n      </a>\n    </div>\n  </div>\n</section>",
+      "vision": {
+        "archetype": "Editorial Feature Showcase Split",
+        "summary": "Live-rendered bento-features from resiz.es combining high-contrast obsidian surfaces (#212121) with disciplined Switzer hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×1274px, padding 104px 0px) using centered single-rail composition on a deep low-glare dark #212121 canvas.",
+        "microDetails": [
+          "Display typography set in Switzer at 52px (tracking -1.82px) paired with #f5f7f3 primary ink.",
+          "Zero-clutter structural framing with 20px radii and subtle #2c3232 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Editorial Feature Showcase Split inspired by resiz.es's bento-features architecture: use a block wrapper (max-width 1440px, padding 104px 0px, gap normal) on background #212121 with #f5f7f3 ink. Set the primary heading in Switzer (52px, letter-spacing -1.82px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #121818 strictly for the primary focal action.",
+        "visualCraftScore": 94,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents",
+        "devtools",
+        "fintech-saas",
+        "productivity"
       ]
     },
     {
@@ -13102,7 +13222,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "navbar",
-      "capturedAt": "2026-12-10T21:44:14.810Z",
+      "capturedAt": "2026-12-13T03:40:35.456Z",
       "screenshotUrl": "/section-vault/treg-to-navbar.jpg",
       "dimensions": {
         "width": 1440,
@@ -13160,7 +13280,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "cta-footer",
-      "capturedAt": "2026-12-10T21:44:15.974Z",
+      "capturedAt": "2026-12-13T03:40:36.649Z",
       "screenshotUrl": "/section-vault/treg-to-cta-footer.jpg",
       "dimensions": {
         "width": 1440,
@@ -13219,9 +13339,9 @@
       "siteUrl": "https://resiz.es",
       "pageUrl": "https://resiz.es/",
       "hostname": "resiz.es",
-      "siteTitle": "Platform, inference, services, and Resizes AI | Resizes",
+      "siteTitle": "Platform engineering and sovereign AI, on AWS or in the EU | Resizes",
       "kind": "navbar",
-      "capturedAt": "2026-12-10T21:44:13.835Z",
+      "capturedAt": "2026-12-13T03:40:34.758Z",
       "screenshotUrl": "/section-vault/resiz-es-navbar.jpg",
       "dimensions": {
         "width": 1440,
@@ -13230,7 +13350,7 @@
       "computedSpec": {
         "mode": "dark",
         "bg": "#212121",
-        "ink": "#000000",
+        "ink": "#f5f7f3",
         "accent": "#efefef",
         "borderColor": "#424242",
         "width": 1440,
@@ -13242,29 +13362,29 @@
         "maxWidth": "1440px",
         "radiusSample": "12px",
         "headlineFont": "Switzer",
-        "headlineSize": "12px",
+        "headlineSize": "18px",
         "headlineTracking": "normal",
         "backdropFilter": "none",
         "childCardCount": 0,
         "ctaTexts": [
+          "ES",
           "Contact us",
-          "All products",
-          "Agentic",
-          "Platform"
+          "All products →",
+          "ModelsThe models we run today"
         ],
         "activeAnimations": []
       },
-      "cleanDom": "<header data-layout=\"flex\">\n  <nav data-layout=\"flex gap-24px\">\n    <a data-layout=\"flex\">\n      <img width=\"32\" height=\"32\" alt=\"Resizes\" />\n    </a>\n    <div data-layout=\"flex gap-24px\">\n      <a>ES</a>\n      <a data-cta=\"bg:#f5f7f3 r:30px\">Contact us</a>\n    </div>\n  </nav>\n</header>",
+      "cleanDom": "<header data-layout=\"flex\">\n  <nav data-layout=\"flex gap-24px\">\n    <a data-layout=\"flex\">\n      <img width=\"32\" height=\"32\" alt=\"Resizes\" />\n    </a>\n    <div data-layout=\"flex gap-24px\">\n      <a>Services</a>\n      <a>Lab</a>\n    </div>\n  </nav>\n</header>",
       "vision": {
         "archetype": "Minimal Hairline Top Navigation Bar (62px)",
         "summary": "Live-rendered navbar from resiz.es combining high-contrast obsidian surfaces (#212121) with disciplined Switzer hierarchy and focused single-axis alignment.",
         "layoutMechanics": "FLEX container (1440×62px, padding 0px 0px) using centered single-rail composition on a deep low-glare dark #212121 canvas.",
         "microDetails": [
-          "Display typography set in Switzer at 12px (tracking normal) paired with #000000 primary ink.",
+          "Display typography set in Switzer at 18px (tracking normal) paired with #f5f7f3 primary ink.",
           "Zero-clutter structural framing with 12px radii and subtle #424242 hairlines.",
           "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
         ],
-        "agentRecreationPrompt": "Build a Minimal Hairline Top Navigation Bar (62px) inspired by resiz.es's navbar architecture: use a flex wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #212121 with #000000 ink. Set the primary heading in Switzer (12px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #efefef strictly for the primary focal action.",
+        "agentRecreationPrompt": "Build a Minimal Hairline Top Navigation Bar (62px) inspired by resiz.es's navbar architecture: use a flex wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #212121 with #f5f7f3 ink. Set the primary heading in Switzer (18px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #efefef strictly for the primary focal action.",
         "visualCraftScore": 89,
         "analysisEngine": "playwright-computed-geometry"
       },
@@ -13277,22 +13397,22 @@
       "siteUrl": "https://resiz.es",
       "pageUrl": "https://resiz.es/",
       "hostname": "resiz.es",
-      "siteTitle": "Platform, inference, services, and Resizes AI | Resizes",
+      "siteTitle": "Platform engineering and sovereign AI, on AWS or in the EU | Resizes",
       "kind": "cta-footer",
-      "capturedAt": "2026-12-10T21:44:14.131Z",
+      "capturedAt": "2026-12-13T03:40:35.711Z",
       "screenshotUrl": "/section-vault/resiz-es-cta-footer.jpg",
       "dimensions": {
         "width": 1440,
-        "height": 1012
+        "height": 1054
       },
       "computedSpec": {
         "mode": "dark",
-        "bg": "#121818",
+        "bg": "#212121",
         "ink": "#f5f7f3",
         "accent": "#f5f7f3",
         "borderColor": "#424848",
         "width": 1440,
-        "height": 1012,
+        "height": 1054,
         "layoutMode": "block",
         "gridColumns": null,
         "gap": "normal",
@@ -13306,23 +13426,23 @@
         "childCardCount": 0,
         "ctaTexts": [
           "All products",
+          "EU Sovereign",
           "Agentic",
-          "Platform",
-          "Inference"
+          "Platform"
         ],
         "activeAnimations": []
       },
-      "cleanDom": "<footer>\n  <div data-layout=\"flex\">\n    <a>\n      <img width=\"232\" height=\"58\" alt=\"Resizes\" />\n    </a>\n    <p>Build anything with us.</p>\n  </div>\n  <div data-layout=\"grid cols-4 gap-32px\">\n    <div>\n      <h2 data-type=\"Switzer 18px/normal\">Product</h2>\n      <a>All products</a>\n      <a>Agentic</a>\n      <a>Platform</a>\n      <a>Inference</a>\n      <a>Resizes AI</a>\n    </div>\n    <div>\n      <h2 data-type=\"Switzer 18px/normal\">Company</h2>\n      <a>About us</a>\n      <a>People</a>\n      <a>Customers</a>\n      <a>Partners</a>\n      <a>Careers</a>\n    </div>\n    <div>\n      <h2 data-type=\"Switzer 18px/normal\">Resources</h2>\n      <a>Services</a>\n      <a>Guides</a>\n      <a>Documentation</a>\n      <a>Blog</a>\n      <a>RSS</a>\n    </div>\n    <div>\n      <h2 data-type=\"Switzer 18px/normal\">Legal</h2>\n      <a>Privacy</a>\n      <a>Terms and conditions</a>\n      <a>Information Security Policy</a>\n    </div>\n  </div>\n  <div data-layout=\"flex gap-40px\">\n    <section>\n      <h2 data-type=\"Switzer 18px/normal\">Backed by</h2>\n      <div data-layout=\"flex gap-32px\">\n        <img width=\"120\" height=\"48\" alt=\"AWS Startups\" />\n        <img width=\"56\" height=\"56\" alt=\"AWS Partner\" />\n        <img width=\"120\" height=\"48\" alt=\"Tetuan Valley\" />\n        <img width=\"120\" height=\"48\" alt=\"Empresa innovadora de base tecnológica, reconoci\" />\n      </div>\n    </section>\n    <section>\n      <h2 data-type=\"Switzer 18px/normal\">Certifications</h2>\n    </section>\n  </div>\n  <p>Resizes Platform Engineering SL. Calle Los Prados, Edificio Impulsa 166, Parque Tecnológic</p>\n  <div data-layout=\"flex gap-16px\">\n    <a>contact@resiz.es</a>\n  </div>\n</footer>",
+      "cleanDom": "<footer>\n  <div data-layout=\"flex\">\n    <a>\n      <img width=\"232\" height=\"58\" alt=\"Resizes\" />\n    </a>\n    <p>Build anything with us.</p>\n  </div>\n  <div data-layout=\"grid cols-4 gap-32px\">\n    <div>\n      <h2 data-type=\"Switzer 18px/normal\">Products</h2>\n      <a>All products</a>\n      <a>EU Sovereign</a>\n      <a>Agentic</a>\n      <a>Platform</a>\n      <a>Inference</a>\n    </div>\n    <div>\n      <h2 data-type=\"Switzer 18px/normal\">Company</h2>\n      <a>About us</a>\n      <a>People</a>\n      <a>Customers</a>\n      <a>Partners</a>\n      <a>Careers</a>\n    </div>\n    <div>\n      <h2 data-type=\"Switzer 18px/normal\">Resources</h2>\n      <a>Services</a>\n      <a>Lab</a>\n      <a>Guides</a>\n      <a>Documentation</a>\n      <a>Blog</a>\n    </div>\n    <div>\n      <h2 data-type=\"Switzer 18px/normal\">Legal</h2>\n      <a>Privacy</a>\n      <a>Cookies</a>\n      <a>Terms and conditions</a>\n      <a>Information Security Policy</a>\n    </div>\n  </div>\n  <div data-layout=\"flex gap-40px\">\n    <section>\n      <h2 data-type=\"Switzer 18px/normal\">Backed by</h2>\n      <div data-layout=\"flex gap-32px\">\n        <img width=\"120\" height=\"48\" alt=\"AWS Startups\" />\n        <img width=\"56\" height=\"56\" alt=\"AWS Partner\" />\n        <img width=\"120\" height=\"48\" alt=\"Tetuan Valley\" />\n        <img width=\"120\" height=\"48\" alt=\"Empresa innovadora de base tecnológica, reconoci\" />\n      </div>\n    </section>\n    <section>\n      <h2 data-type=\"Switzer 18px/normal\">Certifications</h2>\n    </section>\n  </div>\n  <p>Resizes Platform Engineering SL. NIF B-55489710. Calle Los Prados, Edificio Impulsa 166, P</p>\n  <div data-layout=\"flex gap-16px\">\n    <a>contact@resiz.es</a>\n    <button>Cookie settings</button>\n  </div>\n</footer>",
       "vision": {
         "archetype": "Architectural Conversion Band & Multi-Column Sitemap Footer",
-        "summary": "Live-rendered cta-footer from resiz.es combining high-contrast obsidian surfaces (#121818) with disciplined Switzer hierarchy and focused single-axis alignment.",
-        "layoutMechanics": "BLOCK container (1440×1012px, padding 72px 152px) using centered single-rail composition on a deep low-glare dark #121818 canvas.",
+        "summary": "Live-rendered cta-footer from resiz.es combining high-contrast obsidian surfaces (#212121) with disciplined Switzer hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×1054px, padding 72px 152px) using centered single-rail composition on a deep low-glare dark #212121 canvas.",
         "microDetails": [
           "Display typography set in Switzer at 18px (tracking normal) paired with #f5f7f3 primary ink.",
           "Zero-clutter structural framing with 12px radii and subtle #424848 hairlines.",
           "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
         ],
-        "agentRecreationPrompt": "Build a Architectural Conversion Band & Multi-Column Sitemap Footer inspired by resiz.es's cta-footer architecture: use a block wrapper (max-width 1440px, padding 72px 152px, gap normal) on background #121818 with #f5f7f3 ink. Set the primary heading in Switzer (18px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #f5f7f3 strictly for the primary focal action.",
+        "agentRecreationPrompt": "Build a Architectural Conversion Band & Multi-Column Sitemap Footer inspired by resiz.es's cta-footer architecture: use a block wrapper (max-width 1440px, padding 72px 152px, gap normal) on background #212121 with #f5f7f3 ink. Set the primary heading in Switzer (18px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #f5f7f3 strictly for the primary focal action.",
         "visualCraftScore": 89,
         "analysisEngine": "playwright-computed-geometry"
       },
