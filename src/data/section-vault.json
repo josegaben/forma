@@ -1,13 +1,13 @@
 {
-  "lastVisualScanAt": "2026-12-13T03:40:38.121Z",
+  "lastVisualScanAt": "2026-12-13T20:43:35.369Z",
   "visionEngine": "playwright-computed-geometry (set GEMINI_API_KEY for Gemini 4 Hydrogen Vision)",
-  "totalSections": 303,
+  "totalSections": 310,
   "countsByKind": {
-    "pricing": 48,
-    "bento-features": 39,
-    "hero": 83,
-    "cta-footer": 68,
-    "navbar": 65
+    "pricing": 49,
+    "bento-features": 40,
+    "hero": 85,
+    "cta-footer": 70,
+    "navbar": 66
   },
   "sections": [
     {
@@ -3926,6 +3926,75 @@
       ]
     },
     {
+      "id": "sec-appetiteui-com-hero",
+      "siteUrl": "https://www.appetiteui.com",
+      "pageUrl": "https://www.appetiteui.com/",
+      "hostname": "appetiteui.com",
+      "siteTitle": "Appetite UI: iOS and Android UI kit, in Figma and in code",
+      "kind": "hero",
+      "capturedAt": "2026-12-13T20:43:25.730Z",
+      "screenshotUrl": "/section-vault/appetiteui-com-hero.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 736
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#0a0a0c",
+        "accent": "#155dfc",
+        "borderColor": "#dedee0",
+        "width": 1440,
+        "height": 736,
+        "layoutMode": "flex",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "96px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "4px",
+        "headlineFont": "body",
+        "headlineSize": "72px",
+        "headlineTracking": "-2.88px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Figma",
+          "code",
+          "Buy now",
+          "Open the Figma preview"
+        ],
+        "activeAnimations": [
+          {
+            "name": "hs-up",
+            "duration": 96000,
+            "easing": "linear"
+          },
+          {
+            "name": "hs-down",
+            "duration": 108000,
+            "easing": "linear"
+          }
+        ]
+      },
+      "cleanDom": "<section data-layout=\"flex column\">\n    <div>\n      <p>A UI kit for iOS and Android apps, in and in , built like a design system.</p>\n      <div data-layout=\"flex gap-16px\">\n        <a data-layout=\"flex gap-8px\" data-cta=\"bg:#155dfc r:999px\">Buy now</a>\n        <a data-layout=\"flex gap-8px\" data-cta=\"ghost r:999px\">Open the Figma preview</a>\n      </div>\n    </div>\n</section>",
+      "vision": {
+        "archetype": "High-Contrast Centered Display Hero",
+        "summary": "Live-rendered hero from appetiteui.com combining airy neutral stone/white surfaces (#ffffff) with disciplined body hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "FLEX container (1440×736px, padding 96px 0px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in body at 72px (tracking -2.88px) paired with #0a0a0c primary ink.",
+          "Zero-clutter structural framing with 4px radii and subtle #dedee0 hairlines.",
+          "GPU-friendly motion choreography (2 live WAAPI timelines, primary easing linear)."
+        ],
+        "agentRecreationPrompt": "Build a High-Contrast Centered Display Hero inspired by appetiteui.com's hero architecture: use a flex wrapper (max-width 1440px, padding 96px 0px, gap normal) on background #ffffff with #0a0a0c ink. Set the primary heading in body (72px, letter-spacing -2.88px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #155dfc strictly for the primary focal action.",
+        "visualCraftScore": 95,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "devtools"
+      ]
+    },
+    {
       "id": "sec-treg-to-pricing",
       "siteUrl": "https://treg.to",
       "pageUrl": "https://treg.to/",
@@ -7327,6 +7396,123 @@
         "devtools",
         "fintech-saas",
         "productivity"
+      ]
+    },
+    {
+      "id": "sec-appetiteui-com-pricing",
+      "siteUrl": "https://www.appetiteui.com",
+      "pageUrl": "https://www.appetiteui.com/",
+      "hostname": "appetiteui.com",
+      "siteTitle": "Appetite UI: iOS and Android UI kit, in Figma and in code",
+      "kind": "pricing",
+      "capturedAt": "2026-12-13T20:43:26.064Z",
+      "screenshotUrl": "/section-vault/appetiteui-com-pricing.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 961
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#0a0a0c",
+        "accent": "#155dfc",
+        "borderColor": "#e8e8ed",
+        "width": 1440,
+        "height": 961,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "999px",
+        "headlineFont": "body",
+        "headlineSize": "32px",
+        "headlineTracking": "-0.8px",
+        "backdropFilter": "none",
+        "childCardCount": 12,
+        "ctaTexts": [
+          "Compare plans",
+          "Get Figma for $129",
+          "Get Code for $129",
+          "Get Complete for $199"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<section>\n      <div data-layout=\"grid cols-2\">\n        <p data-layout=\"flex\">Pricing</p>\n      </div>\n</section>",
+      "vision": {
+        "archetype": "12-Tier Transparent Pricing Matrix",
+        "summary": "Live-rendered pricing from appetiteui.com combining airy neutral stone/white surfaces (#ffffff) with disciplined body hierarchy and 12 structured sub-modules.",
+        "layoutMechanics": "BLOCK container (1440×961px, padding 0px 0px) using 4-column composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in body at 32px (tracking -0.8px) paired with #0a0a0c primary ink.",
+          "Zero-clutter structural framing with 999px radii and subtle #e8e8ed hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a 12-Tier Transparent Pricing Matrix inspired by appetiteui.com's pricing architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #ffffff with #0a0a0c ink. Set the primary heading in body (32px, letter-spacing -0.8px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #155dfc strictly for the primary focal action.",
+        "visualCraftScore": 94,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "devtools",
+        "fintech-saas"
+      ]
+    },
+    {
+      "id": "sec-appetiteui-com-bento-features",
+      "siteUrl": "https://www.appetiteui.com",
+      "pageUrl": "https://www.appetiteui.com/",
+      "hostname": "appetiteui.com",
+      "siteTitle": "Appetite UI: iOS and Android UI kit, in Figma and in code",
+      "kind": "bento-features",
+      "capturedAt": "2026-12-13T20:43:26.323Z",
+      "screenshotUrl": "/section-vault/appetiteui-com-bento-features.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 1194
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#080808",
+        "ink": "#f2f2f2",
+        "accent": "#f2f2f2",
+        "borderColor": "#1f1f1f",
+        "width": 1440,
+        "height": 1194,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "999px",
+        "headlineFont": "body",
+        "headlineSize": "32px",
+        "headlineTracking": "-0.8px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "View all screens",
+          "Calendar New",
+          "Mail New",
+          "Paywall New"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<section>\n      <div data-layout=\"grid cols-2\">\n        <p data-layout=\"flex\">Screens</p>\n      </div>\n</section>",
+      "vision": {
+        "archetype": "Editorial Feature Showcase Split",
+        "summary": "Live-rendered bento-features from appetiteui.com combining high-contrast obsidian surfaces (#080808) with disciplined body hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×1194px, padding 0px 0px) using centered single-rail composition on a deep low-glare dark #080808 canvas.",
+        "microDetails": [
+          "Display typography set in body at 32px (tracking -0.8px) paired with #f2f2f2 primary ink.",
+          "Zero-clutter structural framing with 999px radii and subtle #1f1f1f hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Editorial Feature Showcase Split inspired by appetiteui.com's bento-features architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #080808 with #f2f2f2 ink. Set the primary heading in body (32px, letter-spacing -0.8px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #f2f2f2 strictly for the primary focal action.",
+        "visualCraftScore": 94,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "devtools"
       ]
     },
     {
@@ -12480,6 +12666,118 @@
       },
       "tags": [
         "ai-agents"
+      ]
+    },
+    {
+      "id": "sec-appetiteui-com-cta-footer",
+      "siteUrl": "https://www.appetiteui.com",
+      "pageUrl": "https://www.appetiteui.com/",
+      "hostname": "appetiteui.com",
+      "siteTitle": "Appetite UI: iOS and Android UI kit, in Figma and in code",
+      "kind": "cta-footer",
+      "capturedAt": "2026-12-13T20:43:26.549Z",
+      "screenshotUrl": "/section-vault/appetiteui-com-cta-footer.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 457
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#080808",
+        "ink": "#f5f5f5",
+        "accent": "#f5f5f5",
+        "borderColor": "#1f1f1f",
+        "width": 1440,
+        "height": 457,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "999px",
+        "headlineFont": "body",
+        "headlineSize": "12px",
+        "headlineTracking": "-0.24px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Appetite UI",
+          "Appetite UI Figma",
+          "Appetite UI Code",
+          "Pricing"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<footer>\n  <div>\n    <div data-layout=\"grid cols-6 gap-48px\">\n      <div data-layout=\"flex column\">\n        <p>A UI kit for iOS and Android apps. Available in Figma and code.</p>\n      </div>\n    </div>\n    <div data-layout=\"flex gap-16px\">\n      <div data-layout=\"flex gap-8px\">\n        <p>© 2026 Appetite UI</p>\n      </div>\n    </div>\n  </div>\n</footer>",
+      "vision": {
+        "archetype": "Architectural Conversion Band & Multi-Column Sitemap Footer",
+        "summary": "Live-rendered cta-footer from appetiteui.com combining high-contrast obsidian surfaces (#080808) with disciplined body hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×457px, padding 0px 0px) using centered single-rail composition on a deep low-glare dark #080808 canvas.",
+        "microDetails": [
+          "Display typography set in body at 12px (tracking -0.24px) paired with #f5f5f5 primary ink.",
+          "Zero-clutter structural framing with 999px radii and subtle #1f1f1f hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Architectural Conversion Band & Multi-Column Sitemap Footer inspired by appetiteui.com's cta-footer architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #080808 with #f5f5f5 ink. Set the primary heading in body (12px, letter-spacing -0.24px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #f5f5f5 strictly for the primary focal action.",
+        "visualCraftScore": 92,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents",
+        "devtools"
+      ]
+    },
+    {
+      "id": "sec-konrad-design-hero",
+      "siteUrl": "https://konrad.design",
+      "pageUrl": "https://konrad.design/",
+      "hostname": "konrad.design",
+      "siteTitle": "Konrad Makowski · Web designer",
+      "kind": "hero",
+      "capturedAt": "2026-12-13T20:43:30.245Z",
+      "screenshotUrl": "/section-vault/konrad-design-hero.jpg",
+      "dimensions": {
+        "width": 1415,
+        "height": 287
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#1b1a18",
+        "ink": "#edece7",
+        "accent": "#edece7",
+        "borderColor": "#000000",
+        "width": 1415,
+        "height": 287,
+        "layoutMode": "flex",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1415px",
+        "radiusSample": "12px",
+        "headlineFont": "Clash Grotesk",
+        "headlineSize": "200px",
+        "headlineTracking": "-6px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [],
+        "activeAnimations": []
+      },
+      "cleanDom": "<svg data-layout=\"flex column\">\n  <foreignobject>\n    <h1 data-type=\"Clash Grotesk 200px/-6px\">\n      <span>konrad.design</span>\n    </h1>\n  </foreignobject>\n</svg>",
+      "vision": {
+        "archetype": "High-Contrast Centered Display Hero",
+        "summary": "Live-rendered hero from konrad.design combining high-contrast obsidian surfaces (#1b1a18) with disciplined Clash Grotesk hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "FLEX container (1415×287px, padding 0px 0px) using centered single-rail composition on a deep low-glare dark #1b1a18 canvas.",
+        "microDetails": [
+          "Display typography set in Clash Grotesk at 200px (tracking -6px) paired with #edece7 primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle #000000 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a High-Contrast Centered Display Hero inspired by konrad.design's hero architecture: use a flex wrapper (max-width 1415px, padding 0px 0px, gap normal) on background #1b1a18 with #edece7 ink. Set the primary heading in Clash Grotesk (200px, letter-spacing -6px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #edece7 strictly for the primary focal action.",
+        "visualCraftScore": 92,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "modern-saas"
       ]
     },
     {
@@ -18709,6 +19007,122 @@
           "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
         ],
         "agentRecreationPrompt": "Build a Architectural Conversion Band & Multi-Column Sitemap Footer inspired by blond.cc's cta-footer architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #e9fe79 with #1d1717 ink. Set the primary heading in monumentGrotesk (10px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #1d1717 strictly for the primary focal action.",
+        "visualCraftScore": 89,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "modern-saas"
+      ]
+    },
+    {
+      "id": "sec-appetiteui-com-navbar",
+      "siteUrl": "https://www.appetiteui.com",
+      "pageUrl": "https://www.appetiteui.com/",
+      "hostname": "appetiteui.com",
+      "siteTitle": "Appetite UI: iOS and Android UI kit, in Figma and in code",
+      "kind": "navbar",
+      "capturedAt": "2026-12-13T20:43:25.454Z",
+      "screenshotUrl": "/section-vault/appetiteui-com-navbar.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 63
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#0a0a0c",
+        "accent": "#0a0a0c",
+        "borderColor": "#d8d8e0",
+        "width": 1440,
+        "height": 63,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "16px",
+        "headlineFont": "body",
+        "headlineSize": "15px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Appetite UI",
+          "Appetite UI FigmaThe Figma file",
+          "Appetite UI CompleteFigma + Code",
+          "Tokens"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<header>\n  <nav data-layout=\"flex gap-8px\">\n    <a data-layout=\"flex gap-6px\">\n      <span>Appetite UI</span>\n    </a>\n  </nav>\n</header>",
+      "vision": {
+        "archetype": "Minimal Hairline Top Navigation Bar (63px)",
+        "summary": "Live-rendered navbar from appetiteui.com combining airy neutral stone/white surfaces (#ffffff) with disciplined body hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×63px, padding 0px 0px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in body at 15px (tracking normal) paired with #0a0a0c primary ink.",
+          "Zero-clutter structural framing with 16px radii and subtle #d8d8e0 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Minimal Hairline Top Navigation Bar (63px) inspired by appetiteui.com's navbar architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #ffffff with #0a0a0c ink. Set the primary heading in body (15px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #0a0a0c strictly for the primary focal action.",
+        "visualCraftScore": 89,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "devtools"
+      ]
+    },
+    {
+      "id": "sec-konrad-design-cta-footer",
+      "siteUrl": "https://konrad.design",
+      "pageUrl": "https://konrad.design/",
+      "hostname": "konrad.design",
+      "siteTitle": "Konrad Makowski · Web designer",
+      "kind": "cta-footer",
+      "capturedAt": "2026-12-13T20:43:30.515Z",
+      "screenshotUrl": "/section-vault/konrad-design-cta-footer.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#1b1a18",
+        "ink": "#000000",
+        "accent": "#000000",
+        "borderColor": "#000000",
+        "width": 1440,
+        "height": 900,
+        "layoutMode": "flex",
+        "gridColumns": null,
+        "gap": "0px",
+        "padding": "24px 24px",
+        "maxWidth": "1440px",
+        "radiusSample": "12px",
+        "headlineFont": "sans-serif",
+        "headlineSize": "12px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Konrad Makowski",
+          "Back to top ↑",
+          "konrad@konrad.design",
+          "konrad@konrad.design"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "",
+      "vision": {
+        "archetype": "Architectural Conversion Band & Multi-Column Sitemap Footer",
+        "summary": "Live-rendered cta-footer from konrad.design combining high-contrast obsidian surfaces (#1b1a18) with disciplined sans-serif hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "FLEX container (1440×900px, padding 24px 24px, gap 0px) using centered single-rail composition on a deep low-glare dark #1b1a18 canvas.",
+        "microDetails": [
+          "Display typography set in sans-serif at 12px (tracking normal) paired with #000000 primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle #000000 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Architectural Conversion Band & Multi-Column Sitemap Footer inspired by konrad.design's cta-footer architecture: use a flex wrapper (max-width 1440px, padding 24px 24px, gap 0px) on background #1b1a18 with #000000 ink. Set the primary heading in sans-serif (12px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #000000 strictly for the primary focal action.",
         "visualCraftScore": 89,
         "analysisEngine": "playwright-computed-geometry"
       },
