@@ -1,13 +1,13 @@
 {
-  "lastVisualScanAt": "2026-12-13T20:43:35.369Z",
+  "lastVisualScanAt": "2026-12-14T11:51:40.191Z",
   "visionEngine": "playwright-computed-geometry (set GEMINI_API_KEY for Gemini 4 Hydrogen Vision)",
-  "totalSections": 310,
+  "totalSections": 314,
   "countsByKind": {
     "pricing": 49,
-    "bento-features": 40,
-    "hero": 85,
-    "cta-footer": 70,
-    "navbar": 66
+    "bento-features": 41,
+    "hero": 86,
+    "cta-footer": 71,
+    "navbar": 67
   },
   "sections": [
     {
@@ -7516,6 +7516,95 @@
       ]
     },
     {
+      "id": "sec-beamroom-com-bento-features",
+      "siteUrl": "https://beamroom.com",
+      "pageUrl": "https://beamroom.com/",
+      "hostname": "beamroom.com",
+      "siteTitle": "Beamroom | Your Favorite Sunglasses Brands. And Your Next Ones.",
+      "kind": "bento-features",
+      "capturedAt": "2026-12-14T11:51:30.750Z",
+      "screenshotUrl": "/section-vault/beamroom-com-bento-features.jpg",
+      "dimensions": {
+        "width": 1425,
+        "height": 631
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#000000",
+        "accent": "#000000",
+        "borderColor": "#a1a1a1",
+        "width": 1425,
+        "height": 631,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1425px",
+        "radiusSample": "12px",
+        "headlineFont": "Neue Haas Grotesk Display Pro",
+        "headlineSize": "20px",
+        "headlineTracking": "0.4px",
+        "backdropFilter": "none",
+        "childCardCount": 12,
+        "ctaTexts": [
+          "Quick Shop",
+          "RETROSUPERFUTURE",
+          "Cerchietto Cremoso",
+          "Quick Shop"
+        ],
+        "activeAnimations": [
+          {
+            "name": "fadeInUp",
+            "duration": 400,
+            "easing": "linear"
+          },
+          {
+            "name": "fadeInUp",
+            "duration": 400,
+            "easing": "linear"
+          },
+          {
+            "name": "fadeInUp",
+            "duration": 400,
+            "easing": "linear"
+          },
+          {
+            "name": "fadeInUp",
+            "duration": 400,
+            "easing": "linear"
+          },
+          {
+            "name": "fadeInUp",
+            "duration": 400,
+            "easing": "linear"
+          },
+          {
+            "name": "fadeInUp",
+            "duration": 400,
+            "easing": "linear"
+          }
+        ]
+      },
+      "cleanDom": "<section>\n  <product-tabs data-layout=\"flex column gap-20px\">\n      <h2 data-type=\"Neue Haas Grotesk Display Pro 20px/0.4px\">RETROSUPERFUTURE</h2>\n  </product-tabs>\n</section>",
+      "vision": {
+        "archetype": "Modular 12-Cell Bento Architecture",
+        "summary": "Live-rendered bento-features from beamroom.com combining airy neutral stone/white surfaces (#ffffff) with disciplined Neue Haas Grotesk Display Pro hierarchy and 12 structured sub-modules.",
+        "layoutMechanics": "BLOCK container (1425×631px, padding 0px 0px) using 4-column composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in Neue Haas Grotesk Display Pro at 20px (tracking 0.4px) paired with #000000 primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle #a1a1a1 hairlines.",
+          "GPU-friendly motion choreography (6 live WAAPI timelines, primary easing linear)."
+        ],
+        "agentRecreationPrompt": "Build a Modular 12-Cell Bento Architecture inspired by beamroom.com's bento-features architecture: use a block wrapper (max-width 1425px, padding 0px 0px, gap normal) on background #ffffff with #000000 ink. Set the primary heading in Neue Haas Grotesk Display Pro (20px, letter-spacing 0.4px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #000000 strictly for the primary focal action.",
+        "visualCraftScore": 94,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "modern-saas"
+      ]
+    },
+    {
       "id": "sec-linear-app-cta-footer",
       "siteUrl": "https://linear.app",
       "pageUrl": "https://linear.app/",
@@ -12773,6 +12862,95 @@
           "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
         ],
         "agentRecreationPrompt": "Build a High-Contrast Centered Display Hero inspired by konrad.design's hero architecture: use a flex wrapper (max-width 1415px, padding 0px 0px, gap normal) on background #1b1a18 with #edece7 ink. Set the primary heading in Clash Grotesk (200px, letter-spacing -6px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #edece7 strictly for the primary focal action.",
+        "visualCraftScore": 92,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "modern-saas"
+      ]
+    },
+    {
+      "id": "sec-beamroom-com-cta-footer",
+      "siteUrl": "https://beamroom.com",
+      "pageUrl": "https://beamroom.com/",
+      "hostname": "beamroom.com",
+      "siteTitle": "Beamroom | Your Favorite Sunglasses Brands. And Your Next Ones.",
+      "kind": "cta-footer",
+      "capturedAt": "2026-12-14T11:51:30.993Z",
+      "screenshotUrl": "/section-vault/beamroom-com-cta-footer.jpg",
+      "dimensions": {
+        "width": 1425,
+        "height": 277
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#000000",
+        "accent": "#000000",
+        "borderColor": "#000000",
+        "width": 1425,
+        "height": 277,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1425px",
+        "radiusSample": "12px",
+        "headlineFont": "Neue Haas Grotesk Display Pro",
+        "headlineSize": "20px",
+        "headlineTracking": "0.4px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Submit",
+          "About",
+          "Returns",
+          "Shipping"
+        ],
+        "activeAnimations": [
+          {
+            "name": "brandLogoAltLoading",
+            "duration": 1000,
+            "easing": "linear"
+          },
+          {
+            "name": "brandLogoAltLoading",
+            "duration": 1000,
+            "easing": "linear"
+          },
+          {
+            "name": "brandLogoAltLoading",
+            "duration": 1000,
+            "easing": "linear"
+          },
+          {
+            "name": "brandLogoAltLoading",
+            "duration": 1000,
+            "easing": "linear"
+          },
+          {
+            "name": "brandLogoAltLoading",
+            "duration": 1000,
+            "easing": "linear"
+          },
+          {
+            "name": "brandLogoAltLoading",
+            "duration": 1000,
+            "easing": "linear"
+          }
+        ]
+      },
+      "cleanDom": "<footer>\n      <div data-layout=\"flex column gap-40px\">\n        <h2 data-type=\"Neue Haas Grotesk Display Pro 20px/0.4px\">Join Our Newsletter</h2>\n      </div>\n</footer>",
+      "vision": {
+        "archetype": "Architectural Conversion Band & Multi-Column Sitemap Footer",
+        "summary": "Live-rendered cta-footer from beamroom.com combining airy neutral stone/white surfaces (#ffffff) with disciplined Neue Haas Grotesk Display Pro hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1425×277px, padding 0px 0px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in Neue Haas Grotesk Display Pro at 20px (tracking 0.4px) paired with #000000 primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle #000000 hairlines.",
+          "GPU-friendly motion choreography (6 live WAAPI timelines, primary easing linear)."
+        ],
+        "agentRecreationPrompt": "Build a Architectural Conversion Band & Multi-Column Sitemap Footer inspired by beamroom.com's cta-footer architecture: use a block wrapper (max-width 1425px, padding 0px 0px, gap normal) on background #ffffff with #000000 ink. Set the primary heading in Neue Haas Grotesk Display Pro (20px, letter-spacing 0.4px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #000000 strictly for the primary focal action.",
         "visualCraftScore": 92,
         "analysisEngine": "playwright-computed-geometry"
       },
@@ -19123,6 +19301,120 @@
           "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
         ],
         "agentRecreationPrompt": "Build a Architectural Conversion Band & Multi-Column Sitemap Footer inspired by konrad.design's cta-footer architecture: use a flex wrapper (max-width 1440px, padding 24px 24px, gap 0px) on background #1b1a18 with #000000 ink. Set the primary heading in sans-serif (12px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #000000 strictly for the primary focal action.",
+        "visualCraftScore": 89,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "modern-saas"
+      ]
+    },
+    {
+      "id": "sec-beamroom-com-navbar",
+      "siteUrl": "https://beamroom.com",
+      "pageUrl": "https://beamroom.com/",
+      "hostname": "beamroom.com",
+      "siteTitle": "Beamroom | Your Favorite Sunglasses Brands. And Your Next Ones.",
+      "kind": "navbar",
+      "capturedAt": "2026-12-14T11:51:30.168Z",
+      "screenshotUrl": "/section-vault/beamroom-com-navbar.jpg",
+      "dimensions": {
+        "width": 1425,
+        "height": 60
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#ffffff",
+        "accent": "#ffffff",
+        "borderColor": "#ffffff",
+        "width": 1425,
+        "height": 60,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "8px 10px",
+        "maxWidth": "1425px",
+        "radiusSample": "12px",
+        "headlineFont": "Neue Haas Grotesk Display Pro",
+        "headlineSize": "9px",
+        "headlineTracking": "1px",
+        "backdropFilter": "none",
+        "childCardCount": 7,
+        "ctaTexts": [
+          "Clear",
+          "Aviators",
+          "Polarized Lenses",
+          "Round Frames"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<header>\n  <div data-layout=\"grid cols-3 gap-80px\">\n    <a>\n      <img width=\"154\" height=\"20\" alt=\"Beamroom\" />\n    </a>\n    <nav data-layout=\"flex gap-24px\">\n      <a>Login</a>\n      <button data-layout=\"flex gap-4px\">Cart</button>\n    </nav>\n  </div>\n</header>",
+      "vision": {
+        "archetype": "Minimal Hairline Top Navigation Bar (60px)",
+        "summary": "Live-rendered navbar from beamroom.com combining airy neutral stone/white surfaces (#ffffff) with disciplined Neue Haas Grotesk Display Pro hierarchy and 7 structured sub-modules.",
+        "layoutMechanics": "BLOCK container (1425×60px, padding 8px 10px) using 4-column composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in Neue Haas Grotesk Display Pro at 9px (tracking 1px) paired with #ffffff primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle #ffffff hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Minimal Hairline Top Navigation Bar (60px) inspired by beamroom.com's navbar architecture: use a block wrapper (max-width 1425px, padding 8px 10px, gap normal) on background #ffffff with #ffffff ink. Set the primary heading in Neue Haas Grotesk Display Pro (9px, letter-spacing 1px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #ffffff strictly for the primary focal action.",
+        "visualCraftScore": 89,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "modern-saas"
+      ]
+    },
+    {
+      "id": "sec-beamroom-com-hero",
+      "siteUrl": "https://beamroom.com",
+      "pageUrl": "https://beamroom.com/",
+      "hostname": "beamroom.com",
+      "siteTitle": "Beamroom | Your Favorite Sunglasses Brands. And Your Next Ones.",
+      "kind": "hero",
+      "capturedAt": "2026-12-14T11:51:30.451Z",
+      "screenshotUrl": "/section-vault/beamroom-com-hero.jpg",
+      "dimensions": {
+        "width": 1425,
+        "height": 810
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#ffffff",
+        "accent": "#ffffff",
+        "borderColor": "#000000",
+        "width": 1425,
+        "height": 810,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1425px",
+        "radiusSample": "12px",
+        "headlineFont": "Neue Haas Grotesk Display Pro",
+        "headlineSize": "20px",
+        "headlineTracking": "0.4px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "LEARN MORE",
+          "SHOP NOW"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "",
+      "vision": {
+        "archetype": "High-Contrast Centered Display Hero",
+        "summary": "Live-rendered hero from beamroom.com combining airy neutral stone/white surfaces (#ffffff) with disciplined Neue Haas Grotesk Display Pro hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1425×810px, padding 0px 0px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in Neue Haas Grotesk Display Pro at 20px (tracking 0.4px) paired with #ffffff primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle #000000 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a High-Contrast Centered Display Hero inspired by beamroom.com's hero architecture: use a block wrapper (max-width 1425px, padding 0px 0px, gap normal) on background #ffffff with #ffffff ink. Set the primary heading in Neue Haas Grotesk Display Pro (20px, letter-spacing 0.4px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #ffffff strictly for the primary focal action.",
         "visualCraftScore": 89,
         "analysisEngine": "playwright-computed-geometry"
       },
