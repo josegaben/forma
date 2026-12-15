@@ -1,13 +1,13 @@
 {
-  "lastVisualScanAt": "2026-12-14T11:51:40.191Z",
+  "lastVisualScanAt": "2026-12-15T09:17:00.722Z",
   "visionEngine": "playwright-computed-geometry (set GEMINI_API_KEY for Gemini 4 Hydrogen Vision)",
-  "totalSections": 314,
+  "totalSections": 321,
   "countsByKind": {
-    "pricing": 49,
+    "pricing": 50,
     "bento-features": 41,
-    "hero": 86,
-    "cta-footer": 71,
-    "navbar": 67
+    "hero": 88,
+    "cta-footer": 73,
+    "navbar": 69
   },
   "sections": [
     {
@@ -3995,6 +3995,95 @@
       ]
     },
     {
+      "id": "sec-construct-computer-hero",
+      "siteUrl": "https://construct.computer",
+      "pageUrl": "https://construct.computer/",
+      "hostname": "construct.computer",
+      "siteTitle": "Construct Computer: AI agents that work like hires",
+      "kind": "hero",
+      "capturedAt": "2026-12-15T09:16:48.244Z",
+      "screenshotUrl": "/section-vault/construct-computer-hero.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 828
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#f8f5ee",
+        "ink": "#1c1917",
+        "accent": "#1c1917",
+        "borderColor": "#1c1917",
+        "width": 1440,
+        "height": 828,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "3.35544e+07px",
+        "headlineFont": "Inter Variable",
+        "headlineSize": "51px",
+        "headlineTracking": "-2.03px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Sort my inbox",
+          "Plan a trip",
+          "Research anything",
+          "Build an app"
+        ],
+        "activeAnimations": [
+          {
+            "name": "rise",
+            "duration": 700,
+            "easing": "linear"
+          },
+          {
+            "name": "rise",
+            "duration": 700,
+            "easing": "linear"
+          },
+          {
+            "name": "hero-shade-in",
+            "duration": 1400,
+            "easing": "linear"
+          },
+          {
+            "name": "rise",
+            "duration": 700,
+            "easing": "linear"
+          },
+          {
+            "name": "peek-breathe",
+            "duration": 3600,
+            "easing": "linear"
+          },
+          {
+            "name": "peek-breathe",
+            "duration": 3600,
+            "easing": "linear"
+          }
+        ]
+      },
+      "cleanDom": "",
+      "vision": {
+        "archetype": "High-Contrast Centered Display Hero",
+        "summary": "Live-rendered hero from construct.computer combining airy neutral stone/white surfaces (#f8f5ee) with disciplined Inter Variable hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×828px, padding 0px 0px) using centered single-rail composition on a crisp editorial light #f8f5ee canvas.",
+        "microDetails": [
+          "Display typography set in Inter Variable at 51px (tracking -2.03px) paired with #1c1917 primary ink.",
+          "Zero-clutter structural framing with 3.35544e+07px radii and subtle #1c1917 hairlines.",
+          "GPU-friendly motion choreography (6 live WAAPI timelines, primary easing linear)."
+        ],
+        "agentRecreationPrompt": "Build a High-Contrast Centered Display Hero inspired by construct.computer's hero architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #f8f5ee with #1c1917 ink. Set the primary heading in Inter Variable (51px, letter-spacing -2.03px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #1c1917 strictly for the primary focal action.",
+        "visualCraftScore": 95,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents"
+      ]
+    },
+    {
       "id": "sec-treg-to-pricing",
       "siteUrl": "https://treg.to",
       "pageUrl": "https://treg.to/",
@@ -7602,6 +7691,66 @@
       },
       "tags": [
         "modern-saas"
+      ]
+    },
+    {
+      "id": "sec-construct-computer-pricing",
+      "siteUrl": "https://construct.computer",
+      "pageUrl": "https://construct.computer/pricing",
+      "hostname": "construct.computer",
+      "siteTitle": "Pricing | Construct Computer",
+      "kind": "pricing",
+      "capturedAt": "2026-12-15T09:16:50.651Z",
+      "screenshotUrl": "/section-vault/construct-computer-pricing.jpg",
+      "dimensions": {
+        "width": 1180,
+        "height": 969
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#f4f2ee",
+        "ink": "#1c1917",
+        "accent": "#1c1917",
+        "borderColor": "#1c1917",
+        "width": 1180,
+        "height": 969,
+        "layoutMode": "grid",
+        "gridColumns": "4 tracks",
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1180px",
+        "radiusSample": "28px",
+        "headlineFont": "Inter Variable",
+        "headlineSize": "19px",
+        "headlineTracking": "-0.38px",
+        "backdropFilter": "none",
+        "childCardCount": 3,
+        "ctaTexts": [
+          "Choose Starter",
+          "Choose Starter",
+          "Try 7 days for $2",
+          "Try 7 days for $2"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<section data-layout=\"grid cols-4\">\n  <div data-layout=\"grid cols-1\">\n    <div data-layout=\"flex column gap-16px\">\n      <p data-layout=\"flex gap-10px\">\n        <span>Use your own AI on any plan, at no extra cost.</span>\n      </p>\n    </div>\n    <div data-layout=\"flex gap-10px\">People</div>\n    <div data-layout=\"flex gap-10px\">Admins</div>\n    <div data-layout=\"flex gap-10px\">Agents</div>\n    <div data-layout=\"flex gap-10px\">Tasks at once</div>\n    <div data-layout=\"flex gap-10px\">Emails a day</div>\n  </div>\n  <article data-layout=\"grid cols-1\">\n    <div data-layout=\"flex column gap-16px\">\n      <p>For one person.</p>\n    </div>\n    <div data-layout=\"flex gap-10px\">\n      <b>2</b>\n    </div>\n    <div data-layout=\"flex gap-10px\">\n      <span>No</span>\n    </div>\n    <div data-layout=\"flex gap-10px\">\n      <b>Construct + 2</b>\n    </div>\n    <div data-layout=\"flex gap-10px\">\n      <b>2</b>\n    </div>\n    <div data-layout=\"flex gap-10px\">\n      <b>50</b>\n    </div>\n  </article>\n  <article data-layout=\"grid cols-1\">\n    <div data-layout=\"flex column gap-16px\">\n      <p>For a small team.</p>\n    </div>\n    <div data-layout=\"flex gap-10px\">\n      <b>5</b>\n    </div>\n    <div data-layout=\"flex gap-10px\">\n      <b>Construct + 10</b>\n    </div>\n    <div data-layout=\"flex gap-10px\">\n      <b>4</b>\n    </div>\n    <div data-layout=\"flex gap-10px\">\n      <b>150</b>\n    </div>\n  </article>\n  <article data-layout=\"grid cols-1\">\n    <div data-layout=\"flex column gap-16px\">\n      <p>For a bigger team.</p>\n    </div>\n    <div data-layout=\"flex gap-10px\">\n      <b>20</b>\n    </div>\n    <div data-layout=\"flex gap-10px\">\n      <b>Construct + 20</b>\n    </div>\n    <div data-layout=\"flex gap-10px\">\n      <b>10</b>\n    </div>\n    <div data-layout=\"flex gap-10px\">\n      <b>300</b>\n    </div>\n  </article>\n</section>",
+      "vision": {
+        "archetype": "3-Tier Transparent Pricing Matrix",
+        "summary": "Live-rendered pricing from construct.computer combining airy neutral stone/white surfaces (#f4f2ee) with disciplined Inter Variable hierarchy and 3 structured sub-modules.",
+        "layoutMechanics": "GRID container (1180×969px, padding 0px 0px) using 3-column composition on a crisp editorial light #f4f2ee canvas.",
+        "microDetails": [
+          "Display typography set in Inter Variable at 19px (tracking -0.38px) paired with #1c1917 primary ink.",
+          "Zero-clutter structural framing with 28px radii and subtle #1c1917 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a 3-Tier Transparent Pricing Matrix inspired by construct.computer's pricing architecture: use a grid wrapper (max-width 1180px, padding 0px 0px, gap normal) on background #f4f2ee with #1c1917 ink. Set the primary heading in Inter Variable (19px, letter-spacing -0.38px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #1c1917 strictly for the primary focal action.",
+        "visualCraftScore": 94,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents",
+        "fintech-saas",
+        "productivity"
       ]
     },
     {
@@ -12956,6 +13105,259 @@
       },
       "tags": [
         "modern-saas"
+      ]
+    },
+    {
+      "id": "sec-construct-computer-cta-footer",
+      "siteUrl": "https://construct.computer",
+      "pageUrl": "https://construct.computer/",
+      "hostname": "construct.computer",
+      "siteTitle": "Construct Computer: AI agents that work like hires",
+      "kind": "cta-footer",
+      "capturedAt": "2026-12-15T09:16:48.793Z",
+      "screenshotUrl": "/section-vault/construct-computer-cta-footer.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 1100
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#f8f5ee",
+        "ink": "#1c1917",
+        "accent": "#1c1917",
+        "borderColor": "#1c1917",
+        "width": 1440,
+        "height": 1100,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "10px",
+        "headlineFont": "Inter Variable",
+        "headlineSize": "14px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 2,
+        "ctaTexts": [
+          "Pricing",
+          "Blogger",
+          "Nepotism Network",
+          "Changelog"
+        ],
+        "activeAnimations": [
+          {
+            "name": "commit",
+            "duration": 3600,
+            "easing": "linear"
+          },
+          {
+            "name": "commit",
+            "duration": 3600,
+            "easing": "linear"
+          },
+          {
+            "name": "commit",
+            "duration": 3600,
+            "easing": "linear"
+          },
+          {
+            "name": "commit",
+            "duration": 3600,
+            "easing": "linear"
+          },
+          {
+            "name": "commit",
+            "duration": 3600,
+            "easing": "linear"
+          },
+          {
+            "name": "commit",
+            "duration": 3600,
+            "easing": "linear"
+          }
+        ]
+      },
+      "cleanDom": "<footer>\n  <div>\n    <nav data-layout=\"grid cols-5 gap-32px\">\n        <h2 data-type=\"Inter Variable 14px/normal\">Product</h2>\n        <h2 data-type=\"Inter Variable 14px/normal\">Compare</h2>\n        <h2 data-type=\"Inter Variable 14px/normal\">Resources</h2>\n        <h2 data-type=\"Inter Variable 14px/normal\">Company</h2>\n    </nav>\n    <div data-layout=\"flex gap-16px\">\n      <div data-layout=\"flex gap-8px\">\n        <span>© 2026 Hypervoid Inc.</span>\n      </div>\n    </div>\n  </div>\n</footer>",
+      "vision": {
+        "archetype": "Architectural Conversion Band & Multi-Column Sitemap Footer",
+        "summary": "Live-rendered cta-footer from construct.computer combining airy neutral stone/white surfaces (#f8f5ee) with disciplined Inter Variable hierarchy and 2 structured sub-modules.",
+        "layoutMechanics": "BLOCK container (1440×1100px, padding 0px 0px) using 2-column split composition on a crisp editorial light #f8f5ee canvas.",
+        "microDetails": [
+          "Display typography set in Inter Variable at 14px (tracking normal) paired with #1c1917 primary ink.",
+          "Zero-clutter structural framing with 10px radii and subtle #1c1917 hairlines.",
+          "GPU-friendly motion choreography (6 live WAAPI timelines, primary easing linear)."
+        ],
+        "agentRecreationPrompt": "Build a Architectural Conversion Band & Multi-Column Sitemap Footer inspired by construct.computer's cta-footer architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #f8f5ee with #1c1917 ink. Set the primary heading in Inter Variable (14px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #1c1917 strictly for the primary focal action.",
+        "visualCraftScore": 92,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents"
+      ]
+    },
+    {
+      "id": "sec-playfield-so-navbar",
+      "siteUrl": "https://playfield.so",
+      "pageUrl": "https://playfield.so/",
+      "hostname": "playfield.so",
+      "siteTitle": "Playfield — The workspace for AI agents that stick to the plan",
+      "kind": "navbar",
+      "capturedAt": "2026-12-15T09:16:58.987Z",
+      "screenshotUrl": "/section-vault/playfield-so-navbar.jpg",
+      "dimensions": {
+        "width": 1088,
+        "height": 76
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#161616",
+        "accent": "#161616",
+        "borderColor": "#161616",
+        "width": 1088,
+        "height": 76,
+        "layoutMode": "flex",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "42px 0px",
+        "maxWidth": "1088px",
+        "radiusSample": "12px",
+        "headlineFont": "Inter",
+        "headlineSize": "16px",
+        "headlineTracking": "-0.288px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [],
+        "activeAnimations": []
+      },
+      "cleanDom": "",
+      "vision": {
+        "archetype": "Minimal Hairline Top Navigation Bar (76px)",
+        "summary": "Live-rendered navbar from playfield.so combining airy neutral stone/white surfaces (#ffffff) with disciplined Inter hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "FLEX container (1088×76px, padding 42px 0px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in Inter at 16px (tracking -0.288px) paired with #161616 primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle #161616 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Minimal Hairline Top Navigation Bar (76px) inspired by playfield.so's navbar architecture: use a flex wrapper (max-width 1088px, padding 42px 0px, gap normal) on background #ffffff with #161616 ink. Set the primary heading in Inter (16px, letter-spacing -0.288px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #161616 strictly for the primary focal action.",
+        "visualCraftScore": 92,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents"
+      ]
+    },
+    {
+      "id": "sec-playfield-so-hero",
+      "siteUrl": "https://playfield.so",
+      "pageUrl": "https://playfield.so/",
+      "hostname": "playfield.so",
+      "siteTitle": "Playfield — The workspace for AI agents that stick to the plan",
+      "kind": "hero",
+      "capturedAt": "2026-12-15T09:16:59.809Z",
+      "screenshotUrl": "/section-vault/playfield-so-hero.jpg",
+      "dimensions": {
+        "width": 1088,
+        "height": 283
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#161616",
+        "accent": "#191919",
+        "borderColor": "#161616",
+        "width": 1088,
+        "height": 283,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1088px",
+        "radiusSample": "14px",
+        "headlineFont": "Inter",
+        "headlineSize": "63px",
+        "headlineTracking": "-3.67488px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Request access"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<section>\n  <h1 data-type=\"Inter 63px/-3.67488px\">\n    The workspace for\n    <span>AI agents</span>\n    <span>\n      that\n      <span>stick to the plan</span>\n    </span>\n  </h1>\n  <p>\n    Design repeatable workflows with at\n    <span>any model</span>\n    <span>any step.</span>\n    <span>Playfield makes sure no step gets skipped.</span>\n  </p>\n  <form data-layout=\"grid cols-2 gap-10px\">\n    <input></input>\n    <button data-cta=\"bg:#191919 r:14px\">Request access</button>\n  </form>\n</section>",
+      "vision": {
+        "archetype": "High-Contrast Centered Display Hero",
+        "summary": "Live-rendered hero from playfield.so combining airy neutral stone/white surfaces (#ffffff) with disciplined Inter hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1088×283px, padding 0px 0px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in Inter at 63px (tracking -3.67488px) paired with #161616 primary ink.",
+          "Zero-clutter structural framing with 14px radii and subtle #161616 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a High-Contrast Centered Display Hero inspired by playfield.so's hero architecture: use a block wrapper (max-width 1088px, padding 0px 0px, gap normal) on background #ffffff with #161616 ink. Set the primary heading in Inter (63px, letter-spacing -3.67488px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #191919 strictly for the primary focal action.",
+        "visualCraftScore": 92,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents",
+        "productivity"
+      ]
+    },
+    {
+      "id": "sec-playfield-so-cta-footer",
+      "siteUrl": "https://playfield.so",
+      "pageUrl": "https://playfield.so/",
+      "hostname": "playfield.so",
+      "siteTitle": "Playfield — The workspace for AI agents that stick to the plan",
+      "kind": "cta-footer",
+      "capturedAt": "2026-12-15T09:17:00.610Z",
+      "screenshotUrl": "/section-vault/playfield-so-cta-footer.jpg",
+      "dimensions": {
+        "width": 1088,
+        "height": 216
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#161616",
+        "accent": "#161616",
+        "borderColor": "#161616",
+        "width": 1088,
+        "height": 216,
+        "layoutMode": "grid",
+        "gridColumns": "3 tracks",
+        "gap": "normal",
+        "padding": "72px 0px",
+        "maxWidth": "1088px",
+        "radiusSample": "16px",
+        "headlineFont": "Inter",
+        "headlineSize": "14px",
+        "headlineTracking": "-0.288px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Get in touch"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<footer data-layout=\"grid cols-3\">\n  <span>Playfield © 2026</span>\n  <button data-cta=\"ghost r:16px\">\n    <img width=\"72\" height=\"72\" alt=\"Playfield app icon\" />\n  </button>\n  <a data-layout=\"flex gap-4px\">Get in touch</a>\n</footer>",
+      "vision": {
+        "archetype": "Architectural Conversion Band & Multi-Column Sitemap Footer",
+        "summary": "Live-rendered cta-footer from playfield.so combining airy neutral stone/white surfaces (#ffffff) with disciplined Inter hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "GRID container (1088×216px, padding 72px 0px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in Inter at 14px (tracking -0.288px) paired with #161616 primary ink.",
+          "Zero-clutter structural framing with 16px radii and subtle #161616 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Architectural Conversion Band & Multi-Column Sitemap Footer inspired by playfield.so's cta-footer architecture: use a grid wrapper (max-width 1088px, padding 72px 0px, gap normal) on background #ffffff with #161616 ink. Set the primary heading in Inter (14px, letter-spacing -0.288px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #161616 strictly for the primary focal action.",
+        "visualCraftScore": 92,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents"
       ]
     },
     {
@@ -19420,6 +19822,65 @@
       },
       "tags": [
         "modern-saas"
+      ]
+    },
+    {
+      "id": "sec-construct-computer-navbar",
+      "siteUrl": "https://construct.computer",
+      "pageUrl": "https://construct.computer/",
+      "hostname": "construct.computer",
+      "siteTitle": "Construct Computer: AI agents that work like hires",
+      "kind": "navbar",
+      "capturedAt": "2026-12-15T09:16:47.641Z",
+      "screenshotUrl": "/section-vault/construct-computer-navbar.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 72
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#f8f5ee",
+        "ink": "#1c1917",
+        "accent": "#1c1917",
+        "borderColor": "#1c1917",
+        "width": 1440,
+        "height": 72,
+        "layoutMode": "grid",
+        "gridColumns": "3 tracks",
+        "gap": "12px",
+        "padding": "32px 32px",
+        "maxWidth": "1440px",
+        "radiusSample": "999px",
+        "headlineFont": "Inter Variable",
+        "headlineSize": "16px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Construct Computer",
+          "Construct Computer",
+          "Use cases",
+          "Pricing"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<header data-layout=\"grid cols-3 gap-12px\">\n  <a data-layout=\"flex gap-8px\">\n    <img width=\"24\" height=\"24\" alt=\"visual-asset\" />\n    <span>\n      Construct\n      <span>Computer</span>\n    </span>\n  </a>\n  <nav data-layout=\"flex gap-24px\">\n    <a>Use cases</a>\n    <a>Pricing</a>\n    <a>Blog</a>\n  </nav>\n  <div data-layout=\"flex gap-6px\">\n    <a data-layout=\"flex\" data-cta=\"bg:#1c1917 r:999px\">Get started</a>\n  </div>\n</header>",
+      "vision": {
+        "archetype": "Minimal Hairline Top Navigation Bar (72px)",
+        "summary": "Live-rendered navbar from construct.computer combining airy neutral stone/white surfaces (#f8f5ee) with disciplined Inter Variable hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "GRID container (1440×72px, padding 32px 32px, gap 12px) using centered single-rail composition on a crisp editorial light #f8f5ee canvas.",
+        "microDetails": [
+          "Display typography set in Inter Variable at 16px (tracking normal) paired with #1c1917 primary ink.",
+          "Zero-clutter structural framing with 999px radii and subtle #1c1917 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Minimal Hairline Top Navigation Bar (72px) inspired by construct.computer's navbar architecture: use a grid wrapper (max-width 1440px, padding 32px 32px, gap 12px) on background #f8f5ee with #1c1917 ink. Set the primary heading in Inter Variable (16px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #1c1917 strictly for the primary focal action.",
+        "visualCraftScore": 89,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents",
+        "fintech-saas"
       ]
     }
   ]
