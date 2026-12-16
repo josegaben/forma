@@ -1,13 +1,13 @@
 {
-  "lastVisualScanAt": "2026-12-15T09:17:00.722Z",
+  "lastVisualScanAt": "2026-12-16T05:28:37.057Z",
   "visionEngine": "playwright-computed-geometry (set GEMINI_API_KEY for Gemini 4 Hydrogen Vision)",
-  "totalSections": 321,
+  "totalSections": 328,
   "countsByKind": {
-    "pricing": 50,
-    "bento-features": 41,
-    "hero": 88,
-    "cta-footer": 73,
-    "navbar": 69
+    "pricing": 51,
+    "bento-features": 42,
+    "hero": 90,
+    "cta-footer": 75,
+    "navbar": 70
   },
   "sections": [
     {
@@ -4084,6 +4084,96 @@
       ]
     },
     {
+      "id": "sec-kite-new-hero",
+      "siteUrl": "https://kite.new",
+      "pageUrl": "https://kite.new/",
+      "hostname": "kite.new",
+      "siteTitle": "Kite — the design canvas for AI agents and humans",
+      "kind": "hero",
+      "capturedAt": "2026-12-16T05:28:25.329Z",
+      "screenshotUrl": "/section-vault/kite-new-hero.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#f5f5f5",
+        "ink": "#08182c",
+        "accent": "#0d0d0d",
+        "borderColor": "#000000",
+        "width": 1440,
+        "height": 900,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "6px",
+        "headlineFont": "timeless",
+        "headlineSize": "56px",
+        "headlineTracking": "-2.24px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Download for Mac",
+          "Start designing",
+          "Start designing",
+          "Download for Mac"
+        ],
+        "activeAnimations": [
+          {
+            "name": "kt-fl-fill",
+            "duration": 440,
+            "easing": "linear"
+          },
+          {
+            "name": "kt-fl-clear",
+            "duration": 360,
+            "easing": "linear"
+          },
+          {
+            "name": "kt-fl-hide",
+            "duration": 360,
+            "easing": "linear"
+          },
+          {
+            "name": "kt-fl-fill",
+            "duration": 440,
+            "easing": "linear"
+          },
+          {
+            "name": "kt-fl-clear",
+            "duration": 360,
+            "easing": "linear"
+          },
+          {
+            "name": "kt-fl-hide",
+            "duration": 360,
+            "easing": "linear"
+          }
+        ]
+      },
+      "cleanDom": "<section>\n  <div>\n    <h1 data-type=\"timeless 56px/-2.24px\">\n      <span>\n        <span>The esign canv s</span>\n        <span>for</span>\n        <span>and humans</span>\n      </span>\n    </h1>\n    <p>Kite is a design tool your AI agents and your team share: Claude, ChatGPT or Cursor design</p>\n    <div data-layout=\"flex gap-8px\">\n      <a data-layout=\"flex gap-6px\" data-cta=\"bg:#0d0d0d r:6px\">Download for Mac</a>\n    </div>\n  </div>\n  <div data-layout=\"flex gap-8px\">\n    <button data-layout=\"flex gap-8px\" data-cta=\"ghost r:6px\">\n      the launch video\n      <i>▶</i>\n      <b>Watch</b>\n    </button>\n  </div>\n</section>",
+      "vision": {
+        "archetype": "High-Contrast Centered Display Hero",
+        "summary": "Live-rendered hero from kite.new combining airy neutral stone/white surfaces (#f5f5f5) with disciplined timeless hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×900px, padding 0px 0px) using centered single-rail composition on a crisp editorial light #f5f5f5 canvas.",
+        "microDetails": [
+          "Display typography set in timeless at 56px (tracking -2.24px) paired with #08182c primary ink.",
+          "Zero-clutter structural framing with 6px radii and subtle #000000 hairlines.",
+          "GPU-friendly motion choreography (6 live WAAPI timelines, primary easing linear)."
+        ],
+        "agentRecreationPrompt": "Build a High-Contrast Centered Display Hero inspired by kite.new's hero architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #f5f5f5 with #08182c ink. Set the primary heading in timeless (56px, letter-spacing -2.24px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #0d0d0d strictly for the primary focal action.",
+        "visualCraftScore": 95,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents",
+        "productivity"
+      ]
+    },
+    {
       "id": "sec-treg-to-pricing",
       "siteUrl": "https://treg.to",
       "pageUrl": "https://treg.to/",
@@ -7751,6 +7841,113 @@
         "ai-agents",
         "fintech-saas",
         "productivity"
+      ]
+    },
+    {
+      "id": "sec-kite-new-pricing",
+      "siteUrl": "https://kite.new",
+      "pageUrl": "https://kite.new/",
+      "hostname": "kite.new",
+      "siteTitle": "Kite — the design canvas for AI agents and humans",
+      "kind": "pricing",
+      "capturedAt": "2026-12-16T05:28:28.109Z",
+      "screenshotUrl": "/section-vault/kite-new-pricing.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 934
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#f5f5f5",
+        "ink": "#08182c",
+        "accent": "#08182c",
+        "borderColor": "#2383e2",
+        "width": 1440,
+        "height": 934,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 48px",
+        "maxWidth": "1440px",
+        "radiusSample": "50%",
+        "headlineFont": "timeless",
+        "headlineSize": "28px",
+        "headlineTracking": "-0.84px",
+        "backdropFilter": "none",
+        "childCardCount": 12,
+        "ctaTexts": [],
+        "activeAnimations": []
+      },
+      "cleanDom": "<section>\n  <header>\n    <p>Details</p>\n    <h2 data-type=\"timeless 28px/-0.84px\">\n      The details, already there.\n      <span>Everything else a design tool needs, from the web on your board to every screen size, so n</span>\n    </h2>\n  </header>\n</section>",
+      "vision": {
+        "archetype": "12-Tier Transparent Pricing Matrix",
+        "summary": "Live-rendered pricing from kite.new combining airy neutral stone/white surfaces (#f5f5f5) with disciplined timeless hierarchy and 12 structured sub-modules.",
+        "layoutMechanics": "BLOCK container (1440×934px, padding 0px 48px) using 4-column composition on a crisp editorial light #f5f5f5 canvas.",
+        "microDetails": [
+          "Display typography set in timeless at 28px (tracking -0.84px) paired with #08182c primary ink.",
+          "Zero-clutter structural framing with 50% radii and subtle #2383e2 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a 12-Tier Transparent Pricing Matrix inspired by kite.new's pricing architecture: use a block wrapper (max-width 1440px, padding 0px 48px, gap normal) on background #f5f5f5 with #08182c ink. Set the primary heading in timeless (28px, letter-spacing -0.84px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #08182c strictly for the primary focal action.",
+        "visualCraftScore": 94,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents"
+      ]
+    },
+    {
+      "id": "sec-kite-new-bento-features",
+      "siteUrl": "https://kite.new",
+      "pageUrl": "https://kite.new/",
+      "hostname": "kite.new",
+      "siteTitle": "Kite — the design canvas for AI agents and humans",
+      "kind": "bento-features",
+      "capturedAt": "2026-12-16T05:28:30.789Z",
+      "screenshotUrl": "/section-vault/kite-new-bento-features.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 949
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#f5f5f5",
+        "ink": "#08182c",
+        "accent": "#08182c",
+        "borderColor": "rgba(0,0,0,0.08)",
+        "width": 1440,
+        "height": 949,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 48px",
+        "maxWidth": "1440px",
+        "radiusSample": "12px",
+        "headlineFont": "timeless",
+        "headlineSize": "28px",
+        "headlineTracking": "-0.84px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [],
+        "activeAnimations": []
+      },
+      "cleanDom": "<section>\n  <header>\n    <h2 data-type=\"timeless 28px/-0.84px\">Works with what you have. Your Mac, Chrome and Figma.</h2>\n    <p>Keep Kite in its own app, copy any web page from Chrome as layers, and bring frames in fro</p>\n  </header>\n  <a data-layout=\"flex gap-48px\">\n    <h3 data-layout=\"flex gap-15.8976px\" data-type=\"timeless 66px/-2.51712px\">Kite for Mac</h3>\n    <div>\n      <p>A tab per file, a mark on the tab an agent is working in, and requests that run with Claud</p>\n      <span>Download →</span>\n    </div>\n    <span data-layout=\"flex\">\n      <b data-layout=\"flex gap-15.8976px\">Kite for Mac</b>\n    </span>\n  </a>\n  <a data-layout=\"flex gap-48px\">\n    <h3 data-layout=\"flex gap-15.8976px\" data-type=\"timeless 66px/-2.51712px\">Kite for Windows</h3>\n    <div>\n      <p>A tab per file, a mark on the tab an agent is working in, and requests that run with Claud</p>\n      <span>Download →</span>\n    </div>\n    <span data-layout=\"flex\">\n      <b data-layout=\"flex gap-15.8976px\">Kite for Windows</b>\n    </span>\n  </a>\n  <a data-layout=\"flex gap-48px\">\n    <h3 data-layout=\"flex gap-15.8976px\" data-type=\"timeless 66px/-2.51712px\">Capture from Chrome</h3>\n    <div>\n      <p>Point at any web page, or a part of one, and click. Paste it in Kite and it comes in as fr</p>\n      <span>Add to Chrome →</span>\n    </div>\n    <span data-layout=\"flex\">\n      <b data-layout=\"flex gap-15.8976px\">Capture from Chrome</b>\n    </span>\n  </a>\n  <a data-layout=\"flex gap-48px\">\n    <h3 data-layout=\"flex gap-15.8976px\" data-type=\"timeless 66px/-2.51712px\">Import from Figma</h3>\n    <div>\n      <p>Paste frames from Figma as layers you can edit. Right-click any frame for Copy to Figma, a</p>\n      <span>See how →</span>\n    </div>\n    <span data-layout=\"flex\">\n      <b data-layout=\"flex gap-15.8976px\">Import from Figma</b>\n    </span>\n  </a>\n</section>",
+      "vision": {
+        "archetype": "Editorial Feature Showcase Split",
+        "summary": "Live-rendered bento-features from kite.new combining airy neutral stone/white surfaces (#f5f5f5) with disciplined timeless hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×949px, padding 0px 48px) using centered single-rail composition on a crisp editorial light #f5f5f5 canvas.",
+        "microDetails": [
+          "Display typography set in timeless at 28px (tracking -0.84px) paired with #08182c primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle rgba(0,0,0,0.08) hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Editorial Feature Showcase Split inspired by kite.new's bento-features architecture: use a block wrapper (max-width 1440px, padding 0px 48px, gap normal) on background #f5f5f5 with #08182c ink. Set the primary heading in timeless (28px, letter-spacing -0.84px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #08182c strictly for the primary focal action.",
+        "visualCraftScore": 94,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents",
+        "devtools"
       ]
     },
     {
@@ -13358,6 +13555,187 @@
       },
       "tags": [
         "ai-agents"
+      ]
+    },
+    {
+      "id": "sec-kite-new-navbar",
+      "siteUrl": "https://kite.new",
+      "pageUrl": "https://kite.new/",
+      "hostname": "kite.new",
+      "siteTitle": "Kite — the design canvas for AI agents and humans",
+      "kind": "navbar",
+      "capturedAt": "2026-12-16T05:28:24.046Z",
+      "screenshotUrl": "/section-vault/kite-new-navbar.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 64
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#f5f5f5",
+        "ink": "#737373",
+        "accent": "#0d0d0d",
+        "borderColor": "rgba(0,0,0,0.08)",
+        "width": 1440,
+        "height": 64,
+        "layoutMode": "flex",
+        "gridColumns": null,
+        "gap": "14px",
+        "padding": "0px 48px",
+        "maxWidth": "1440px",
+        "radiusSample": "6px",
+        "headlineFont": "timeless",
+        "headlineSize": "13px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 2,
+        "ctaTexts": [
+          "Kite",
+          "Product",
+          "Resources",
+          "ChangelogSee what's new in Kite."
+        ],
+        "activeAnimations": [
+          {
+            "name": "transition",
+            "duration": 650,
+            "easing": "ease"
+          },
+          {
+            "name": "transition",
+            "duration": 650,
+            "easing": "ease"
+          },
+          {
+            "name": "transition",
+            "duration": 650,
+            "easing": "ease"
+          },
+          {
+            "name": "transition",
+            "duration": 650,
+            "easing": "ease"
+          },
+          {
+            "name": "transition",
+            "duration": 650,
+            "easing": "ease"
+          },
+          {
+            "name": "transition",
+            "duration": 650,
+            "easing": "ease"
+          }
+        ]
+      },
+      "cleanDom": "<nav data-layout=\"flex gap-14px\">\n  <a data-layout=\"flex gap-7px\">\n    <span>Kite</span>\n  </a>\n  <a data-layout=\"flex gap-6px\" data-cta=\"ghost r:6px\">Log in</a>\n  <a data-layout=\"flex gap-6px\" data-cta=\"bg:#0d0d0d r:6px\">Download for Mac</a>\n</nav>",
+      "vision": {
+        "archetype": "Minimal Hairline Top Navigation Bar (64px)",
+        "summary": "Live-rendered navbar from kite.new combining airy neutral stone/white surfaces (#f5f5f5) with disciplined timeless hierarchy and 2 structured sub-modules.",
+        "layoutMechanics": "FLEX container (1440×64px, padding 0px 48px, gap 14px) using 2-column split composition on a crisp editorial light #f5f5f5 canvas.",
+        "microDetails": [
+          "Display typography set in timeless at 13px (tracking normal) paired with #737373 primary ink.",
+          "Zero-clutter structural framing with 6px radii and subtle rgba(0,0,0,0.08) hairlines.",
+          "GPU-friendly motion choreography (6 live WAAPI timelines, primary easing ease)."
+        ],
+        "agentRecreationPrompt": "Build a Minimal Hairline Top Navigation Bar (64px) inspired by kite.new's navbar architecture: use a flex wrapper (max-width 1440px, padding 0px 48px, gap 14px) on background #f5f5f5 with #737373 ink. Set the primary heading in timeless (13px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #0d0d0d strictly for the primary focal action.",
+        "visualCraftScore": 92,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents"
+      ]
+    },
+    {
+      "id": "sec-kite-new-cta-footer",
+      "siteUrl": "https://kite.new",
+      "pageUrl": "https://kite.new/",
+      "hostname": "kite.new",
+      "siteTitle": "Kite — the design canvas for AI agents and humans",
+      "kind": "cta-footer",
+      "capturedAt": "2026-12-16T05:28:33.054Z",
+      "screenshotUrl": "/section-vault/kite-new-cta-footer.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 413
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#f5f5f5",
+        "ink": "#0b0b0c",
+        "accent": "#0b0b0c",
+        "borderColor": "rgba(0,0,0,0.08)",
+        "width": 1440,
+        "height": 413,
+        "layoutMode": "grid",
+        "gridColumns": "2 tracks",
+        "gap": "96px normal",
+        "padding": "72px 48px",
+        "maxWidth": "1440px",
+        "radiusSample": "12px",
+        "headlineFont": "timeless",
+        "headlineSize": "13px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Download",
+          "Pricing",
+          "Changelog",
+          "Benchmark"
+        ],
+        "activeAnimations": [
+          {
+            "name": "kt-foot-in",
+            "duration": 200,
+            "easing": "linear"
+          },
+          {
+            "name": "kt-foot-in",
+            "duration": 200,
+            "easing": "linear"
+          },
+          {
+            "name": "kt-foot-draw",
+            "duration": 200,
+            "easing": "linear"
+          },
+          {
+            "name": "kt-foot-draw",
+            "duration": 200,
+            "easing": "linear"
+          },
+          {
+            "name": "kt-foot-draw",
+            "duration": 200,
+            "easing": "linear"
+          },
+          {
+            "name": "kt-foot-draw",
+            "duration": 200,
+            "easing": "linear"
+          }
+        ]
+      },
+      "cleanDom": "<footer data-layout=\"grid cols-2 gap-96px\">\n  <span data-layout=\"flex gap-8px\">464</span>\n  <div data-layout=\"grid cols-4 gap-normal\">\n    <ul data-layout=\"grid cols-1 gap-8px\">\n      <li>Product</li>\n      <li>\n        <a>Download</a>\n      </li>\n      <li>\n        <a>Pricing</a>\n      </li>\n      <li>\n        <a>Changelog</a>\n      </li>\n      <li>\n        <a>Benchmark</a>\n      </li>\n      <li>\n        <a>Kite Capture</a>\n      </li>\n    </ul>\n    <ul data-layout=\"grid cols-1 gap-8px\">\n      <li>Learn</li>\n      <li>\n        <a>Docs</a>\n      </li>\n      <li>\n        <a>Blog</a>\n      </li>\n      <li>\n        <a>Workflows</a>\n      </li>\n      <li>\n        <a>Compare</a>\n      </li>\n      <li>\n        <a>Alternatives</a>\n      </li>\n    </ul>\n    <ul data-layout=\"grid cols-1 gap-8px\">\n      <li>Company</li>\n      <li>\n        <a>About</a>\n      </li>\n      <li>\n        <a>Affiliates</a>\n      </li>\n      <li>\n        <a>Security</a>\n      </li>\n      <li>\n        <a>Privacy</a>\n      </li>\n      <li>\n        <a>Terms</a>\n      </li>\n    </ul>\n    <ul data-layout=\"grid cols-1 gap-8px\">\n      <li>Social</li>\n      <li>\n        <a>X</a>\n      </li>\n      <li>\n        <a>LinkedIn</a>\n      </li>\n      <li>\n        <a>YouTube</a>\n      </li>\n      <li>\n        <a>Instagram</a>\n      </li>\n    </ul>\n  </div>\n  <p>© Kite 2026</p>\n  <i>\n    <span>100</span>\n    <span>200</span>\n    <span>300</span>\n    <span>400</span>\n    <span>500</span>\n  </i>\n</footer>",
+      "vision": {
+        "archetype": "Architectural Conversion Band & Multi-Column Sitemap Footer",
+        "summary": "Live-rendered cta-footer from kite.new combining airy neutral stone/white surfaces (#f5f5f5) with disciplined timeless hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "GRID container (1440×413px, padding 72px 48px, gap 96px normal) using centered single-rail composition on a crisp editorial light #f5f5f5 canvas.",
+        "microDetails": [
+          "Display typography set in timeless at 13px (tracking normal) paired with #0b0b0c primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle rgba(0,0,0,0.08) hairlines.",
+          "GPU-friendly motion choreography (6 live WAAPI timelines, primary easing linear)."
+        ],
+        "agentRecreationPrompt": "Build a Architectural Conversion Band & Multi-Column Sitemap Footer inspired by kite.new's cta-footer architecture: use a grid wrapper (max-width 1440px, padding 72px 48px, gap 96px normal) on background #f5f5f5 with #0b0b0c ink. Set the primary heading in timeless (13px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #0b0b0c strictly for the primary focal action.",
+        "visualCraftScore": 92,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents",
+        "fintech-saas",
+        "docs",
+        "productivity"
       ]
     },
     {
@@ -19881,6 +20259,117 @@
       "tags": [
         "ai-agents",
         "fintech-saas"
+      ]
+    },
+    {
+      "id": "sec-atmos-earth-hero",
+      "siteUrl": "https://atmos.earth",
+      "pageUrl": "https://atmos.earth/",
+      "hostname": "atmos.earth",
+      "siteTitle": "Atmos",
+      "kind": "hero",
+      "capturedAt": "2026-12-16T05:28:21.946Z",
+      "screenshotUrl": "/section-vault/atmos-earth-hero.jpg",
+      "dimensions": {
+        "width": 1425,
+        "height": 900
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#ffffff",
+        "accent": "#ffffff",
+        "borderColor": "#ffffff",
+        "width": 1425,
+        "height": 900,
+        "layoutMode": "flex",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1425px",
+        "radiusSample": "12px",
+        "headlineFont": "SircaDisplay",
+        "headlineSize": "90px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [],
+        "activeAnimations": []
+      },
+      "cleanDom": "<section data-layout=\"flex column\">\n  <div data-layout=\"grid cols-12 gap-10px\">\n    <div data-layout=\"flex column gap-15px\">\n      <h1 data-type=\"SircaDisplay 90px/normal\">Laurie Santos: What Evolution Tells Us About Happiness</h1>\n    </div>\n  </div>\n</section>",
+      "vision": {
+        "archetype": "High-Contrast Centered Display Hero",
+        "summary": "Live-rendered hero from atmos.earth combining airy neutral stone/white surfaces (#ffffff) with disciplined SircaDisplay hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "FLEX container (1425×900px, padding 0px 0px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in SircaDisplay at 90px (tracking normal) paired with #ffffff primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle #ffffff hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a High-Contrast Centered Display Hero inspired by atmos.earth's hero architecture: use a flex wrapper (max-width 1425px, padding 0px 0px, gap normal) on background #ffffff with #ffffff ink. Set the primary heading in SircaDisplay (90px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #ffffff strictly for the primary focal action.",
+        "visualCraftScore": 89,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "modern-saas"
+      ]
+    },
+    {
+      "id": "sec-atmos-earth-cta-footer",
+      "siteUrl": "https://atmos.earth",
+      "pageUrl": "https://atmos.earth/",
+      "hostname": "atmos.earth",
+      "siteTitle": "Atmos",
+      "kind": "cta-footer",
+      "capturedAt": "2026-12-16T05:28:31.065Z",
+      "screenshotUrl": "/section-vault/atmos-earth-cta-footer.jpg",
+      "dimensions": {
+        "width": 1425,
+        "height": 1304
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#000000",
+        "ink": "#ffffff",
+        "accent": "#ffffff",
+        "borderColor": "#ffffff",
+        "width": 1425,
+        "height": 1304,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1425px",
+        "radiusSample": "12px",
+        "headlineFont": "ABCMonumentGroteskMono",
+        "headlineSize": "11px",
+        "headlineTracking": "0.22px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Stories",
+          "Podcast",
+          "Support Us",
+          "About"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<footer>\n  <div data-layout=\"grid cols-12 gap-30px\">\n    <div data-layout=\"flex column gap-30px\">\n      <div data-layout=\"flex gap-50px\">\n        <a>connect@atmos.earth</a>\n      </div>\n      <div data-layout=\"flex\">\n        <span>Website by</span>\n      </div>\n    </div>\n  </div>\n</footer>",
+      "vision": {
+        "archetype": "Architectural Conversion Band & Multi-Column Sitemap Footer",
+        "summary": "Live-rendered cta-footer from atmos.earth combining high-contrast obsidian surfaces (#000000) with disciplined ABCMonumentGroteskMono hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1425×1304px, padding 0px 0px) using centered single-rail composition on a deep low-glare dark #000000 canvas.",
+        "microDetails": [
+          "Display typography set in ABCMonumentGroteskMono at 11px (tracking 0.22px) paired with #ffffff primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle #ffffff hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Architectural Conversion Band & Multi-Column Sitemap Footer inspired by atmos.earth's cta-footer architecture: use a block wrapper (max-width 1425px, padding 0px 0px, gap normal) on background #000000 with #ffffff ink. Set the primary heading in ABCMonumentGroteskMono (11px, letter-spacing 0.22px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #ffffff strictly for the primary focal action.",
+        "visualCraftScore": 89,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "modern-saas"
       ]
     }
   ]
