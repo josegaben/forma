@@ -1,13 +1,13 @@
 {
-  "lastVisualScanAt": "2026-12-17T04:07:23.562Z",
+  "lastVisualScanAt": "2026-12-17T12:12:04.068Z",
   "visionEngine": "playwright-computed-geometry (set GEMINI_API_KEY for Gemini 4 Hydrogen Vision)",
-  "totalSections": 328,
+  "totalSections": 331,
   "countsByKind": {
     "pricing": 51,
     "bento-features": 42,
-    "hero": 90,
-    "cta-footer": 75,
-    "navbar": 70
+    "hero": 91,
+    "cta-footer": 76,
+    "navbar": 71
   },
   "sections": [
     {
@@ -13736,6 +13736,240 @@
         "fintech-saas",
         "docs",
         "productivity"
+      ]
+    },
+    {
+      "id": "sec-newgenre-studio-navbar",
+      "siteUrl": "https://www.newgenre.studio",
+      "pageUrl": "https://www.newgenre.studio/",
+      "hostname": "newgenre.studio",
+      "siteTitle": "New Genre — Branding & Web Design Studio, London & SF",
+      "kind": "navbar",
+      "capturedAt": "2026-12-17T12:11:59.098Z",
+      "screenshotUrl": "/section-vault/newgenre-studio-navbar.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 124
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#141413",
+        "accent": "#141413",
+        "borderColor": "rgba(0,0,0,0.08)",
+        "width": 1440,
+        "height": 124,
+        "layoutMode": "flex",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 64px",
+        "maxWidth": "1440px",
+        "radiusSample": "8px",
+        "headlineFont": "saans",
+        "headlineSize": "16px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Work",
+          "Services",
+          "News",
+          "About"
+        ],
+        "activeAnimations": [
+          {
+            "name": "transition",
+            "duration": 300,
+            "easing": "cubic-bezier(0.455, 0.03, 0.515, 0.955)"
+          },
+          {
+            "name": "transition",
+            "duration": 300,
+            "easing": "cubic-bezier(0.455, 0.03, 0.515, 0.955)"
+          },
+          {
+            "name": "transition",
+            "duration": 300,
+            "easing": "cubic-bezier(0.455, 0.03, 0.515, 0.955)"
+          },
+          {
+            "name": "transition",
+            "duration": 300,
+            "easing": "cubic-bezier(0.455, 0.03, 0.515, 0.955)"
+          },
+          {
+            "name": "transition",
+            "duration": 300,
+            "easing": "cubic-bezier(0.455, 0.03, 0.515, 0.955)"
+          },
+          {
+            "name": "transition",
+            "duration": 300,
+            "easing": "cubic-bezier(0.455, 0.03, 0.515, 0.955)"
+          }
+        ]
+      },
+      "cleanDom": "",
+      "vision": {
+        "archetype": "Minimal Hairline Top Navigation Bar (124px)",
+        "summary": "Live-rendered navbar from newgenre.studio combining airy neutral stone/white surfaces (#ffffff) with disciplined saans hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "FLEX container (1440×124px, padding 0px 64px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in saans at 16px (tracking normal) paired with #141413 primary ink.",
+          "Zero-clutter structural framing with 8px radii and subtle rgba(0,0,0,0.08) hairlines.",
+          "GPU-friendly motion choreography (6 live WAAPI timelines, primary easing cubic-bezier(0.455, 0.03, 0.515, 0.955))."
+        ],
+        "agentRecreationPrompt": "Build a Minimal Hairline Top Navigation Bar (124px) inspired by newgenre.studio's navbar architecture: use a flex wrapper (max-width 1440px, padding 0px 64px, gap normal) on background #ffffff with #141413 ink. Set the primary heading in saans (16px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #141413 strictly for the primary focal action.",
+        "visualCraftScore": 92,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "modern-saas"
+      ]
+    },
+    {
+      "id": "sec-newgenre-studio-hero",
+      "siteUrl": "https://www.newgenre.studio",
+      "pageUrl": "https://www.newgenre.studio/",
+      "hostname": "newgenre.studio",
+      "siteTitle": "New Genre — Branding & Web Design Studio, London & SF",
+      "kind": "hero",
+      "capturedAt": "2026-12-17T12:11:59.369Z",
+      "screenshotUrl": "/section-vault/newgenre-studio-hero.jpg",
+      "dimensions": {
+        "width": 1312,
+        "height": 772
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#141413",
+        "accent": "#141413",
+        "borderColor": "rgba(0,0,0,0.08)",
+        "width": 1312,
+        "height": 772,
+        "layoutMode": "flex",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "128px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "9999.01px",
+        "headlineFont": "saans",
+        "headlineSize": "16px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Our work",
+          "Our work"
+        ],
+        "activeAnimations": [
+          {
+            "name": "transition",
+            "duration": 600,
+            "easing": "cubic-bezier(0.455, 0.03, 0.515, 0.955)"
+          },
+          {
+            "name": "transition",
+            "duration": 600,
+            "easing": "cubic-bezier(0.455, 0.03, 0.515, 0.955)"
+          },
+          {
+            "name": "transition",
+            "duration": 600,
+            "easing": "cubic-bezier(0.455, 0.03, 0.515, 0.955)"
+          },
+          {
+            "name": "transition",
+            "duration": 600,
+            "easing": "cubic-bezier(0.455, 0.03, 0.515, 0.955)"
+          },
+          {
+            "name": "hero-word-in",
+            "duration": 600,
+            "easing": "linear"
+          },
+          {
+            "name": "hero-word-in",
+            "duration": 600,
+            "easing": "linear"
+          }
+        ]
+      },
+      "cleanDom": "<div data-layout=\"flex column\">\n  <div>\n    <h1 data-layout=\"flex gap-4px\" data-type=\"saans 16px/normal\">\n      <span>New</span>\n      <span>Genre</span>\n      <span>is</span>\n      <span>a</span>\n      <span>global</span>\n      <span>design</span>\n    </h1>\n    <div data-layout=\"flex gap-4px\">\n      <span>A</span>\n      <span>branding,</span>\n      <span>product</span>\n      <span>and</span>\n      <span>web</span>\n      <span>design</span>\n    </div>\n  </div>\n  <div>\n    <span>\n      <a data-layout=\"inline-flex\" data-cta=\"ghost r:9999.01px\">Our work</a>\n    </span>\n    <span>\n      <a data-layout=\"flex\" data-cta=\"ghost r:9999.01px\">Our work</a>\n    </span>\n  </div>\n</div>",
+      "vision": {
+        "archetype": "High-Contrast Centered Display Hero",
+        "summary": "Live-rendered hero from newgenre.studio combining airy neutral stone/white surfaces (#ffffff) with disciplined saans hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "FLEX container (1312×772px, padding 128px 0px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in saans at 16px (tracking normal) paired with #141413 primary ink.",
+          "Zero-clutter structural framing with 9999.01px radii and subtle rgba(0,0,0,0.08) hairlines.",
+          "GPU-friendly motion choreography (6 live WAAPI timelines, primary easing cubic-bezier(0.455, 0.03, 0.515, 0.955))."
+        ],
+        "agentRecreationPrompt": "Build a High-Contrast Centered Display Hero inspired by newgenre.studio's hero architecture: use a flex wrapper (max-width 1440px, padding 128px 0px, gap normal) on background #ffffff with #141413 ink. Set the primary heading in saans (16px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #141413 strictly for the primary focal action.",
+        "visualCraftScore": 92,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "modern-saas"
+      ]
+    },
+    {
+      "id": "sec-newgenre-studio-cta-footer",
+      "siteUrl": "https://www.newgenre.studio",
+      "pageUrl": "https://www.newgenre.studio/",
+      "hostname": "newgenre.studio",
+      "siteTitle": "New Genre — Branding & Web Design Studio, London & SF",
+      "kind": "cta-footer",
+      "capturedAt": "2026-12-17T12:11:59.775Z",
+      "screenshotUrl": "/section-vault/newgenre-studio-cta-footer.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 2763
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#141413",
+        "accent": "#141413",
+        "borderColor": "rgba(0,0,0,0.08)",
+        "width": 1440,
+        "height": 2763,
+        "layoutMode": "flex",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "16px",
+        "headlineFont": "saans",
+        "headlineSize": "32px",
+        "headlineTracking": "-0.32px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Work with us",
+          "london@newgenre.studio",
+          "+44 20 4572 6788",
+          "sf@newgenre.studio"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<footer data-layout=\"flex column\">\n      <video width=\"900\" height=\"900\" alt=\"visual-asset\" />\n</footer>",
+      "vision": {
+        "archetype": "Architectural Conversion Band & Multi-Column Sitemap Footer",
+        "summary": "Live-rendered cta-footer from newgenre.studio combining airy neutral stone/white surfaces (#ffffff) with disciplined saans hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "FLEX container (1440×2763px, padding 0px 0px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in saans at 32px (tracking -0.32px) paired with #141413 primary ink.",
+          "Zero-clutter structural framing with 16px radii and subtle rgba(0,0,0,0.08) hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Architectural Conversion Band & Multi-Column Sitemap Footer inspired by newgenre.studio's cta-footer architecture: use a flex wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #ffffff with #141413 ink. Set the primary heading in saans (32px, letter-spacing -0.32px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #141413 strictly for the primary focal action.",
+        "visualCraftScore": 92,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "modern-saas"
       ]
     },
     {
