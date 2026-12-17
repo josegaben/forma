@@ -1,5 +1,5 @@
 {
-  "lastCrawlAt": "2026-12-17T12:11:33.387Z",
+  "lastCrawlAt": "2026-12-17T21:40:35.418Z",
   "totalIndexed": 64,
   "galleriesMonitored": [
     "deadsimplesites.com",
@@ -23,7 +23,7 @@
       "title": "Trigger.dev | Open source platform for durable AI agents",
       "description": "Trigger.dev is the open source platform for durable AI agents and workflows in TypeScript. Long-running tasks with retries, queues, and LLM observability.",
       "sourceGallery": "21st.dev",
-      "scrapedAt": "2026-12-17T12:11:28.304Z",
+      "scrapedAt": "2026-12-17T21:40:29.901Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -83,7 +83,7 @@
       "title": "Mintlify - The documentation platform for agents",
       "description": "Self-updating documentation for startups, enterprises, and agents.",
       "sourceGallery": "curated.design",
-      "scrapedAt": "2026-12-17T12:11:26.944Z",
+      "scrapedAt": "2026-12-17T21:40:28.660Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -145,7 +145,7 @@
       "title": "Stripe | Financial Infrastructure to Grow Your Revenue",
       "description": "Stripe is a financial services platform that helps all types of businesses accept payments, build flexible billing models, and manage money movement.",
       "sourceGallery": "awwwards.com",
-      "scrapedAt": "2026-12-17T12:11:26.361Z",
+      "scrapedAt": "2026-12-17T21:40:28.260Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -206,7 +206,7 @@
       "title": "Clerk | Auth and User Management for Humans and Agents",
       "description": "The complete identity layer for web, mobile, and agent-native apps. Sign-in, user management, organizations, and agent authentication, with prebuilt UI.",
       "sourceGallery": "21st.dev",
-      "scrapedAt": "2026-12-17T12:11:27.626Z",
+      "scrapedAt": "2026-12-17T21:40:29.272Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -267,7 +267,7 @@
       "title": "AI Coding Agent for Building Ambitious Software | Cursor",
       "description": "Built to make you extraordinarily productive, agents turn ideas into code. Accelerate development by handing off tasks to Cursor.",
       "sourceGallery": "godly.website",
-      "scrapedAt": "2026-12-17T12:11:27.693Z",
+      "scrapedAt": "2026-12-17T21:40:29.220Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -328,7 +328,7 @@
       "title": "Cosmos",
       "description": "Your space for inspiration",
       "sourceGallery": "curated.design",
-      "scrapedAt": "2026-12-17T12:11:29.346Z",
+      "scrapedAt": "2026-12-17T21:40:30.810Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -390,7 +390,7 @@
       "title": "Neon — Postgres backends for apps and agents",
       "description": "The backend for apps and agents. Build with Lakebase Postgres, Auth, Functions, Storage, and an AI Gateway: instant, branchable, serverless.",
       "sourceGallery": "darkmodedesign.com",
-      "scrapedAt": "2026-12-17T12:11:29.255Z",
+      "scrapedAt": "2026-12-17T21:40:30.860Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -569,7 +569,7 @@
       "title": "Daylight | A More Caring Computer",
       "description": "Daylight Computer (DC1) is a new kind of calm computer, designed for deep work and health.",
       "sourceGallery": "godly.website",
-      "scrapedAt": "2026-12-17T12:11:26.318Z",
+      "scrapedAt": "2026-12-17T21:40:28.155Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -630,7 +630,7 @@
       "title": "PlanetScale - the world’s fastest and most scalable cloud hosting for Vi",
       "description": "PlanetScale offers the world’s fastest and most scalable cloud hosting for Vitess, Neki, and Postgres.",
       "sourceGallery": "landings.dev",
-      "scrapedAt": "2026-12-17T12:11:27.339Z",
+      "scrapedAt": "2026-12-17T21:40:29.138Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -672,7 +672,7 @@
       "title": "Agentic Infrastructure - Vercel",
       "description": "The autonomous stack for every app and agent.",
       "sourceGallery": "a1.gallery",
-      "scrapedAt": "2026-12-17T12:11:26.229Z",
+      "scrapedAt": "2026-12-17T21:40:28.083Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -734,7 +734,7 @@
       "title": "Zed — Your last next editor",
       "description": "Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
       "sourceGallery": "deadsimplesites.com",
-      "scrapedAt": "2026-12-17T12:11:25.539Z",
+      "scrapedAt": "2026-12-17T21:40:27.330Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -794,7 +794,7 @@
       "title": "Supabase | The Postgres Development Platform",
       "description": "Build production-grade applications with a Postgres database, Authentication, instant APIs, Realtime, Functions, Storage and Vector embeddings. Start for free.",
       "sourceGallery": "darkmodedesign.com",
-      "scrapedAt": "2026-12-17T12:11:26.191Z",
+      "scrapedAt": "2026-12-17T21:40:28.105Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -856,7 +856,7 @@
       "title": "Liveblocks | Realtime and sync for the agentic web",
       "description": "Liveblocks provides the infrastructure to handle concurrent edits on shared data, so people and AI agents can collaborate without breaking your app.",
       "sourceGallery": "21st.dev",
-      "scrapedAt": "2026-12-17T12:11:29.127Z",
+      "scrapedAt": "2026-12-17T21:40:30.970Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -1216,7 +1216,7 @@
       "title": "Dub - The Modern Link Attribution Platform",
       "description": "Dub is the modern link attribution platform for short links, conversion tracking, and affiliate programs.",
       "sourceGallery": "landings.dev",
-      "scrapedAt": "2026-12-17T12:11:25.463Z",
+      "scrapedAt": "2026-12-17T21:40:27.155Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -1629,7 +1629,7 @@
       "title": "CodeWall — Offensively Good Security",
       "description": "Every enterprise deserves an attacker of its own. CodeWall’s autonomous attack agents keep looking for a way in, share what they learn and prove where it leads.",
       "sourceGallery": "darkmodedesign.com",
-      "scrapedAt": "2026-12-17T12:11:29.815Z",
+      "scrapedAt": "2026-12-17T21:40:31.626Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -2176,7 +2176,7 @@
       "title": "Umami Cloud",
       "description": "Extracted design & motion genome from cloud.umami.is",
       "sourceGallery": "minimal.gallery",
-      "scrapedAt": "2026-12-17T12:11:31.246Z",
+      "scrapedAt": "2026-12-17T21:40:33.246Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -2237,7 +2237,7 @@
       "title": "Atmos",
       "description": "Atmos is a nonprofit media organization focused on the cross-pollination of climate and culture, delivering award-winning journalism and creative storytelling.",
       "sourceGallery": "footer.design",
-      "scrapedAt": "2026-12-17T12:11:31.116Z",
+      "scrapedAt": "2026-12-17T21:40:31.499Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -2297,7 +2297,7 @@
       "title": "Kite — the design canvas for AI agents and humans",
       "description": "Kite is an AI design tool your agents work in: Claude, ChatGPT or Cursor design on one canvas with your team, in your design system. Free to start.",
       "sourceGallery": "a1.gallery",
-      "scrapedAt": "2026-12-17T12:11:31.408Z",
+      "scrapedAt": "2026-12-17T21:40:35.150Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -2359,7 +2359,7 @@
       "title": "New Genre — Branding &amp; Web Design Studio, London &amp; SF",
       "description": "Independent branding and web design studio in London and San Francisco. Strategy, identity, product design and the code that ships it, for ambitious teams.",
       "sourceGallery": "darkmodedesign.com",
-      "scrapedAt": "2026-12-17T12:11:30.761Z",
+      "scrapedAt": "2026-12-17T21:40:32.688Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -2402,7 +2402,6 @@
       ],
       "keyframes": [
         "marquee-x",
-        "carousel-segment-fill",
         "hero-word-in",
         "headline-word-fade",
         "spin",
@@ -2761,7 +2760,7 @@
       "title": "Scootch — Design QA inspector for agent-built React apps",
       "description": "Scootch is a free, open source design inspector for React. Tweak spacing, type, colour and more in the browser against your tokens, and hand the notes to your A",
       "sourceGallery": "footer.design",
-      "scrapedAt": "2026-12-17T12:11:31.223Z",
+      "scrapedAt": "2026-12-17T21:40:33.267Z",
       "craftScore": 98,
       "grade": "A+",
       "strengths": [
@@ -3163,7 +3162,7 @@
       "title": "Midday — The business stack for modern founders",
       "description": "Invoicing, automatic reconciliation, time tracking, documents, and financial exports in one place. The business stack that replaces the tools you&#x27;ve outgro",
       "sourceGallery": "godly.website",
-      "scrapedAt": "2026-12-17T12:11:26.090Z",
+      "scrapedAt": "2026-12-17T21:40:28.044Z",
       "craftScore": 96,
       "grade": "A+",
       "strengths": [
@@ -3221,7 +3220,7 @@
       "title": "Emil Kowalski",
       "description": "Design engineer working on AI for UI.",
       "sourceGallery": "a1.gallery",
-      "scrapedAt": "2026-12-17T12:11:27.842Z",
+      "scrapedAt": "2026-12-17T21:40:29.406Z",
       "craftScore": 96,
       "grade": "A+",
       "strengths": [
@@ -3279,7 +3278,7 @@
       "title": "One Page Love — One Page Website Inspiration and Templates",
       "description": "One Page Love is a One Page website design gallery showcasing the best Single Page websites, templates and resources.",
       "sourceGallery": "onepagelove.com",
-      "scrapedAt": "2026-12-17T12:11:31.503Z",
+      "scrapedAt": "2026-12-17T21:40:33.503Z",
       "craftScore": 96,
       "grade": "A+",
       "strengths": [
@@ -3335,7 +3334,7 @@
       "title": "Bryn Taylor · Freelance Product &amp; Website Designer",
       "description": "Freelance product &amp; website designer with 12+ years experience. Worked with Monzo, Pleo, Mastercard &amp; Trustpilot. Based in Copenhagen, available worldwi",
       "sourceGallery": "a1.gallery",
-      "scrapedAt": "2026-12-17T12:11:31.212Z",
+      "scrapedAt": "2026-12-17T21:40:35.417Z",
       "craftScore": 96,
       "grade": "A+",
       "strengths": [
@@ -3613,7 +3612,7 @@
       "title": "Railway | The all-in-one intelligent cloud provider",
       "description": "Railway is a full-stack cloud for deploying web apps, servers, databases, and more with automatic scaling, monitoring, and security.",
       "sourceGallery": "darkmodedesign.com",
-      "scrapedAt": "2026-12-17T12:11:27.579Z",
+      "scrapedAt": "2026-12-17T21:40:29.401Z",
       "craftScore": 95,
       "grade": "A+",
       "strengths": [
@@ -3626,14 +3625,14 @@
       ],
       "mode": "dark",
       "bg": "#000",
-      "ink": "#fff",
-      "accent": "#13111c",
+      "ink": "#f7f7f8",
+      "accent": "#a78bfe",
       "palette": [
+        "#a78bfe",
+        "#75aeb1",
         "#000",
-        "#fff",
-        "#13111c",
-        "#7156aa",
-        "#08070c"
+        "#8da2cf",
+        "#c890a3"
       ],
       "primaryFont": "Inter Tight",
       "primaryEasing": "cubic-bezier(.4,0,.2,1)",
@@ -3674,7 +3673,7 @@
       "title": "Resend · Email for developers",
       "description": "The best way to reach humans instead of spam folders. Deliver transactional and marketing emails at scale.",
       "sourceGallery": "darkmodedesign.com",
-      "scrapedAt": "2026-12-17T12:11:25.413Z",
+      "scrapedAt": "2026-12-17T21:40:27.187Z",
       "craftScore": 95,
       "grade": "A+",
       "strengths": [
