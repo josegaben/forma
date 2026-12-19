@@ -1,13 +1,13 @@
 {
-  "lastVisualScanAt": "2026-12-18T21:29:32.976Z",
+  "lastVisualScanAt": "2026-12-19T03:24:51.121Z",
   "visionEngine": "playwright-computed-geometry (set GEMINI_API_KEY for Gemini 4 Hydrogen Vision)",
-  "totalSections": 331,
+  "totalSections": 336,
   "countsByKind": {
-    "pricing": 51,
-    "bento-features": 42,
-    "hero": 91,
-    "cta-footer": 76,
-    "navbar": 71
+    "pricing": 52,
+    "bento-features": 43,
+    "hero": 92,
+    "cta-footer": 77,
+    "navbar": 72
   },
   "sections": [
     {
@@ -1580,6 +1580,90 @@
         "ai-agents",
         "devtools",
         "productivity"
+      ]
+    },
+    {
+      "id": "sec-belowboil-com-bento-features",
+      "siteUrl": "https://belowboil.com",
+      "pageUrl": "https://belowboil.com/",
+      "hostname": "belowboil.com",
+      "siteTitle": "Below Boil: see what your AI agents are worth | Sedge Labs",
+      "kind": "bento-features",
+      "capturedAt": "2026-12-19T03:24:46.696Z",
+      "screenshotUrl": "/section-vault/belowboil-com-bento-features.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 718
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#1d1d1f",
+        "accent": "#1d1d1f",
+        "borderColor": "#1d1d1f",
+        "width": 1440,
+        "height": 718,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "100px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "12px",
+        "headlineFont": "-apple-system",
+        "headlineSize": "48px",
+        "headlineTracking": "-1.44px",
+        "backdropFilter": "none",
+        "childCardCount": 3,
+        "ctaTexts": [],
+        "activeAnimations": [
+          {
+            "name": "sw-pulse",
+            "duration": 2200,
+            "easing": "linear"
+          },
+          {
+            "name": "sw-count",
+            "duration": 14000,
+            "easing": "linear"
+          },
+          {
+            "name": "sw-pulse",
+            "duration": 2200,
+            "easing": "linear"
+          },
+          {
+            "name": "sw-count",
+            "duration": 11000,
+            "easing": "linear"
+          },
+          {
+            "name": "sw-count",
+            "duration": 17000,
+            "easing": "linear"
+          },
+          {
+            "name": "sw-pulse",
+            "duration": 2200,
+            "easing": "linear"
+          }
+        ]
+      },
+      "cleanDom": "<section>\n  <div>\n    <h2 data-type=\"-apple-system 48px/-1.44px\">Agents work out of sight.</h2>\n    <div>\n        <p>tokens</p>\n        <p>tokens</p>\n        <p>tokens</p>\n        <p>tokens</p>\n        <p>tokens</p>\n      <span>+1.2K</span>\n    </div>\n    <ul data-layout=\"grid cols-3 gap-20px\">\n      <li>Ten chats open, and you can't tell which one is still working.</li>\n      <li>Your limit runs out midweek and nothing says why.</li>\n      <li>You pay for a plan every month and can't tell what you got for it.</li>\n    </ul>\n  </div>\n</section>",
+      "vision": {
+        "archetype": "Modular 3-Cell Bento Architecture",
+        "summary": "Live-rendered bento-features from belowboil.com combining airy neutral stone/white surfaces (#ffffff) with disciplined -apple-system hierarchy and 3 structured sub-modules.",
+        "layoutMechanics": "BLOCK container (1440×718px, padding 100px 0px) using 3-column composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in -apple-system at 48px (tracking -1.44px) paired with #1d1d1f primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle #1d1d1f hairlines.",
+          "GPU-friendly motion choreography (6 live WAAPI timelines, primary easing linear)."
+        ],
+        "agentRecreationPrompt": "Build a Modular 3-Cell Bento Architecture inspired by belowboil.com's bento-features architecture: use a block wrapper (max-width 1440px, padding 100px 0px, gap normal) on background #ffffff with #1d1d1f ink. Set the primary heading in -apple-system (48px, letter-spacing -1.44px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #1d1d1f strictly for the primary focal action.",
+        "visualCraftScore": 97,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents"
       ]
     },
     {
@@ -4171,6 +4255,134 @@
       "tags": [
         "ai-agents",
         "productivity"
+      ]
+    },
+    {
+      "id": "sec-belowboil-com-navbar",
+      "siteUrl": "https://belowboil.com",
+      "pageUrl": "https://belowboil.com/",
+      "hostname": "belowboil.com",
+      "siteTitle": "Below Boil: see what your AI agents are worth | Sedge Labs",
+      "kind": "navbar",
+      "capturedAt": "2026-12-19T03:24:34.441Z",
+      "screenshotUrl": "/section-vault/belowboil-com-navbar.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 53
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#fbfbfd",
+        "ink": "#1d1d1f",
+        "accent": "#0071e3",
+        "borderColor": "#1d1d1f",
+        "width": 1440,
+        "height": 53,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "50%",
+        "headlineFont": "-apple-system",
+        "headlineSize": "17px",
+        "headlineTracking": "-0.374px",
+        "backdropFilter": "saturate(1.8) blur(20px)",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Below Boil",
+          "Features",
+          "Privacy",
+          "Install"
+        ],
+        "activeAnimations": [
+          {
+            "name": "btn-pulse-small",
+            "duration": 2400,
+            "easing": "linear"
+          }
+        ]
+      },
+      "cleanDom": "<header>\n  <div data-layout=\"flex gap-24px\">\n    <a data-layout=\"flex gap-8px\">\n      <img width=\"24\" height=\"24\" alt=\"visual-asset\" />\n      <span>Below Boil</span>\n    </a>\n    <nav data-layout=\"flex gap-22px\">\n      <a>Features</a>\n      <a>Privacy</a>\n      <a>Install</a>\n      <a>Updates</a>\n      <a>Feedback</a>\n    </nav>\n    <a data-layout=\"flex\" data-cta=\"bg:#0071e3 r:980px\">Install</a>\n  </div>\n</header>",
+      "vision": {
+        "archetype": "Translucent Frosted Header Rail (53px)",
+        "summary": "Live-rendered navbar from belowboil.com combining airy neutral stone/white surfaces (#fbfbfd) with disciplined -apple-system hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×53px, padding 0px 0px) using centered single-rail composition on a crisp editorial light #fbfbfd canvas.",
+        "microDetails": [
+          "Display typography set in -apple-system at 17px (tracking -0.374px) paired with #1d1d1f primary ink.",
+          "Optical depth via saturate(1.8) blur(20px) glass layer and hairline #1d1d1f dividers.",
+          "GPU-friendly motion choreography (1 live WAAPI timelines, primary easing linear)."
+        ],
+        "agentRecreationPrompt": "Build a Translucent Frosted Header Rail (53px) inspired by belowboil.com's navbar architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #fbfbfd with #1d1d1f ink. Set the primary heading in -apple-system (17px, letter-spacing -0.374px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #0071e3 strictly for the primary focal action.",
+        "visualCraftScore": 95,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents"
+      ]
+    },
+    {
+      "id": "sec-belowboil-com-hero",
+      "siteUrl": "https://belowboil.com",
+      "pageUrl": "https://belowboil.com/",
+      "hostname": "belowboil.com",
+      "siteTitle": "Below Boil: see what your AI agents are worth | Sedge Labs",
+      "kind": "hero",
+      "capturedAt": "2026-12-19T03:24:38.283Z",
+      "screenshotUrl": "/section-vault/belowboil-com-hero.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 1669
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#1d1d1f",
+        "accent": "#0071e3",
+        "borderColor": "#000000",
+        "width": 1440,
+        "height": 1669,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "72px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "980px",
+        "headlineFont": "-apple-system",
+        "headlineSize": "80px",
+        "headlineTracking": "-3.2px",
+        "backdropFilter": "none",
+        "childCardCount": 12,
+        "ctaTexts": [
+          "Download for Mac",
+          "What it reads",
+          "Tokens today",
+          "Token history"
+        ],
+        "activeAnimations": [
+          {
+            "name": "btn-pulse",
+            "duration": 2400,
+            "easing": "linear"
+          }
+        ]
+      },
+      "cleanDom": "<section>\n  <div>\n    <img width=\"96\" height=\"96\" alt=\"visual-asset\" />\n    <p>\n      <span>Below Boil</span>\n    </p>\n    <h1 data-type=\"-apple-system 80px/-3.2px\">\n      <span>See</span>\n      <span>how</span>\n      <span>your</span>\n      <span>AI</span>\n      <span>agents</span>\n      <span>really</span>\n    </h1>\n    <p>Your agents, your tokens and your Mac, in one free menu bar app.</p>\n    <ul data-layout=\"flex gap-10px\">\n      <li>Every chat by name, busy or idle</li>\n      <li>Tokens and what your Claude plan is worth</li>\n      <li>The habits that burn your usage</li>\n      <li>How your Mac is handling the load</li>\n      <li>The apps and processes behind it</li>\n    </ul>\n    <div data-layout=\"flex gap-14px\">\n      <a data-layout=\"flex\" data-cta=\"bg:#0071e3 r:980px\">Download for Mac</a>\n      <a>What it reads</a>\n    </div>\n  </div>\n</section>",
+      "vision": {
+        "archetype": "Asymmetric Split Editorial Hero (4-column)",
+        "summary": "Live-rendered hero from belowboil.com combining airy neutral stone/white surfaces (#ffffff) with disciplined -apple-system hierarchy and 12 structured sub-modules.",
+        "layoutMechanics": "BLOCK container (1440×1669px, padding 72px 0px) using 4-column composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in -apple-system at 80px (tracking -3.2px) paired with #1d1d1f primary ink.",
+          "Zero-clutter structural framing with 980px radii and subtle #000000 hairlines.",
+          "GPU-friendly motion choreography (1 live WAAPI timelines, primary easing linear)."
+        ],
+        "agentRecreationPrompt": "Build a Asymmetric Split Editorial Hero (4-column) inspired by belowboil.com's hero architecture: use a block wrapper (max-width 1440px, padding 72px 0px, gap normal) on background #ffffff with #1d1d1f ink. Set the primary heading in -apple-system (80px, letter-spacing -3.2px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #0071e3 strictly for the primary focal action.",
+        "visualCraftScore": 95,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents"
       ]
     },
     {
@@ -7948,6 +8160,62 @@
       "tags": [
         "ai-agents",
         "devtools"
+      ]
+    },
+    {
+      "id": "sec-belowboil-com-pricing",
+      "siteUrl": "https://belowboil.com",
+      "pageUrl": "https://belowboil.com/",
+      "hostname": "belowboil.com",
+      "siteTitle": "Below Boil: see what your AI agents are worth | Sedge Labs",
+      "kind": "pricing",
+      "capturedAt": "2026-12-19T03:24:42.998Z",
+      "screenshotUrl": "/section-vault/belowboil-com-pricing.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 929
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#1d1d1f",
+        "accent": "#0a64d8",
+        "borderColor": "#000000",
+        "width": 1440,
+        "height": 929,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "100px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "14px",
+        "headlineFont": "-apple-system",
+        "headlineSize": "48px",
+        "headlineTracking": "-1.44px",
+        "backdropFilter": "none",
+        "childCardCount": 1,
+        "ctaTexts": [
+          "7 days",
+          "30 days"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<section>\n  <div>\n    <h2 data-type=\"-apple-system 48px/-1.44px\">How much value are you getting from your plan?</h2>\n    <div data-layout=\"grid cols-2 gap-56px\">\n      <p>\n        adds up every token your agents use, by model and by day, and shows what that work would h\n        <span>Below Boil</span>\n      </p>\n    </div>\n  </div>\n</section>",
+      "vision": {
+        "archetype": "Structured Usage & Plan Comparison Grid",
+        "summary": "Live-rendered pricing from belowboil.com combining airy neutral stone/white surfaces (#ffffff) with disciplined -apple-system hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×929px, padding 100px 0px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in -apple-system at 48px (tracking -1.44px) paired with #1d1d1f primary ink.",
+          "Zero-clutter structural framing with 14px radii and subtle #000000 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Structured Usage & Plan Comparison Grid inspired by belowboil.com's pricing architecture: use a block wrapper (max-width 1440px, padding 100px 0px, gap normal) on background #ffffff with #1d1d1f ink. Set the primary heading in -apple-system (48px, letter-spacing -1.44px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #0a64d8 strictly for the primary focal action.",
+        "visualCraftScore": 94,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents"
       ]
     },
     {
@@ -13970,6 +14238,63 @@
       },
       "tags": [
         "modern-saas"
+      ]
+    },
+    {
+      "id": "sec-belowboil-com-cta-footer",
+      "siteUrl": "https://belowboil.com",
+      "pageUrl": "https://belowboil.com/",
+      "hostname": "belowboil.com",
+      "siteTitle": "Below Boil: see what your AI agents are worth | Sedge Labs",
+      "kind": "cta-footer",
+      "capturedAt": "2026-12-19T03:24:51.034Z",
+      "screenshotUrl": "/section-vault/belowboil-com-cta-footer.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 277
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#f5f5f7",
+        "ink": "#1d1d1f",
+        "accent": "#0071e3",
+        "borderColor": "#d2d2d7",
+        "width": 1440,
+        "height": 277,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "56px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "980px",
+        "headlineFont": "-apple-system",
+        "headlineSize": "24px",
+        "headlineTracking": "-0.6px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "hello@sedgelabs.dev",
+          "Privacy policy"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<footer>\n  <div>\n    <div data-layout=\"flex gap-20px\">\n      <div>\n        <h2 data-type=\"-apple-system 24px/-0.6px\">Feedback</h2>\n        <p>Email us about bugs, or about anything you would want it to show. For a bug, include your </p>\n      </div>\n      <a data-layout=\"flex\" data-cta=\"bg:#0071e3 r:980px\">hello@sedgelabs.dev</a>\n    </div>\n    <div data-layout=\"flex gap-8px\">\n      <span>\n        is made by Sedge Labs, Dubai.\n        <span>Below Boil</span>\n      </span>\n      <span>\n        <a>Privacy policy</a>\n      </span>\n      <span>© 2026 Sedge Labs</span>\n    </div>\n    <p>Not affiliated with Anthropic or Apple. Claude Code is a product of Anthropic. macOS and A</p>\n  </div>\n</footer>",
+      "vision": {
+        "archetype": "Architectural Conversion Band & Multi-Column Sitemap Footer",
+        "summary": "Live-rendered cta-footer from belowboil.com combining airy neutral stone/white surfaces (#f5f5f7) with disciplined -apple-system hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×277px, padding 56px 0px) using centered single-rail composition on a crisp editorial light #f5f5f7 canvas.",
+        "microDetails": [
+          "Display typography set in -apple-system at 24px (tracking -0.6px) paired with #1d1d1f primary ink.",
+          "Zero-clutter structural framing with 980px radii and subtle #d2d2d7 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Architectural Conversion Band & Multi-Column Sitemap Footer inspired by belowboil.com's cta-footer architecture: use a block wrapper (max-width 1440px, padding 56px 0px, gap normal) on background #f5f5f7 with #1d1d1f ink. Set the primary heading in -apple-system (24px, letter-spacing -0.6px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #0071e3 strictly for the primary focal action.",
+        "visualCraftScore": 92,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents",
+        "devtools"
       ]
     },
     {
