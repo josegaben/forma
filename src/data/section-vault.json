@@ -1,13 +1,13 @@
 {
-  "lastVisualScanAt": "2026-12-19T03:24:51.121Z",
+  "lastVisualScanAt": "2026-12-19T11:19:54.532Z",
   "visionEngine": "playwright-computed-geometry (set GEMINI_API_KEY for Gemini 4 Hydrogen Vision)",
-  "totalSections": 336,
+  "totalSections": 346,
   "countsByKind": {
-    "pricing": 52,
-    "bento-features": 43,
-    "hero": 92,
-    "cta-footer": 77,
-    "navbar": 72
+    "pricing": 53,
+    "bento-features": 44,
+    "hero": 95,
+    "cta-footer": 79,
+    "navbar": 75
   },
   "sections": [
     {
@@ -4386,6 +4386,95 @@
       ]
     },
     {
+      "id": "sec-thilina-dev-hero",
+      "siteUrl": "https://thilina.dev",
+      "pageUrl": "https://thilina.dev/",
+      "hostname": "thilina.dev",
+      "siteTitle": "Thilina Rathnayaka - Developer & Designer",
+      "kind": "hero",
+      "capturedAt": "2026-12-19T11:19:54.321Z",
+      "screenshotUrl": "/section-vault/thilina-dev-hero.jpg",
+      "dimensions": {
+        "width": 740,
+        "height": 354
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#101010",
+        "ink": "#ededed",
+        "accent": "#ededed",
+        "borderColor": "#ffffff",
+        "width": 740,
+        "height": 354,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "112px 24px",
+        "maxWidth": "740px",
+        "radiusSample": "12px",
+        "headlineFont": "switzer",
+        "headlineSize": "24px",
+        "headlineTracking": "-0.36px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "1705 Studio (opens in a new tab)",
+          "GitHub (opens in a new tab)",
+          "email"
+        ],
+        "activeAnimations": [
+          {
+            "name": "icon-redraw",
+            "duration": 1120,
+            "easing": "linear"
+          },
+          {
+            "name": "icon-wiggle",
+            "duration": 1600,
+            "easing": "linear"
+          },
+          {
+            "name": "icon-wiggle",
+            "duration": 1600,
+            "easing": "linear"
+          },
+          {
+            "name": "icon-type",
+            "duration": 960,
+            "easing": "linear"
+          },
+          {
+            "name": "icon-type",
+            "duration": 960,
+            "easing": "linear"
+          },
+          {
+            "name": "icon-draw",
+            "duration": 1300,
+            "easing": "linear"
+          }
+        ]
+      },
+      "cleanDom": "<section>\n  <h1 data-type=\"switzer 24px/-0.36px\">Thilina Rathnayaka</h1>\n  <p>Developer & Designer</p>\n  <div data-layout=\"flex column gap-16px\">\n    <p>\n      I and in TypeScript and React, and I spend too long on details like and .\n      <span>design</span>\n      <span>build web apps</span>\n      <span>load times</span>\n      <span>hover states</span>\n    </p>\n    <p>\n      I work at and take freelance projects on the side.\n      <a>1705 Studio</a>\n    </p>\n    <p>\n      Reach me on or .\n      <a data-layout=\"inline-flex gap-5px\">GitHub</a>\n      <a>email</a>\n    </p>\n  </div>\n</section>",
+      "vision": {
+        "archetype": "High-Contrast Centered Display Hero",
+        "summary": "Live-rendered hero from thilina.dev combining high-contrast obsidian surfaces (#101010) with disciplined switzer hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (740×354px, padding 112px 24px) using centered single-rail composition on a deep low-glare dark #101010 canvas.",
+        "microDetails": [
+          "Display typography set in switzer at 24px (tracking -0.36px) paired with #ededed primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle #ffffff hairlines.",
+          "GPU-friendly motion choreography (6 live WAAPI timelines, primary easing linear)."
+        ],
+        "agentRecreationPrompt": "Build a High-Contrast Centered Display Hero inspired by thilina.dev's hero architecture: use a block wrapper (max-width 740px, padding 112px 24px, gap normal) on background #101010 with #ededed ink. Set the primary heading in switzer (24px, letter-spacing -0.36px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #ededed strictly for the primary focal action.",
+        "visualCraftScore": 95,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents",
+        "devtools"
+      ]
+    },
+    {
       "id": "sec-treg-to-pricing",
       "siteUrl": "https://treg.to",
       "pageUrl": "https://treg.to/",
@@ -8216,6 +8305,119 @@
       },
       "tags": [
         "ai-agents"
+      ]
+    },
+    {
+      "id": "sec-habitkit-app-bento-features",
+      "siteUrl": "https://habitkit.app",
+      "pageUrl": "https://habitkit.app/",
+      "hostname": "habitkit.app",
+      "siteTitle": "HabitKit · Free Habit Tracker App For iPhone And Android",
+      "kind": "bento-features",
+      "capturedAt": "2026-12-19T11:19:48.715Z",
+      "screenshotUrl": "/section-vault/habitkit-app-bento-features.jpg",
+      "dimensions": {
+        "width": 1200,
+        "height": 549
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#0a0a0b",
+        "ink": "#f2f2f4",
+        "accent": "#f2f2f4",
+        "borderColor": "#f2f2f4",
+        "width": 1200,
+        "height": 549,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "72px 32px",
+        "maxWidth": "1200px",
+        "radiusSample": "12px",
+        "headlineFont": "Nunito",
+        "headlineSize": "44px",
+        "headlineTracking": "-0.88px",
+        "backdropFilter": "none",
+        "childCardCount": 3,
+        "ctaTexts": [],
+        "activeAnimations": []
+      },
+      "cleanDom": "<section>\n  <div data-layout=\"flex column gap-14px\">\n    <h2 data-type=\"Nunito 44px/-0.88px\">\n      Simple daily habit tracking\n      <span>.</span>\n    </h2>\n    <p>Morning runs, pages read, glasses of water, smoke-free days. Track daily check-offs, count</p>\n  </div>\n  <ol data-layout=\"grid cols-3 gap-32px\">\n    <li data-layout=\"flex column gap-12px\">\n      <span data-layout=\"flex\">1</span>\n      <h3 data-type=\"Nunito 18px/normal\">Name it, colour it</h3>\n      <p>Tap the plus button, type a name, and pick an icon and colour. Save. No onboarding quiz, n</p>\n    </li>\n    <li data-layout=\"flex column gap-12px\">\n      <span data-layout=\"flex\">2</span>\n      <h3 data-type=\"Nunito 18px/normal\">Tap once when you do it</h3>\n      <p>One tap on the card logs today, a second clears it. Forgot to log Tuesday? Open the habit </p>\n    </li>\n    <li data-layout=\"flex column gap-12px\">\n      <span data-layout=\"flex\">3</span>\n      <h3 data-type=\"Nunito 18px/normal\">Watch the year fill in</h3>\n      <p>One tile a day, one column a week, a year-long heatmap with today at the right-hand edge. </p>\n    </li>\n  </ol>\n  <p>No account, no social feed, no ads. Reminders only fire if you ask for one, and a missed d</p>\n</section>",
+      "vision": {
+        "archetype": "Modular 3-Cell Bento Architecture",
+        "summary": "Live-rendered bento-features from habitkit.app combining high-contrast obsidian surfaces (#0a0a0b) with disciplined Nunito hierarchy and 3 structured sub-modules.",
+        "layoutMechanics": "BLOCK container (1200×549px, padding 72px 32px) using 3-column composition on a deep low-glare dark #0a0a0b canvas.",
+        "microDetails": [
+          "Display typography set in Nunito at 44px (tracking -0.88px) paired with #f2f2f4 primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle #f2f2f4 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Modular 3-Cell Bento Architecture inspired by habitkit.app's bento-features architecture: use a block wrapper (max-width 1200px, padding 72px 32px, gap normal) on background #0a0a0b with #f2f2f4 ink. Set the primary heading in Nunito (44px, letter-spacing -0.88px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #f2f2f4 strictly for the primary focal action.",
+        "visualCraftScore": 94,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents"
+      ]
+    },
+    {
+      "id": "sec-refto-one-pricing",
+      "siteUrl": "https://refto.one",
+      "pageUrl": "https://refto.one/pricing",
+      "hostname": "refto.one",
+      "siteTitle": "Refto for Mac pricing | Refto",
+      "kind": "pricing",
+      "capturedAt": "2026-12-19T11:19:49.965Z",
+      "screenshotUrl": "/section-vault/refto-one-pricing.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 1539
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#141413",
+        "accent": "#141413",
+        "borderColor": "rgba(0,0,0,0.08)",
+        "width": 1440,
+        "height": 1539,
+        "layoutMode": "flex",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "24px",
+        "headlineFont": "Google Sans Flex",
+        "headlineSize": "60px",
+        "headlineTracking": "-1.8px",
+        "backdropFilter": "none",
+        "childCardCount": 3,
+        "ctaTexts": [
+          "Download for Mac",
+          "Buy for $12.99",
+          "Buy for $16.99",
+          "More about the trial"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<div data-layout=\"flex column\">\n        <p>Weighing it against another app? See how Refto compares with .</p>\n  <footer>\n    <div data-layout=\"grid cols-2 gap-40px\">\n      <div data-layout=\"flex column gap-12px\">\n        <a data-layout=\"flex gap-8px\">Refto for Mac</a>\n        <p>Collect references on your Mac and find them by what they show.</p>\n      </div>\n    </div>\n    <div data-layout=\"flex gap-8px\">\n      <div data-layout=\"flex gap-8px\">\n        <p>© Refto</p>\n      </div>\n      <a>Made by hehehai</a>\n    </div>\n  </footer>\n</div>",
+      "vision": {
+        "archetype": "3-Tier Transparent Pricing Matrix",
+        "summary": "Live-rendered pricing from refto.one combining airy neutral stone/white surfaces (#ffffff) with disciplined Google Sans Flex hierarchy and 3 structured sub-modules.",
+        "layoutMechanics": "FLEX container (1440×1539px, padding 0px 0px) using 3-column composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in Google Sans Flex at 60px (tracking -1.8px) paired with #141413 primary ink.",
+          "Zero-clutter structural framing with 24px radii and subtle rgba(0,0,0,0.08) hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a 3-Tier Transparent Pricing Matrix inspired by refto.one's pricing architecture: use a flex wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #ffffff with #141413 ink. Set the primary heading in Google Sans Flex (60px, letter-spacing -1.8px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #141413 strictly for the primary focal action.",
+        "visualCraftScore": 94,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents",
+        "fintech-saas",
+        "docs"
       ]
     },
     {
@@ -14295,6 +14497,139 @@
       "tags": [
         "ai-agents",
         "devtools"
+      ]
+    },
+    {
+      "id": "sec-habitkit-app-hero",
+      "siteUrl": "https://habitkit.app",
+      "pageUrl": "https://habitkit.app/",
+      "hostname": "habitkit.app",
+      "siteTitle": "HabitKit · Free Habit Tracker App For iPhone And Android",
+      "kind": "hero",
+      "capturedAt": "2026-12-19T11:19:48.435Z",
+      "screenshotUrl": "/section-vault/habitkit-app-hero.jpg",
+      "dimensions": {
+        "width": 1200,
+        "height": 595
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#0a0a0b",
+        "ink": "#f2f2f4",
+        "accent": "#f2f2f4",
+        "borderColor": "#f2f2f4",
+        "width": 1200,
+        "height": 595,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "86px 0px",
+        "maxWidth": "1200px",
+        "radiusSample": "3.35544e+07px",
+        "headlineFont": "Nunito",
+        "headlineSize": "74px",
+        "headlineTracking": "-1.48px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Also on the App Store",
+          "Also on Google Play",
+          "Close"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<section>\n  <div data-layout=\"flex column gap-24px\">\n    <h1 data-type=\"Nunito 74px/-1.48px\">Visual habit tracking, one tile a day</h1>\n    <p>Turn daily habits into a GitHub-style tile grid. One tap logs the day, and a missed day ne</p>\n    <div>\n      USED BY PEOPLE\n      <span>500,000+</span>\n    </div>\n  </div>\n</section>",
+      "vision": {
+        "archetype": "High-Contrast Centered Display Hero",
+        "summary": "Live-rendered hero from habitkit.app combining high-contrast obsidian surfaces (#0a0a0b) with disciplined Nunito hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1200×595px, padding 86px 0px) using centered single-rail composition on a deep low-glare dark #0a0a0b canvas.",
+        "microDetails": [
+          "Display typography set in Nunito at 74px (tracking -1.48px) paired with #f2f2f4 primary ink.",
+          "Zero-clutter structural framing with 3.35544e+07px radii and subtle #f2f2f4 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a High-Contrast Centered Display Hero inspired by habitkit.app's hero architecture: use a block wrapper (max-width 1200px, padding 86px 0px, gap normal) on background #0a0a0b with #f2f2f4 ink. Set the primary heading in Nunito (74px, letter-spacing -1.48px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #f2f2f4 strictly for the primary focal action.",
+        "visualCraftScore": 92,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents",
+        "devtools"
+      ]
+    },
+    {
+      "id": "sec-refto-one-hero",
+      "siteUrl": "https://refto.one",
+      "pageUrl": "https://refto.one/",
+      "hostname": "refto.one",
+      "siteTitle": "Refto for Mac: Reference Library with On-Device AI Search",
+      "kind": "hero",
+      "capturedAt": "2026-12-19T11:19:48.037Z",
+      "screenshotUrl": "/section-vault/refto-one-hero.jpg",
+      "dimensions": {
+        "width": 1248,
+        "height": 1106
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#141413",
+        "accent": "#141413",
+        "borderColor": "rgba(0,0,0,0.08)",
+        "width": 1248,
+        "height": 1106,
+        "layoutMode": "flex",
+        "gridColumns": null,
+        "gap": "64px",
+        "padding": "0px 0px",
+        "maxWidth": "1248px",
+        "radiusSample": "3.35544e+07px",
+        "headlineFont": "Google Sans Flex",
+        "headlineSize": "48px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Download for Mac",
+          "WindowsIn development",
+          "reload the page",
+          "Cancel"
+        ],
+        "activeAnimations": [
+          {
+            "name": "mock-eq",
+            "duration": 900,
+            "easing": "linear"
+          },
+          {
+            "name": "mock-eq",
+            "duration": 900,
+            "easing": "linear"
+          },
+          {
+            "name": "mock-eq",
+            "duration": 900,
+            "easing": "linear"
+          }
+        ]
+      },
+      "cleanDom": "<section data-layout=\"flex column gap-64px\">\n  <div data-layout=\"flex column gap-32px\">\n    <h1 data-type=\"Google Sans Flex 48px/normal\">\n      <span>Collect anything on your Mac.</span>\n      <span>Find it by what’s in it.</span>\n    </h1>\n    <p>\n      <span>\n        <span>Images, videos, audio, PDFs and web pages</span>\n      </span>\n      <span>\n        <span>·</span>\n        <span>AI that runs on your Mac</span>\n      </span>\n      <span>\n        <span>·</span>\n        <span>Nothing uploaded, runs offline</span>\n      </span>\n    </p>\n    <div data-layout=\"flex gap-12px\">\n      <a role=\"button\" data-layout=\"flex gap-3.52px\" data-cta=\"ghost r:3.35544e+07px\">\n        <span>Download for Mac</span>\n      </a>\n      <button data-layout=\"flex gap-10px\" data-cta=\"ghost r:3.35544e+07px\">\n        <span>Windows</span>\n        <span>In development</span>\n      </button>\n      <a role=\"button\" data-layout=\"flex gap-6px\" data-cta=\"ghost r:3.35544e+07px\">Free for 15 days</a>\n    </div>\n  </div>\n</section>",
+      "vision": {
+        "archetype": "High-Contrast Centered Display Hero",
+        "summary": "Live-rendered hero from refto.one combining airy neutral stone/white surfaces (#ffffff) with disciplined Google Sans Flex hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "FLEX container (1248×1106px, padding 0px 0px, gap 64px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in Google Sans Flex at 48px (tracking normal) paired with #141413 primary ink.",
+          "Zero-clutter structural framing with 3.35544e+07px radii and subtle rgba(0,0,0,0.08) hairlines.",
+          "GPU-friendly motion choreography (3 live WAAPI timelines, primary easing linear)."
+        ],
+        "agentRecreationPrompt": "Build a High-Contrast Centered Display Hero inspired by refto.one's hero architecture: use a flex wrapper (max-width 1248px, padding 0px 0px, gap 64px) on background #ffffff with #141413 ink. Set the primary heading in Google Sans Flex (48px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #141413 strictly for the primary focal action.",
+        "visualCraftScore": 92,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents",
+        "docs"
       ]
     },
     {
@@ -20929,6 +21264,298 @@
       },
       "tags": [
         "modern-saas"
+      ]
+    },
+    {
+      "id": "sec-habitkit-app-navbar",
+      "siteUrl": "https://habitkit.app",
+      "pageUrl": "https://habitkit.app/",
+      "hostname": "habitkit.app",
+      "siteTitle": "HabitKit · Free Habit Tracker App For iPhone And Android",
+      "kind": "navbar",
+      "capturedAt": "2026-12-19T11:19:48.211Z",
+      "screenshotUrl": "/section-vault/habitkit-app-navbar.jpg",
+      "dimensions": {
+        "width": 1200,
+        "height": 86
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#0a0a0b",
+        "ink": "#f2f2f4",
+        "accent": "#f2f2f4",
+        "borderColor": "#ffffff",
+        "width": 1200,
+        "height": 86,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "12px 32px",
+        "maxWidth": "1200px",
+        "radiusSample": "16px",
+        "headlineFont": "Instrument Sans",
+        "headlineSize": "16px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "HabitKit",
+          "Features",
+          "Reviews",
+          "Guides"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<header>\n  <div data-layout=\"flex gap-16px\">\n    <a data-layout=\"flex gap-10px\">\n      <img width=\"32\" height=\"32\" alt=\"visual-asset\" />\n      <span>Habit</span>\n    </a>\n    <nav data-layout=\"flex gap-4px\">\n      <a data-cta=\"ghost r:8px\">Features</a>\n      <a data-cta=\"ghost r:8px\">Reviews</a>\n      <a data-cta=\"ghost r:8px\">Guides</a>\n    </nav>\n    <div data-layout=\"flex gap-8px\">\n      <a data-layout=\"flex gap-7px\" data-cta=\"bg:#f2f2f4 r:10px\">Get the app</a>\n    </div>\n  </div>\n</header>",
+      "vision": {
+        "archetype": "Minimal Hairline Top Navigation Bar (86px)",
+        "summary": "Live-rendered navbar from habitkit.app combining high-contrast obsidian surfaces (#0a0a0b) with disciplined Instrument Sans hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1200×86px, padding 12px 32px) using centered single-rail composition on a deep low-glare dark #0a0a0b canvas.",
+        "microDetails": [
+          "Display typography set in Instrument Sans at 16px (tracking normal) paired with #f2f2f4 primary ink.",
+          "Zero-clutter structural framing with 16px radii and subtle #ffffff hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Minimal Hairline Top Navigation Bar (86px) inspired by habitkit.app's navbar architecture: use a block wrapper (max-width 1200px, padding 12px 32px, gap normal) on background #0a0a0b with #f2f2f4 ink. Set the primary heading in Instrument Sans (16px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #f2f2f4 strictly for the primary focal action.",
+        "visualCraftScore": 89,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "docs"
+      ]
+    },
+    {
+      "id": "sec-habitkit-app-cta-footer",
+      "siteUrl": "https://habitkit.app",
+      "pageUrl": "https://habitkit.app/",
+      "hostname": "habitkit.app",
+      "siteTitle": "HabitKit · Free Habit Tracker App For iPhone And Android",
+      "kind": "cta-footer",
+      "capturedAt": "2026-12-19T11:19:48.928Z",
+      "screenshotUrl": "/section-vault/habitkit-app-cta-footer.jpg",
+      "dimensions": {
+        "width": 1200,
+        "height": 348
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#0a0a0b",
+        "ink": "#b6b6be",
+        "accent": "#b6b6be",
+        "borderColor": "#73737c",
+        "width": 1200,
+        "height": 348,
+        "layoutMode": "flex",
+        "gridColumns": null,
+        "gap": "40px",
+        "padding": "48px 32px",
+        "maxWidth": "1200px",
+        "radiusSample": "12px",
+        "headlineFont": "JetBrains Mono",
+        "headlineSize": "11px",
+        "headlineTracking": "1.54px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "HabitKit",
+          "Features",
+          "Reviews",
+          "Download"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<footer data-layout=\"flex column gap-40px\">\n  <div data-layout=\"flex gap-40px\">\n    <div data-layout=\"flex column gap-12px\">\n      <a data-layout=\"flex gap-8px\">\n        <img width=\"24\" height=\"24\" alt=\"visual-asset\" />\n        <span>HabitKit</span>\n      </a>\n      <p>A visual, tile-based habit tracker for iPhone and Android. Built by an independent develop</p>\n    </div>\n    <div data-layout=\"grid cols-5 gap-40px\">\n      <div data-layout=\"flex column gap-12px\">\n        <h2 data-type=\"JetBrains Mono 11px/1.54px\">PRODUCT</h2>\n      </div>\n      <div data-layout=\"flex column gap-12px\">\n        <h2 data-type=\"JetBrains Mono 11px/1.54px\">RESOURCES</h2>\n      </div>\n      <div data-layout=\"flex column gap-12px\">\n        <h2 data-type=\"JetBrains Mono 11px/1.54px\">TOOLS</h2>\n      </div>\n      <div data-layout=\"flex column gap-12px\">\n        <h2 data-type=\"JetBrains Mono 11px/1.54px\">LEGAL</h2>\n      </div>\n      <div data-layout=\"flex column gap-12px\">\n        <h2 data-type=\"JetBrains Mono 11px/1.54px\">ELSEWHERE</h2>\n      </div>\n    </div>\n  </div>\n  <div data-layout=\"flex gap-12px\">\n    <span>© 2026 HABITKIT</span>\n    <nav data-layout=\"flex gap-8px\">\n      <a>English</a>\n      <span>·</span>\n      <a>Deutsch</a>\n    </nav>\n  </div>\n</footer>",
+      "vision": {
+        "archetype": "Architectural Conversion Band & Multi-Column Sitemap Footer",
+        "summary": "Live-rendered cta-footer from habitkit.app combining high-contrast obsidian surfaces (#0a0a0b) with disciplined JetBrains Mono hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "FLEX container (1200×348px, padding 48px 32px, gap 40px) using centered single-rail composition on a deep low-glare dark #0a0a0b canvas.",
+        "microDetails": [
+          "Display typography set in JetBrains Mono at 11px (tracking 1.54px) paired with #b6b6be primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle #73737c hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Architectural Conversion Band & Multi-Column Sitemap Footer inspired by habitkit.app's cta-footer architecture: use a flex wrapper (max-width 1200px, padding 48px 32px, gap 40px) on background #0a0a0b with #b6b6be ink. Set the primary heading in JetBrains Mono (11px, letter-spacing 1.54px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #b6b6be strictly for the primary focal action.",
+        "visualCraftScore": 89,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents"
+      ]
+    },
+    {
+      "id": "sec-refto-one-navbar",
+      "siteUrl": "https://refto.one",
+      "pageUrl": "https://refto.one/",
+      "hostname": "refto.one",
+      "siteTitle": "Refto for Mac: Reference Library with On-Device AI Search",
+      "kind": "navbar",
+      "capturedAt": "2026-12-19T11:19:47.826Z",
+      "screenshotUrl": "/section-vault/refto-one-navbar.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 80
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#141413",
+        "accent": "#141413",
+        "borderColor": "rgba(0,0,0,0.08)",
+        "width": 1440,
+        "height": 80,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "3.35544e+07px",
+        "headlineFont": "Google Sans Flex",
+        "headlineSize": "16px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Refto",
+          "App",
+          "Explore",
+          "Docs"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<header>\n  <div data-layout=\"flex gap-12px\">\n    <a>Refto</a>\n    <nav data-layout=\"flex\">\n      <a data-cta=\"ghost r:3.35544e+07px\">App</a>\n      <a data-cta=\"ghost r:3.35544e+07px\">Explore</a>\n    </nav>\n    <nav data-layout=\"flex gap-2px\">\n      <a data-cta=\"ghost r:3.35544e+07px\">Docs</a>\n      <a data-cta=\"ghost r:3.35544e+07px\">Extension</a>\n      <a data-cta=\"ghost r:3.35544e+07px\">Pricing</a>\n      <a data-cta=\"ghost r:3.35544e+07px\">Changelog</a>\n    </nav>\n    <div data-layout=\"flex gap-10px\">\n      <a role=\"button\" data-layout=\"flex gap-6px\" data-cta=\"ghost r:3.35544e+07px\">Sign in</a>\n    </div>\n  </div>\n</header>",
+      "vision": {
+        "archetype": "Minimal Hairline Top Navigation Bar (80px)",
+        "summary": "Live-rendered navbar from refto.one combining airy neutral stone/white surfaces (#ffffff) with disciplined Google Sans Flex hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×80px, padding 0px 0px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in Google Sans Flex at 16px (tracking normal) paired with #141413 primary ink.",
+          "Zero-clutter structural framing with 3.35544e+07px radii and subtle rgba(0,0,0,0.08) hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Minimal Hairline Top Navigation Bar (80px) inspired by refto.one's navbar architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #ffffff with #141413 ink. Set the primary heading in Google Sans Flex (16px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #141413 strictly for the primary focal action.",
+        "visualCraftScore": 89,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents",
+        "fintech-saas",
+        "docs"
+      ]
+    },
+    {
+      "id": "sec-refto-one-cta-footer",
+      "siteUrl": "https://refto.one",
+      "pageUrl": "https://refto.one/",
+      "hostname": "refto.one",
+      "siteTitle": "Refto for Mac: Reference Library with On-Device AI Search",
+      "kind": "cta-footer",
+      "capturedAt": "2026-12-19T11:19:48.280Z",
+      "screenshotUrl": "/section-vault/refto-one-cta-footer.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 374
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#141413",
+        "accent": "#141413",
+        "borderColor": "rgba(0,0,0,0.08)",
+        "width": 1440,
+        "height": 374,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "12px",
+        "headlineFont": "Google Sans Flex",
+        "headlineSize": "16px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Refto for Mac",
+          "Download",
+          "Docs",
+          "Pricing"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<footer>\n  <div data-layout=\"grid cols-2 gap-40px\">\n    <div data-layout=\"flex column gap-12px\">\n      <a data-layout=\"flex gap-8px\">\n        Refto for Mac\n        <img width=\"28\" height=\"28\" alt=\"visual-asset\" />\n      </a>\n      <p>Collect references on your Mac and find them by what they show.</p>\n    </div>\n    <nav data-layout=\"grid cols-3 gap-32px\">\n      <div data-layout=\"flex column gap-12px\">\n        <p>Refto for Mac</p>\n      </div>\n      <div data-layout=\"flex column gap-12px\">\n        <p>Resources</p>\n      </div>\n      <div data-layout=\"flex column gap-12px\">\n        <p>Refto</p>\n      </div>\n    </nav>\n  </div>\n  <div data-layout=\"flex gap-8px\">\n    <div data-layout=\"flex gap-8px\">\n      <p>© Refto</p>\n    </div>\n    <a>Made by hehehai</a>\n  </div>\n</footer>",
+      "vision": {
+        "archetype": "Architectural Conversion Band & Multi-Column Sitemap Footer",
+        "summary": "Live-rendered cta-footer from refto.one combining airy neutral stone/white surfaces (#ffffff) with disciplined Google Sans Flex hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×374px, padding 0px 0px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in Google Sans Flex at 16px (tracking normal) paired with #141413 primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle rgba(0,0,0,0.08) hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Architectural Conversion Band & Multi-Column Sitemap Footer inspired by refto.one's cta-footer architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #ffffff with #141413 ink. Set the primary heading in Google Sans Flex (16px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #141413 strictly for the primary focal action.",
+        "visualCraftScore": 89,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents",
+        "docs"
+      ]
+    },
+    {
+      "id": "sec-thilina-dev-navbar",
+      "siteUrl": "https://thilina.dev",
+      "pageUrl": "https://thilina.dev/",
+      "hostname": "thilina.dev",
+      "siteTitle": "Thilina Rathnayaka - Developer & Designer",
+      "kind": "navbar",
+      "capturedAt": "2026-12-19T11:19:54.128Z",
+      "screenshotUrl": "/section-vault/thilina-dev-navbar.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 46
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#101010",
+        "ink": "#ededed",
+        "accent": "#ededed",
+        "borderColor": "#ffffff",
+        "width": 1440,
+        "height": 46,
+        "layoutMode": "flex",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "3.35544e+07px",
+        "headlineFont": "switzer",
+        "headlineSize": "16px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Home",
+          "Work",
+          "Blog(opens in a new tab)"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<nav data-layout=\"flex\">\n  <div data-layout=\"flex gap-8px\">\n    <div data-layout=\"flex gap-2px\">\n      <a data-layout=\"flex gap-4px\" data-cta=\"ghost r:3.35544e+07px\">Home</a>\n      <a data-layout=\"flex gap-4px\" data-cta=\"ghost r:3.35544e+07px\">Work</a>\n      <a data-layout=\"flex gap-4px\" data-cta=\"ghost r:3.35544e+07px\">Blog</a>\n    </div>\n  </div>\n</nav>",
+      "vision": {
+        "archetype": "Minimal Hairline Top Navigation Bar (46px)",
+        "summary": "Live-rendered navbar from thilina.dev combining high-contrast obsidian surfaces (#101010) with disciplined switzer hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "FLEX container (1440×46px, padding 0px 0px) using centered single-rail composition on a deep low-glare dark #101010 canvas.",
+        "microDetails": [
+          "Display typography set in switzer at 16px (tracking normal) paired with #ededed primary ink.",
+          "Zero-clutter structural framing with 3.35544e+07px radii and subtle #ffffff hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Minimal Hairline Top Navigation Bar (46px) inspired by thilina.dev's navbar architecture: use a flex wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #101010 with #ededed ink. Set the primary heading in switzer (16px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #ededed strictly for the primary focal action.",
+        "visualCraftScore": 89,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "devtools"
       ]
     }
   ]
