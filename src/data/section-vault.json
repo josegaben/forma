@@ -1,5 +1,5 @@
 {
-  "lastVisualScanAt": "2026-12-20T16:37:38.590Z",
+  "lastVisualScanAt": "2026-12-20T20:58:44.631Z",
   "visionEngine": "playwright-computed-geometry (set GEMINI_API_KEY for Gemini 4 Hydrogen Vision)",
   "totalSections": 355,
   "countsByKind": {
@@ -4555,7 +4555,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "hero",
-      "capturedAt": "2026-12-20T16:37:36.250Z",
+      "capturedAt": "2026-12-20T20:58:42.603Z",
       "screenshotUrl": "/section-vault/treg-to-hero.jpg",
       "dimensions": {
         "width": 1440,
@@ -4645,7 +4645,7 @@
       "hostname": "treg.to",
       "siteTitle": "Pricing — pay per call, no markup, first $1.00 free | treg.to",
       "kind": "pricing",
-      "capturedAt": "2026-12-20T16:37:38.526Z",
+      "capturedAt": "2026-12-20T20:58:44.545Z",
       "screenshotUrl": "/section-vault/treg-to-pricing.jpg",
       "dimensions": {
         "width": 1104,
@@ -15771,7 +15771,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "navbar",
-      "capturedAt": "2026-12-20T16:37:35.980Z",
+      "capturedAt": "2026-12-20T20:58:42.255Z",
       "screenshotUrl": "/section-vault/treg-to-navbar.jpg",
       "dimensions": {
         "width": 1440,
@@ -15829,7 +15829,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "cta-footer",
-      "capturedAt": "2026-12-20T16:37:36.535Z",
+      "capturedAt": "2026-12-20T20:58:42.877Z",
       "screenshotUrl": "/section-vault/treg-to-cta-footer.jpg",
       "dimensions": {
         "width": 1440,
