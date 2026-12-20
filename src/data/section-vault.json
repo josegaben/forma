@@ -1,13 +1,13 @@
 {
-  "lastVisualScanAt": "2026-12-20T03:03:30.444Z",
+  "lastVisualScanAt": "2026-12-20T11:28:01.258Z",
   "visionEngine": "playwright-computed-geometry (set GEMINI_API_KEY for Gemini 4 Hydrogen Vision)",
-  "totalSections": 346,
+  "totalSections": 355,
   "countsByKind": {
-    "pricing": 53,
-    "bento-features": 44,
-    "hero": 95,
-    "cta-footer": 79,
-    "navbar": 75
+    "pricing": 54,
+    "bento-features": 46,
+    "hero": 97,
+    "cta-footer": 81,
+    "navbar": 77
   },
   "sections": [
     {
@@ -4475,6 +4475,168 @@
       ]
     },
     {
+      "id": "sec-chartslibraryui-com-hero",
+      "siteUrl": "https://chartslibraryui.com",
+      "pageUrl": "https://chartslibraryui.com/",
+      "hostname": "chartslibraryui.com",
+      "siteTitle": "ChartslibraryUI: Chart library for React and JavaScript",
+      "kind": "hero",
+      "capturedAt": "2026-12-20T11:27:55.948Z",
+      "screenshotUrl": "/section-vault/chartslibraryui-com-hero.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 650
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#191919",
+        "accent": "#0a0a0a",
+        "borderColor": "#ebebeb",
+        "width": 1440,
+        "height": 650,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "18px",
+        "headlineFont": "Inter",
+        "headlineSize": "15px",
+        "headlineTracking": "-0.15px",
+        "backdropFilter": "none",
+        "childCardCount": 6,
+        "ctaTexts": [
+          "Table",
+          "CSV",
+          "PNG",
+          "SVG"
+        ],
+        "activeAnimations": [
+          {
+            "name": "hero-float",
+            "duration": 9000,
+            "easing": "linear"
+          },
+          {
+            "name": "hero-float",
+            "duration": 9000,
+            "easing": "linear"
+          },
+          {
+            "name": "hero-float",
+            "duration": 9000,
+            "easing": "linear"
+          },
+          {
+            "name": "hero-float",
+            "duration": 9000,
+            "easing": "linear"
+          },
+          {
+            "name": "hero-float",
+            "duration": 9000,
+            "easing": "linear"
+          },
+          {
+            "name": "hero-float",
+            "duration": 9000,
+            "easing": "linear"
+          }
+        ]
+      },
+      "cleanDom": "<section>\n  <div>\n    <a data-layout=\"inline-flex gap-6px\" data-cta=\"bg:#ffffff r:999px\">\n      <span>41 free</span>\n      <span>MIT-licensed charts</span>\n    </a>\n    <h1 data-type=\"Inter 68px/-2.72px\">Charts for finance and SaaS dashboards, ready for real data</h1>\n    <p>74 finished chart components that handle missing values, forecasts and financial compariso</p>\n    <div data-layout=\"flex gap-12px\">\n      <a data-layout=\"flex gap-8px\" data-cta=\"bg:#0a0a0a r:999px\">Browse free charts</a>\n      <a data-layout=\"flex gap-8px\" data-cta=\"bg:#f5f5f5 r:999px\">Explore Pro finance charts</a>\n    </div>\n    <ul data-layout=\"flex gap-8px\">\n      <li>\n        charts, free (MIT)\n        <span>74</span>\n        <span>41</span>\n      </li>\n      <li>\n        <a>npm downloads last month</a>\n      </li>\n      <li>\n        <a>automated tests</a>\n      </li>\n      <li>\n        Listed in the official\n        <span>MCP Registry</span>\n      </li>\n      <li>\n        One-time license,\n        <span>no subscription</span>\n      </li>\n    </ul>\n  </div>\n</section>",
+      "vision": {
+        "archetype": "Asymmetric Split Editorial Hero (4-column)",
+        "summary": "Live-rendered hero from chartslibraryui.com combining airy neutral stone/white surfaces (#ffffff) with disciplined Inter hierarchy and 6 structured sub-modules.",
+        "layoutMechanics": "BLOCK container (1440×650px, padding 0px 0px) using 4-column composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in Inter at 15px (tracking -0.15px) paired with #191919 primary ink.",
+          "Zero-clutter structural framing with 18px radii and subtle #ebebeb hairlines.",
+          "GPU-friendly motion choreography (6 live WAAPI timelines, primary easing linear)."
+        ],
+        "agentRecreationPrompt": "Build a Asymmetric Split Editorial Hero (4-column) inspired by chartslibraryui.com's hero architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #ffffff with #191919 ink. Set the primary heading in Inter (15px, letter-spacing -0.15px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #0a0a0a strictly for the primary focal action.",
+        "visualCraftScore": 95,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents",
+        "fintech-saas"
+      ]
+    },
+    {
+      "id": "sec-stenzeldigital-de-hero",
+      "siteUrl": "https://stenzeldigital.de",
+      "pageUrl": "https://stenzeldigital.de/",
+      "hostname": "stenzeldigital.de",
+      "siteTitle": "Webagentur aus Bergkamen: Webdesign, KI & SEO | Stenzel Digital",
+      "kind": "hero",
+      "capturedAt": "2026-12-20T11:28:00.579Z",
+      "screenshotUrl": "/section-vault/stenzeldigital-de-hero.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 582
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#000000",
+        "ink": "#fafafa",
+        "accent": "#ffffff",
+        "borderColor": "#fafafa",
+        "width": 1440,
+        "height": 582,
+        "layoutMode": "flex",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "198px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "10px",
+        "headlineFont": "Geist-2beb79bf4e7db3c8",
+        "headlineSize": "55px",
+        "headlineTracking": "-1.9152px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Projekt anfragen"
+        ],
+        "activeAnimations": [
+          {
+            "name": "hh-in",
+            "duration": 1100,
+            "easing": "linear"
+          },
+          {
+            "name": "hh-in",
+            "duration": 1100,
+            "easing": "linear"
+          },
+          {
+            "name": "hh-in",
+            "duration": 1100,
+            "easing": "linear"
+          }
+        ]
+      },
+      "cleanDom": "<section data-layout=\"flex\">\n  <div data-layout=\"grid cols-2 gap-normal\">\n    <div>\n      <h1 data-type=\"Geist-2beb79bf4e7db3c8 55px/-1.9152px\">Digitalisierung, die zu Ihrem Unternehmen passt</h1>\n      <p>Websites, Onlineshops, SEO und KI aus einer Hand, von Ihrer Agentur aus Bergkamen.</p>\n    </div>\n  </div>\n</section>",
+      "vision": {
+        "archetype": "High-Contrast Centered Display Hero",
+        "summary": "Live-rendered hero from stenzeldigital.de combining high-contrast obsidian surfaces (#000000) with disciplined Geist-2beb79bf4e7db3c8 hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "FLEX container (1440×582px, padding 198px 0px) using centered single-rail composition on a deep low-glare dark #000000 canvas.",
+        "microDetails": [
+          "Display typography set in Geist-2beb79bf4e7db3c8 at 55px (tracking -1.9152px) paired with #fafafa primary ink.",
+          "Zero-clutter structural framing with 10px radii and subtle #fafafa hairlines.",
+          "GPU-friendly motion choreography (3 live WAAPI timelines, primary easing linear)."
+        ],
+        "agentRecreationPrompt": "Build a High-Contrast Centered Display Hero inspired by stenzeldigital.de's hero architecture: use a flex wrapper (max-width 1440px, padding 198px 0px, gap normal) on background #000000 with #fafafa ink. Set the primary heading in Geist-2beb79bf4e7db3c8 (55px, letter-spacing -1.9152px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #ffffff strictly for the primary focal action.",
+        "visualCraftScore": 95,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents",
+        "devtools"
+      ]
+    },
+    {
       "id": "sec-treg-to-pricing",
       "siteUrl": "https://treg.to",
       "pageUrl": "https://treg.to/",
@@ -8418,6 +8580,182 @@
         "ai-agents",
         "fintech-saas",
         "docs"
+      ]
+    },
+    {
+      "id": "sec-chartslibraryui-com-pricing",
+      "siteUrl": "https://chartslibraryui.com",
+      "pageUrl": "https://chartslibraryui.com/",
+      "hostname": "chartslibraryui.com",
+      "siteTitle": "ChartslibraryUI: Chart library for React and JavaScript",
+      "kind": "pricing",
+      "capturedAt": "2026-12-20T11:27:56.317Z",
+      "screenshotUrl": "/section-vault/chartslibraryui-com-pricing.jpg",
+      "dimensions": {
+        "width": 1100,
+        "height": 1121
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#0a0a0a",
+        "accent": "#f5f5f5",
+        "borderColor": "#ebebeb",
+        "width": 1100,
+        "height": 1121,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "128px 24px",
+        "maxWidth": "1100px",
+        "radiusSample": "18px",
+        "headlineFont": "Inter",
+        "headlineSize": "40px",
+        "headlineTracking": "-1.2px",
+        "backdropFilter": "none",
+        "childCardCount": 6,
+        "ctaTexts": [
+          "Trends",
+          "Comparison",
+          "Parts of a whole",
+          "SaaS metrics"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<section>\n  <div>\n    <h2 data-type=\"Inter 40px/-1.2px\">\n      Every chart a dashboard needs,\n      <span>from trends to finance</span>\n    </h2>\n    <p>Trends, comparisons, parts of a whole, SaaS metrics and finance: one consistent set, light</p>\n  </div>\n    <a data-layout=\"inline-flex gap-8px\" data-cta=\"bg:#f5f5f5 r:999px\">Explore all 74 charts</a>\n</section>",
+      "vision": {
+        "archetype": "6-Tier Transparent Pricing Matrix",
+        "summary": "Live-rendered pricing from chartslibraryui.com combining airy neutral stone/white surfaces (#ffffff) with disciplined Inter hierarchy and 6 structured sub-modules.",
+        "layoutMechanics": "BLOCK container (1100×1121px, padding 128px 24px) using 4-column composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in Inter at 40px (tracking -1.2px) paired with #0a0a0a primary ink.",
+          "Zero-clutter structural framing with 18px radii and subtle #ebebeb hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a 6-Tier Transparent Pricing Matrix inspired by chartslibraryui.com's pricing architecture: use a block wrapper (max-width 1100px, padding 128px 24px, gap normal) on background #ffffff with #0a0a0a ink. Set the primary heading in Inter (40px, letter-spacing -1.2px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #f5f5f5 strictly for the primary focal action.",
+        "visualCraftScore": 94,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "fintech-saas"
+      ]
+    },
+    {
+      "id": "sec-chartslibraryui-com-bento-features",
+      "siteUrl": "https://chartslibraryui.com",
+      "pageUrl": "https://chartslibraryui.com/",
+      "hostname": "chartslibraryui.com",
+      "siteTitle": "ChartslibraryUI: Chart library for React and JavaScript",
+      "kind": "bento-features",
+      "capturedAt": "2026-12-20T11:27:56.572Z",
+      "screenshotUrl": "/section-vault/chartslibraryui-com-bento-features.jpg",
+      "dimensions": {
+        "width": 1100,
+        "height": 898
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#0a0a0a",
+        "accent": "#0a0a0a",
+        "borderColor": "#ebebeb",
+        "width": 1100,
+        "height": 898,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "128px 24px",
+        "maxWidth": "1100px",
+        "radiusSample": "18px",
+        "headlineFont": "Inter",
+        "headlineSize": "40px",
+        "headlineTracking": "-1.2px",
+        "backdropFilter": "none",
+        "childCardCount": 2,
+        "ctaTexts": [
+          "Send",
+          "Copy",
+          "setup",
+          "llms.txt"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<section>\n  <div>\n    <h2 data-type=\"Inter 40px/-1.2px\">\n      Built for agents,\n      <span>not just for copy and paste</span>\n    </h2>\n    <p>Connect once. Your coding agent finds the right chart, reads when to use it, and installs </p>\n  </div>\n  <div data-layout=\"grid cols-2 gap-6px\">\n    <div data-layout=\"flex column\">\n      <div data-layout=\"flex gap-8px\">\n        <span>Chat with your coding agent</span>\n        <span>MCP connected</span>\n      </div>\n      <form>\n        <p>Answers here with the chart and how to add it. Connect your agent to get the same in your </p>\n      </form>\n    </div>\n    <div data-layout=\"flex column\">\n      <div>Connect in one line</div>\n      <div data-layout=\"flex gap-8px\">\n        <code role=\"region\">claude mcp add --transport http chartslibraryui https://chartslibraryui.com/api/mcp</code>\n      </div>\n      <p>\n        Our MCP server works in Claude Code, Cursor, VS Code and Codex ( ), and the shadcn MCP ser\n        <a>setup</a>\n        <a>llms.txt</a>\n      </p>\n        <a data-layout=\"inline-flex gap-8px\" data-cta=\"bg:#f5f5f5 r:999px\">Set up your agent</a>\n    </div>\n  </div>\n</section>",
+      "vision": {
+        "archetype": "Editorial Feature Showcase Split",
+        "summary": "Live-rendered bento-features from chartslibraryui.com combining airy neutral stone/white surfaces (#ffffff) with disciplined Inter hierarchy and 2 structured sub-modules.",
+        "layoutMechanics": "BLOCK container (1100×898px, padding 128px 24px) using 2-column split composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in Inter at 40px (tracking -1.2px) paired with #0a0a0a primary ink.",
+          "Zero-clutter structural framing with 18px radii and subtle #ebebeb hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Editorial Feature Showcase Split inspired by chartslibraryui.com's bento-features architecture: use a block wrapper (max-width 1100px, padding 128px 24px, gap normal) on background #ffffff with #0a0a0a ink. Set the primary heading in Inter (40px, letter-spacing -1.2px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #0a0a0a strictly for the primary focal action.",
+        "visualCraftScore": 94,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents",
+        "devtools"
+      ]
+    },
+    {
+      "id": "sec-stenzeldigital-de-bento-features",
+      "siteUrl": "https://stenzeldigital.de",
+      "pageUrl": "https://stenzeldigital.de/",
+      "hostname": "stenzeldigital.de",
+      "siteTitle": "Webagentur aus Bergkamen: Webdesign, KI & SEO | Stenzel Digital",
+      "kind": "bento-features",
+      "capturedAt": "2026-12-20T11:28:00.846Z",
+      "screenshotUrl": "/section-vault/stenzeldigital-de-bento-features.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 1036
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#000000",
+        "ink": "#fafafa",
+        "accent": "#fafafa",
+        "borderColor": "#fafafa",
+        "width": 1440,
+        "height": 1036,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "72px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "24px",
+        "headlineFont": "Geist-2beb79bf4e7db3c8",
+        "headlineSize": "40px",
+        "headlineTracking": "-1.2px",
+        "backdropFilter": "none",
+        "childCardCount": 4,
+        "ctaTexts": [
+          "Webdesign",
+          "E-Commerce",
+          "Künstliche Intelligenz",
+          "SEO & GEO"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<section>\n  <div>\n    <div data-layout=\"grid cols-2 gap-normal\">\n      <h2 data-type=\"Geist-2beb79bf4e7db3c8 40px/-1.2px\">Was wir für Sie umsetzen</h2>\n    </div>\n    <ol data-layout=\"grid cols-4 gap-96px\">\n      <li data-layout=\"grid cols-1\">\n        <p>Wir planen, gestalten und entwickeln Websites, die zu Ihrem Unternehmen passen und schnell</p>\n        <span data-layout=\"flex gap-7.2px\">Mehr erfahren</span>\n      </li>\n      <li data-layout=\"grid cols-1\">\n        <p>Wir bauen Onlineshops, in denen Ihre Kunden schnell finden, was sie suchen, und ohne Umweg</p>\n        <span data-layout=\"flex gap-7.2px\">Mehr erfahren</span>\n      </li>\n      <li data-layout=\"grid cols-1\">\n        <p>Wir bringen KI dorthin, wo sie in Ihrem Alltag Zeit sparen kann: in wiederkehrende Abläufe</p>\n        <span data-layout=\"flex gap-7.2px\">Mehr erfahren</span>\n      </li>\n      <li data-layout=\"grid cols-1\">\n        <p>Wir schaffen eine saubere technische Basis, klare Struktur und Inhalte, die Suchmaschinen </p>\n        <span data-layout=\"flex gap-7.2px\">Mehr erfahren</span>\n      </li>\n    </ol>\n  </div>\n</section>",
+      "vision": {
+        "archetype": "Modular 4-Cell Bento Architecture",
+        "summary": "Live-rendered bento-features from stenzeldigital.de combining high-contrast obsidian surfaces (#000000) with disciplined Geist-2beb79bf4e7db3c8 hierarchy and 4 structured sub-modules.",
+        "layoutMechanics": "BLOCK container (1440×1036px, padding 72px 0px) using 4-column composition on a deep low-glare dark #000000 canvas.",
+        "microDetails": [
+          "Display typography set in Geist-2beb79bf4e7db3c8 at 40px (tracking -1.2px) paired with #fafafa primary ink.",
+          "Zero-clutter structural framing with 24px radii and subtle #fafafa hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Modular 4-Cell Bento Architecture inspired by stenzeldigital.de's bento-features architecture: use a block wrapper (max-width 1440px, padding 72px 0px, gap normal) on background #000000 with #fafafa ink. Set the primary heading in Geist-2beb79bf4e7db3c8 (40px, letter-spacing -1.2px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #fafafa strictly for the primary focal action.",
+        "visualCraftScore": 94,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents",
+        "devtools"
       ]
     },
     {
@@ -14630,6 +14968,65 @@
       "tags": [
         "ai-agents",
         "docs"
+      ]
+    },
+    {
+      "id": "sec-stenzeldigital-de-cta-footer",
+      "siteUrl": "https://stenzeldigital.de",
+      "pageUrl": "https://stenzeldigital.de/",
+      "hostname": "stenzeldigital.de",
+      "siteTitle": "Webagentur aus Bergkamen: Webdesign, KI & SEO | Stenzel Digital",
+      "kind": "cta-footer",
+      "capturedAt": "2026-12-20T11:28:01.091Z",
+      "screenshotUrl": "/section-vault/stenzeldigital-de-cta-footer.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 1065
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#000000",
+        "ink": "#a1a1aa",
+        "accent": "#a1a1aa",
+        "borderColor": "#2a2a2a",
+        "width": 1440,
+        "height": 1065,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "12px",
+        "headlineFont": "Geist-2beb79bf4e7db3c8",
+        "headlineSize": "14px",
+        "headlineTracking": "-0.07px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Webdesign",
+          "Website Erstellung",
+          "Website Relaunch",
+          "Barrierefreie Website"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<footer>\n    <div data-layout=\"grid cols-3 gap-16px\">\n      <p>© 2026 Stenzel Digital</p>\n    </div>\n</footer>",
+      "vision": {
+        "archetype": "Architectural Conversion Band & Multi-Column Sitemap Footer",
+        "summary": "Live-rendered cta-footer from stenzeldigital.de combining high-contrast obsidian surfaces (#000000) with disciplined Geist-2beb79bf4e7db3c8 hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×1065px, padding 0px 0px) using centered single-rail composition on a deep low-glare dark #000000 canvas.",
+        "microDetails": [
+          "Display typography set in Geist-2beb79bf4e7db3c8 at 14px (tracking -0.07px) paired with #a1a1aa primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle #2a2a2a hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Architectural Conversion Band & Multi-Column Sitemap Footer inspired by stenzeldigital.de's cta-footer architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #000000 with #a1a1aa ink. Set the primary heading in Geist-2beb79bf4e7db3c8 (14px, letter-spacing -0.07px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #a1a1aa strictly for the primary focal action.",
+        "visualCraftScore": 92,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents",
+        "devtools"
       ]
     },
     {
@@ -21555,6 +21952,183 @@
         "analysisEngine": "playwright-computed-geometry"
       },
       "tags": [
+        "devtools"
+      ]
+    },
+    {
+      "id": "sec-chartslibraryui-com-navbar",
+      "siteUrl": "https://chartslibraryui.com",
+      "pageUrl": "https://chartslibraryui.com/",
+      "hostname": "chartslibraryui.com",
+      "siteTitle": "ChartslibraryUI: Chart library for React and JavaScript",
+      "kind": "navbar",
+      "capturedAt": "2026-12-20T11:27:55.585Z",
+      "screenshotUrl": "/section-vault/chartslibraryui-com-navbar.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 65
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#0a0a0a",
+        "accent": "#f5f5f5",
+        "borderColor": "#ebebeb",
+        "width": 1440,
+        "height": 65,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "3.35544e+07px",
+        "headlineFont": "Inter",
+        "headlineSize": "16px",
+        "headlineTracking": "normal",
+        "backdropFilter": "blur(24px)",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "ChartslibraryUI",
+          "Library",
+          "Docs",
+          "Pricing"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<header>\n  <div data-layout=\"flex gap-32px\">\n    <nav data-layout=\"flex gap-4px\">\n      <a data-cta=\"ghost r:3.35544e+07px\">Docs</a>\n      <a data-cta=\"ghost r:3.35544e+07px\">Pricing</a>\n      <a data-cta=\"ghost r:3.35544e+07px\">Dashboards</a>\n      <a data-cta=\"ghost r:3.35544e+07px\">Guides</a>\n      <a data-layout=\"flex\" data-cta=\"ghost r:3.35544e+07px\">Which chart?</a>\n    </nav>\n  </div>\n</header>",
+      "vision": {
+        "archetype": "Translucent Frosted Header Rail (65px)",
+        "summary": "Live-rendered navbar from chartslibraryui.com combining airy neutral stone/white surfaces (#ffffff) with disciplined Inter hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×65px, padding 0px 0px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in Inter at 16px (tracking normal) paired with #0a0a0a primary ink.",
+          "Optical depth via blur(24px) glass layer and hairline #ebebeb dividers.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Translucent Frosted Header Rail (65px) inspired by chartslibraryui.com's navbar architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #ffffff with #0a0a0a ink. Set the primary heading in Inter (16px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #f5f5f5 strictly for the primary focal action.",
+        "visualCraftScore": 89,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "fintech-saas",
+        "docs"
+      ]
+    },
+    {
+      "id": "sec-chartslibraryui-com-cta-footer",
+      "siteUrl": "https://chartslibraryui.com",
+      "pageUrl": "https://chartslibraryui.com/",
+      "hostname": "chartslibraryui.com",
+      "siteTitle": "ChartslibraryUI: Chart library for React and JavaScript",
+      "kind": "cta-footer",
+      "capturedAt": "2026-12-20T11:27:56.843Z",
+      "screenshotUrl": "/section-vault/chartslibraryui-com-cta-footer.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 1356
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#0a0a0a",
+        "accent": "#0a0a0a",
+        "borderColor": "#ebebeb",
+        "width": 1440,
+        "height": 1356,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "10px",
+        "headlineFont": "Inter",
+        "headlineSize": "16px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Home",
+          "Charts",
+          "Which chart should I use?",
+          "Complete dashboards"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<footer>\n  <div data-layout=\"grid cols-2 gap-48px\">\n    <div>\n      <span data-layout=\"inline-flex gap-8px\">\n        <span>ChartslibraryUI</span>\n      </span>\n      <p>A chart library for React, JavaScript and Python. No chart library underneath. All example</p>\n    </div>\n    <div data-layout=\"grid cols-5 gap-32px\">\n        <div>Site</div>\n        <div>Learn</div>\n        <div>Docs</div>\n        <div>For agents</div>\n        <div>Legal & account</div>\n    </div>\n  </div>\n  <div data-layout=\"flex gap-8px\">\n    <span>\n      © 2026 ChartslibraryUI . Free charts MIT, Pro under the . Run by Killian Helf, The Hague, \n      <a>Pro license</a>\n    </span>\n    <span data-layout=\"flex gap-16px\">\n      <button>Cookie settings</button>\n      <a>hello@chartslibraryui.com</a>\n    </span>\n  </div>\n  <section>\n    <p>Featured on 52 sites</p>\n      <nav data-layout=\"flex gap-8px\">\n        <a>Yo Directory</a>\n        <a>RealRank</a>\n        <a>SaaS Cubes</a>\n        <a>DailyPings</a>\n        <a>ScoutForge</a>\n      </nav>\n  </section>\n  <nav data-layout=\"flex gap-4px\">\n    <a>English</a>\n    <a>Français</a>\n    <a>Deutsch</a>\n    <a>Español</a>\n    <a>Nederlands</a>\n    <a>Italiano</a>\n  </nav>\n</footer>",
+      "vision": {
+        "archetype": "Architectural Conversion Band & Multi-Column Sitemap Footer",
+        "summary": "Live-rendered cta-footer from chartslibraryui.com combining airy neutral stone/white surfaces (#ffffff) with disciplined Inter hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×1356px, padding 0px 0px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in Inter at 16px (tracking normal) paired with #0a0a0a primary ink.",
+          "Zero-clutter structural framing with 10px radii and subtle #ebebeb hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Architectural Conversion Band & Multi-Column Sitemap Footer inspired by chartslibraryui.com's cta-footer architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #ffffff with #0a0a0a ink. Set the primary heading in Inter (16px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #0a0a0a strictly for the primary focal action.",
+        "visualCraftScore": 89,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents",
+        "docs"
+      ]
+    },
+    {
+      "id": "sec-stenzeldigital-de-navbar",
+      "siteUrl": "https://stenzeldigital.de",
+      "pageUrl": "https://stenzeldigital.de/",
+      "hostname": "stenzeldigital.de",
+      "siteTitle": "Webagentur aus Bergkamen: Webdesign, KI & SEO | Stenzel Digital",
+      "kind": "navbar",
+      "capturedAt": "2026-12-20T11:28:00.380Z",
+      "screenshotUrl": "/section-vault/stenzeldigital-de-navbar.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 75
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#000000",
+        "ink": "#fafafa",
+        "accent": "#fafafa",
+        "borderColor": "#fafafa",
+        "width": 1440,
+        "height": 75,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "12px",
+        "headlineFont": "Geist-2beb79bf4e7db3c8",
+        "headlineSize": "16px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Stenzel Digital",
+          "Leistungen",
+          "Kunden",
+          "Ratgeber"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<header>\n  <div data-layout=\"grid cols-2 gap-normal\">\n    <a data-layout=\"flex gap-13.6px\">\n      <span>Stenzel Digital</span>\n    </a>\n  </div>\n</header>",
+      "vision": {
+        "archetype": "Minimal Hairline Top Navigation Bar (75px)",
+        "summary": "Live-rendered navbar from stenzeldigital.de combining high-contrast obsidian surfaces (#000000) with disciplined Geist-2beb79bf4e7db3c8 hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×75px, padding 0px 0px) using centered single-rail composition on a deep low-glare dark #000000 canvas.",
+        "microDetails": [
+          "Display typography set in Geist-2beb79bf4e7db3c8 at 16px (tracking normal) paired with #fafafa primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle #fafafa hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Minimal Hairline Top Navigation Bar (75px) inspired by stenzeldigital.de's navbar architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #000000 with #fafafa ink. Set the primary heading in Geist-2beb79bf4e7db3c8 (16px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #fafafa strictly for the primary focal action.",
+        "visualCraftScore": 89,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents",
         "devtools"
       ]
     }

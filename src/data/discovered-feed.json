@@ -1,5 +1,5 @@
 {
-  "lastCrawlAt": "2026-12-20T03:03:12.178Z",
+  "lastCrawlAt": "2026-12-20T11:27:39.849Z",
   "totalIndexed": 64,
   "galleriesMonitored": [
     "deadsimplesites.com",
@@ -23,7 +23,7 @@
       "title": "Trigger.dev | Open source platform for durable AI agents",
       "description": "Trigger.dev is the open source platform for durable AI agents and workflows in TypeScript. Long-running tasks with retries, queues, and LLM observability.",
       "sourceGallery": "21st.dev",
-      "scrapedAt": "2026-12-20T03:03:06.900Z",
+      "scrapedAt": "2026-12-20T11:27:34.967Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -83,7 +83,7 @@
       "title": "Mintlify - The documentation platform for agents",
       "description": "Self-updating documentation for startups, enterprises, and agents.",
       "sourceGallery": "curated.design",
-      "scrapedAt": "2026-12-20T03:03:05.716Z",
+      "scrapedAt": "2026-12-20T11:27:33.458Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -145,7 +145,7 @@
       "title": "Stripe | Financial Infrastructure to Grow Your Revenue",
       "description": "Stripe is a financial services platform that helps all types of businesses accept payments, build flexible billing models, and manage money movement.",
       "sourceGallery": "awwwards.com",
-      "scrapedAt": "2026-12-20T03:03:05.195Z",
+      "scrapedAt": "2026-12-20T11:27:33.022Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -206,7 +206,7 @@
       "title": "Clerk | Auth and User Management for Humans and Agents",
       "description": "The complete identity layer for web, mobile, and agent-native apps. Sign-in, user management, organizations, and agent authentication, with prebuilt UI.",
       "sourceGallery": "21st.dev",
-      "scrapedAt": "2026-12-20T03:03:06.264Z",
+      "scrapedAt": "2026-12-20T11:27:34.073Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -267,7 +267,7 @@
       "title": "AI Coding Agent for Building Ambitious Software | Cursor",
       "description": "Built to make you extraordinarily productive, agents turn ideas into code. Accelerate development by handing off tasks to Cursor.",
       "sourceGallery": "godly.website",
-      "scrapedAt": "2026-12-20T03:03:06.313Z",
+      "scrapedAt": "2026-12-20T11:27:34.001Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -328,7 +328,7 @@
       "title": "Cosmos",
       "description": "Your space for inspiration",
       "sourceGallery": "curated.design",
-      "scrapedAt": "2026-12-20T03:03:07.541Z",
+      "scrapedAt": "2026-12-20T11:27:36.233Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -390,7 +390,7 @@
       "title": "Neon — Postgres backends for apps and agents",
       "description": "The backend for apps and agents. Build with Lakebase Postgres, Auth, Functions, Storage, and an AI Gateway: instant, branchable, serverless.",
       "sourceGallery": "darkmodedesign.com",
-      "scrapedAt": "2026-12-20T03:03:07.691Z",
+      "scrapedAt": "2026-12-20T11:27:35.837Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -569,7 +569,7 @@
       "title": "Daylight | A More Caring Computer",
       "description": "Daylight Computer (DC1) is a new kind of calm computer, designed for deep work and health.",
       "sourceGallery": "godly.website",
-      "scrapedAt": "2026-12-20T03:03:05.378Z",
+      "scrapedAt": "2026-12-20T11:27:33.145Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -630,7 +630,7 @@
       "title": "PlanetScale - the world’s fastest and most scalable cloud hosting for Vi",
       "description": "PlanetScale offers the world’s fastest and most scalable cloud hosting for Vitess, Neki, and Postgres.",
       "sourceGallery": "landings.dev",
-      "scrapedAt": "2026-12-20T03:03:06.098Z",
+      "scrapedAt": "2026-12-20T11:27:33.915Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -672,7 +672,7 @@
       "title": "Agentic Infrastructure - Vercel",
       "description": "The autonomous stack for every app and agent.",
       "sourceGallery": "a1.gallery",
-      "scrapedAt": "2026-12-20T03:03:05.308Z",
+      "scrapedAt": "2026-12-20T11:27:32.922Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -734,7 +734,7 @@
       "title": "Zed — Your last next editor",
       "description": "Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
       "sourceGallery": "deadsimplesites.com",
-      "scrapedAt": "2026-12-20T03:03:04.596Z",
+      "scrapedAt": "2026-12-20T11:27:32.198Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -794,7 +794,7 @@
       "title": "Supabase | The Postgres Development Platform",
       "description": "Build production-grade applications with a Postgres database, Authentication, instant APIs, Realtime, Functions, Storage and Vector embeddings. Start for free.",
       "sourceGallery": "darkmodedesign.com",
-      "scrapedAt": "2026-12-20T03:03:05.343Z",
+      "scrapedAt": "2026-12-20T11:27:33.095Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -856,7 +856,7 @@
       "title": "Liveblocks | Realtime and sync for the agentic web",
       "description": "Liveblocks provides the infrastructure to handle concurrent edits on shared data, so people and AI agents can collaborate without breaking your app.",
       "sourceGallery": "21st.dev",
-      "scrapedAt": "2026-12-20T03:03:08.088Z",
+      "scrapedAt": "2026-12-20T11:27:35.813Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -1216,7 +1216,7 @@
       "title": "Dub - The Modern Link Attribution Platform",
       "description": "Dub is the modern link attribution platform for short links, conversion tracking, and affiliate programs.",
       "sourceGallery": "landings.dev",
-      "scrapedAt": "2026-12-20T03:03:04.298Z",
+      "scrapedAt": "2026-12-20T11:27:32.067Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -2176,7 +2176,7 @@
       "title": "Umami Cloud",
       "description": "Extracted design & motion genome from cloud.umami.is",
       "sourceGallery": "minimal.gallery",
-      "scrapedAt": "2026-12-20T03:03:10.026Z",
+      "scrapedAt": "2026-12-20T11:27:37.428Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -2237,7 +2237,7 @@
       "title": "Atmos",
       "description": "Atmos is a nonprofit media organization focused on the cross-pollination of climate and culture, delivering award-winning journalism and creative storytelling.",
       "sourceGallery": "footer.design",
-      "scrapedAt": "2026-12-20T03:03:08.657Z",
+      "scrapedAt": "2026-12-20T11:27:36.921Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -2297,7 +2297,7 @@
       "title": "Kite — the design canvas for AI agents and humans",
       "description": "Kite is an AI design tool your agents work in: Claude, ChatGPT or Cursor design on one canvas with your team, in your design system. Free to start.",
       "sourceGallery": "a1.gallery",
-      "scrapedAt": "2026-12-20T03:03:10.069Z",
+      "scrapedAt": "2026-12-20T11:27:37.545Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -2593,6 +2593,127 @@
       "motionEngines": [
         "Native CSS View Transitions"
       ],
+      "honorsReducedMotion": true
+    },
+    {
+      "id": "live-resend-com",
+      "url": "https://resend.com/",
+      "hostname": "resend.com",
+      "title": "Resend · Email for developers",
+      "description": "The best way to reach humans instead of spam folders. Deliver transactional and marketing emails at scale.",
+      "sourceGallery": "darkmodedesign.com",
+      "scrapedAt": "2026-12-20T11:27:32.284Z",
+      "craftScore": 99,
+      "grade": "A+",
+      "strengths": [
+        "Custom motion curves (custom cubic-bezier)",
+        "Honors @media (prefers-reduced-motion)",
+        "Uses tabular-nums for numeric alignment",
+        "Modern CSS intrinsic layout (@container / subgrid)",
+        "Tokenized CSS architecture (60+ custom properties)",
+        "OpenType features enabled (inherit)"
+      ],
+      "mode": "light",
+      "bg": "#fff",
+      "ink": "#000",
+      "accent": "#62ffb3",
+      "palette": [
+        "#fff",
+        "#000",
+        "#111",
+        "#62ffb3",
+        "#8c8c8c"
+      ],
+      "primaryFont": "Inter Website",
+      "primaryEasing": "cubic-bezier(.4, 0, .2, 1)",
+      "bezierCurves": [
+        {
+          "curve": "cubic-bezier(.4, 0, .2, 1)",
+          "count": 71,
+          "feel": "custom cubic-bezier"
+        },
+        {
+          "curve": "cubic-bezier(.4,0,.2,1)",
+          "count": 13,
+          "feel": "custom cubic-bezier"
+        },
+        {
+          "curve": "cubic-bezier(0, 0, .2, 1)",
+          "count": 9,
+          "feel": "custom cubic-bezier"
+        }
+      ],
+      "keyframes": [
+        "spin",
+        "ping",
+        "pulse",
+        "rejected-shake",
+        "ai-shimmer-text",
+        "scroll-x"
+      ],
+      "motionEngines": [
+        "Three.js / WebGL Shader",
+        "Native CSS View Transitions",
+        "Native CSS Scroll-Driven Animations"
+      ],
+      "honorsReducedMotion": true
+    },
+    {
+      "id": "live-chartslibraryui-com",
+      "url": "https://chartslibraryui.com/",
+      "hostname": "chartslibraryui.com",
+      "title": "ChartslibraryUI: Chart library for React and JavaScript",
+      "description": "A chart library for React, JavaScript and Python: 74 chart types, from line, bar and scatter to sankey, candlestick and waterfall. No other chart library undern",
+      "sourceGallery": "darkmodedesign.com",
+      "scrapedAt": "2026-12-20T11:27:36.406Z",
+      "craftScore": 99,
+      "grade": "A+",
+      "strengths": [
+        "Custom motion curves (custom cubic-bezier)",
+        "Honors @media (prefers-reduced-motion)",
+        "Uses tabular-nums for numeric alignment",
+        "Modern CSS intrinsic layout (@container / subgrid)",
+        "Tokenized CSS architecture (60+ custom properties)",
+        "OpenType features enabled (inherit)"
+      ],
+      "mode": "dark",
+      "bg": "#0b0b0b",
+      "ink": "#fff",
+      "accent": "#191919",
+      "palette": [
+        "#0b0b0b",
+        "#fff",
+        "#191919",
+        "#efefef",
+        "#ccc"
+      ],
+      "primaryFont": "Inter",
+      "primaryEasing": "cubic-bezier(.4, 0, .2, 1)",
+      "bezierCurves": [
+        {
+          "curve": "cubic-bezier(.4, 0, .2, 1)",
+          "count": 2,
+          "feel": "custom cubic-bezier"
+        },
+        {
+          "curve": "cubic-bezier(.4, 0, 1, 1)",
+          "count": 1,
+          "feel": "custom cubic-bezier"
+        },
+        {
+          "curve": "cubic-bezier(0, 0, .2, 1)",
+          "count": 1,
+          "feel": "custom cubic-bezier"
+        }
+      ],
+      "keyframes": [
+        "clui-pulse",
+        "marquee",
+        "fade-in",
+        "hero-float",
+        "pulse"
+      ],
+      "motionEngines": [],
       "honorsReducedMotion": true
     },
     {
@@ -2942,7 +3063,7 @@
       "title": "Scootch — Design QA inspector for agent-built React apps",
       "description": "Scootch is a free, open source design inspector for React. Tweak spacing, type, colour and more in the browser against your tokens, and hand the notes to your A",
       "sourceGallery": "footer.design",
-      "scrapedAt": "2026-12-20T03:03:10.039Z",
+      "scrapedAt": "2026-12-20T11:27:37.662Z",
       "craftScore": 98,
       "grade": "A+",
       "strengths": [
@@ -3237,6 +3358,64 @@
       "honorsReducedMotion": true
     },
     {
+      "id": "live-stenzeldigital-de",
+      "url": "https://stenzeldigital.de/",
+      "hostname": "stenzeldigital.de",
+      "title": "Webagentur aus Bergkamen: Webdesign, KI &amp; SEO | Stenzel Digital",
+      "description": "Webagentur und Digitalagentur aus Bergkamen: Webdesign, Onlineshops, KI, SEO und GEO aus einer Hand. Für den Kreis Unna, Dortmund, Hamm und bundesweit.",
+      "sourceGallery": "darkmodedesign.com",
+      "scrapedAt": "2026-12-20T11:27:35.608Z",
+      "craftScore": 98,
+      "grade": "A+",
+      "strengths": [
+        "Custom motion curves (custom cubic-bezier)",
+        "Honors @media (prefers-reduced-motion)",
+        "Uses tabular-nums for numeric alignment",
+        "Modern CSS intrinsic layout (@container / subgrid)",
+        "Tokenized CSS architecture (60+ custom properties)"
+      ],
+      "mode": "dark",
+      "bg": "#000",
+      "ink": "#fafafa",
+      "accent": "#0a0a0a",
+      "palette": [
+        "#000",
+        "#0a0a0a",
+        "#fafafa",
+        "#2a2a2a",
+        "#a1a1aa"
+      ],
+      "primaryFont": "Geist-2beb79bf4e7db3c8",
+      "primaryEasing": "cubic-bezier(.45,0,.55,1)",
+      "bezierCurves": [
+        {
+          "curve": "cubic-bezier(.45,0,.55,1)",
+          "count": 2,
+          "feel": "custom cubic-bezier"
+        },
+        {
+          "curve": "cubic-bezier(.22,.61,.36,1)",
+          "count": 1,
+          "feel": "custom cubic-bezier"
+        },
+        {
+          "curve": "cubic-bezier(.16,1,.3,1)",
+          "count": 1,
+          "feel": "snappy out-expo (Linear/Vercel grade)"
+        }
+      ],
+      "keyframes": [
+        "brand-bar",
+        "hero-in",
+        "hh-in",
+        "home-logos-in"
+      ],
+      "motionEngines": [
+        "GSAP / ScrollTrigger"
+      ],
+      "honorsReducedMotion": true
+    },
+    {
       "id": "live-kate-fm",
       "url": "https://kate.fm/",
       "hostname": "kate.fm",
@@ -3402,7 +3581,7 @@
       "title": "Midday — The business stack for modern founders",
       "description": "Invoicing, automatic reconciliation, time tracking, documents, and financial exports in one place. The business stack that replaces the tools you&#x27;ve outgro",
       "sourceGallery": "godly.website",
-      "scrapedAt": "2026-12-20T03:03:05.082Z",
+      "scrapedAt": "2026-12-20T11:27:32.755Z",
       "craftScore": 96,
       "grade": "A+",
       "strengths": [
@@ -3460,7 +3639,7 @@
       "title": "Emil Kowalski",
       "description": "Design engineer working on AI for UI.",
       "sourceGallery": "a1.gallery",
-      "scrapedAt": "2026-12-20T03:03:06.459Z",
+      "scrapedAt": "2026-12-20T11:27:34.402Z",
       "craftScore": 96,
       "grade": "A+",
       "strengths": [
@@ -3518,7 +3697,7 @@
       "title": "One Page Love — One Page Website Inspiration and Templates",
       "description": "One Page Love is a One Page website design gallery showcasing the best Single Page websites, templates and resources.",
       "sourceGallery": "onepagelove.com",
-      "scrapedAt": "2026-12-20T03:03:10.322Z",
+      "scrapedAt": "2026-12-20T11:27:37.980Z",
       "craftScore": 96,
       "grade": "A+",
       "strengths": [
@@ -3574,7 +3753,7 @@
       "title": "Bryn Taylor · Freelance Product &amp; Website Designer",
       "description": "Freelance product &amp; website designer with 12+ years experience. Worked with Monzo, Pleo, Mastercard &amp; Trustpilot. Based in Copenhagen, available worldwi",
       "sourceGallery": "a1.gallery",
-      "scrapedAt": "2026-12-20T03:03:10.200Z",
+      "scrapedAt": "2026-12-20T11:27:37.337Z",
       "craftScore": 96,
       "grade": "A+",
       "strengths": [
@@ -3621,169 +3800,6 @@
         "home-slide-up-sm",
         "home-fade-in",
         "home-divider-grow"
-      ],
-      "motionEngines": [],
-      "honorsReducedMotion": true
-    },
-    {
-      "id": "live-plastic-audio",
-      "url": "https://plastic.audio/",
-      "hostname": "plastic.audio",
-      "title": "Plastic: apps for people who make music",
-      "description": "Plastic makes apps for people who make music: Clips, a lyric video maker, DOT, an audio recorder for Mac, and Stamps, a music tag editor. Plus free tools.",
-      "sourceGallery": "darkmodedesign.com",
-      "scrapedAt": "2026-12-05T05:30:05.584Z",
-      "craftScore": 96,
-      "grade": "A+",
-      "strengths": [
-        "Custom motion curves (snappy out-expo (Linear/Vercel grade))",
-        "Honors @media (prefers-reduced-motion)",
-        "Modern CSS intrinsic layout (@container / subgrid)",
-        "Tokenized CSS architecture (25+ custom properties)",
-        "OpenType features enabled (\"kern\",\"liga\",\"ss02\",\"ss05\",\"ss06\")"
-      ],
-      "mode": "dark",
-      "bg": "#0a0a0a",
-      "ink": "#ffffff",
-      "accent": "#ededed",
-      "palette": [
-        "#ffffff",
-        "#0a0a0a",
-        "#ededed",
-        "#a8a8a8",
-        "#000"
-      ],
-      "primaryFont": "Uncut Sans",
-      "primaryEasing": "cubic-bezier(.2,.8,.2,1)",
-      "bezierCurves": [
-        {
-          "curve": "cubic-bezier(.2,.8,.2,1)",
-          "count": 5,
-          "feel": "snappy out-expo (Linear/Vercel grade)"
-        }
-      ],
-      "keyframes": [
-        "pxstar",
-        "pxh1",
-        "pxh2",
-        "pxh3",
-        "pxrise"
-      ],
-      "motionEngines": [],
-      "honorsReducedMotion": true
-    },
-    {
-      "id": "live-www-blond-cc",
-      "url": "https://www.blond.cc/",
-      "hostname": "www.blond.cc",
-      "title": "BLOND — Industrial Design and Product Design",
-      "description": "London Industrial Design agency BLOND. Design Consulting, Branding, UX UI, Packaging. Ranked top product design consultancy Red Dot Awards.",
-      "sourceGallery": "minimal.gallery",
-      "scrapedAt": "2026-12-11T13:02:54.754Z",
-      "craftScore": 96,
-      "grade": "A+",
-      "strengths": [
-        "Custom motion curves (custom cubic-bezier)",
-        "Honors @media (prefers-reduced-motion)",
-        "Uses tabular-nums for numeric alignment",
-        "Tokenized CSS architecture (60+ custom properties)",
-        "OpenType features enabled (inherit)"
-      ],
-      "mode": "dark",
-      "bg": "#000",
-      "ink": "#efefef",
-      "accent": "#1d1717",
-      "palette": [
-        "#000",
-        "#1d1717",
-        "#efefef",
-        "#fff",
-        "#d9d9d9"
-      ],
-      "primaryFont": "monumentGrotesk",
-      "primaryEasing": "cubic-bezier(.77,0,.175,1)",
-      "bezierCurves": [
-        {
-          "curve": "cubic-bezier(.77,0,.175,1)",
-          "count": 5,
-          "feel": "custom cubic-bezier"
-        },
-        {
-          "curve": "cubic-bezier(.165,.84,.44,1)",
-          "count": 3,
-          "feel": "custom cubic-bezier"
-        },
-        {
-          "curve": "cubic-bezier(0, 0, .2, 1)",
-          "count": 1,
-          "feel": "custom cubic-bezier"
-        }
-      ],
-      "keyframes": [
-        "tw-fade-travel-t",
-        "tw-fade-travel-b",
-        "tw-fade-travel-l",
-        "tw-fade-travel-r",
-        "tw-fade-travel-r-leading",
-        "tw-fade-travel-l-trailing"
-      ],
-      "motionEngines": [
-        "Native CSS Scroll-Driven Animations"
-      ],
-      "honorsReducedMotion": true
-    },
-    {
-      "id": "live-chrishalaska-com",
-      "url": "https://chrishalaska.com/",
-      "hostname": "chrishalaska.com",
-      "title": "Chris Halaska | Product designer and owner",
-      "description": "Product designer and owner in Dubai. Design the right thing, the right way: I help you decide what to build, set the design direction, then shape it into protot",
-      "sourceGallery": "minimal.gallery",
-      "scrapedAt": "2026-12-15T09:16:27.005Z",
-      "craftScore": 96,
-      "grade": "A+",
-      "strengths": [
-        "Custom motion curves (iOS sheet deceleration)",
-        "Honors @media (prefers-reduced-motion)",
-        "Uses tabular-nums for numeric alignment",
-        "Tokenized CSS architecture (19+ custom properties)",
-        "OpenType features enabled (\"tnum\")"
-      ],
-      "mode": "light",
-      "bg": "#fff",
-      "ink": "#1b1b18",
-      "accent": "#e9e9e6",
-      "palette": [
-        "#fff",
-        "#e9e9e6",
-        "#6f6f6f",
-        "#f2f2f0",
-        "#ffffff"
-      ],
-      "primaryFont": "Geist",
-      "primaryEasing": "cubic-bezier(.32,.72,0,1)",
-      "bezierCurves": [
-        {
-          "curve": "cubic-bezier(.32,.72,0,1)",
-          "count": 4,
-          "feel": "iOS sheet deceleration"
-        },
-        {
-          "curve": "cubic-bezier(.2,.7,.2,1)",
-          "count": 3,
-          "feel": "custom cubic-bezier"
-        },
-        {
-          "curve": "cubic-bezier(.34,1.4,.64,1)",
-          "count": 2,
-          "feel": "overshoot spring"
-        }
-      ],
-      "keyframes": [
-        "sheet-in",
-        "sheet-fade",
-        "chip-in",
-        "nf-fallback"
       ],
       "motionEngines": [],
       "honorsReducedMotion": true
