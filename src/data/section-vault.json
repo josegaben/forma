@@ -1,13 +1,13 @@
 {
-  "lastVisualScanAt": "2026-12-21T13:56:35.980Z",
+  "lastVisualScanAt": "2026-12-21T23:57:58.412Z",
   "visionEngine": "playwright-computed-geometry (set GEMINI_API_KEY for Gemini 4 Hydrogen Vision)",
-  "totalSections": 355,
+  "totalSections": 358,
   "countsByKind": {
-    "pricing": 54,
+    "pricing": 55,
     "bento-features": 46,
-    "hero": 97,
+    "hero": 98,
     "cta-footer": 81,
-    "navbar": 77
+    "navbar": 78
   },
   "sections": [
     {
@@ -4637,6 +4637,95 @@
       ]
     },
     {
+      "id": "sec-antimetal-com-hero",
+      "siteUrl": "https://antimetal.com",
+      "pageUrl": "https://antimetal.com/",
+      "hostname": "antimetal.com",
+      "siteTitle": "Antimetal",
+      "kind": "hero",
+      "capturedAt": "2026-12-21T23:57:43.557Z",
+      "screenshotUrl": "/section-vault/antimetal-com-hero.jpg",
+      "dimensions": {
+        "width": 1425,
+        "height": 1398
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#5b5855",
+        "ink": "#b8b7b4",
+        "accent": "#b8b7b4",
+        "borderColor": "#a33f2d",
+        "width": 1425,
+        "height": 1398,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1425px",
+        "radiusSample": "3.35544e+07px",
+        "headlineFont": "signifier",
+        "headlineSize": "54px",
+        "headlineTracking": "-1.08px",
+        "backdropFilter": "none",
+        "childCardCount": 10,
+        "ctaTexts": [
+          "Book a Demo",
+          "7Patrols running",
+          "5Errors found",
+          "$1,200Savings"
+        ],
+        "activeAnimations": [
+          {
+            "name": "transition",
+            "duration": 500,
+            "easing": "ease"
+          },
+          {
+            "name": "transition",
+            "duration": 500,
+            "easing": "ease"
+          },
+          {
+            "name": "transition",
+            "duration": 500,
+            "easing": "ease"
+          },
+          {
+            "name": "transition",
+            "duration": 500,
+            "easing": "ease"
+          },
+          {
+            "name": "transition",
+            "duration": 500,
+            "easing": "ease"
+          },
+          {
+            "name": "transition",
+            "duration": 500,
+            "easing": "ease"
+          }
+        ]
+      },
+      "cleanDom": "<section>\n  <div data-layout=\"grid cols-53 gap-64px\">\n    <div data-layout=\"flex column gap-24px\">\n      <p>The autonomous system for production that diagnoses, fixes, and prevents issues across you</p>\n      <div data-layout=\"flex gap-24px\">\n        <a data-layout=\"flex gap-8px\" data-cta=\"bg:#b8b7b4 r:3.35544e+07px\">Book a Demo</a>\n      </div>\n    </div>\n  </div>\n  <div data-layout=\"grid cols-53\">\n    <div data-layout=\"flex column gap-24px\">\n      <p>Trusted by engineering teams at</p>\n    </div>\n  </div>\n</section>",
+      "vision": {
+        "archetype": "Asymmetric Split Editorial Hero (4-column)",
+        "summary": "Live-rendered hero from antimetal.com combining high-contrast obsidian surfaces (#5b5855) with disciplined signifier hierarchy and 10 structured sub-modules.",
+        "layoutMechanics": "BLOCK container (1425×1398px, padding 0px 0px) using 4-column composition on a deep low-glare dark #5b5855 canvas.",
+        "microDetails": [
+          "Display typography set in signifier at 54px (tracking -1.08px) paired with #b8b7b4 primary ink.",
+          "Zero-clutter structural framing with 3.35544e+07px radii and subtle #a33f2d hairlines.",
+          "GPU-friendly motion choreography (6 live WAAPI timelines, primary easing ease)."
+        ],
+        "agentRecreationPrompt": "Build a Asymmetric Split Editorial Hero (4-column) inspired by antimetal.com's hero architecture: use a block wrapper (max-width 1425px, padding 0px 0px, gap normal) on background #5b5855 with #b8b7b4 ink. Set the primary heading in signifier (54px, letter-spacing -1.08px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #b8b7b4 strictly for the primary focal action.",
+        "visualCraftScore": 95,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "productivity"
+      ]
+    },
+    {
       "id": "sec-treg-to-pricing",
       "siteUrl": "https://treg.to",
       "pageUrl": "https://treg.to/",
@@ -8756,6 +8845,70 @@
       "tags": [
         "ai-agents",
         "devtools"
+      ]
+    },
+    {
+      "id": "sec-antimetal-com-pricing",
+      "siteUrl": "https://antimetal.com",
+      "pageUrl": "https://antimetal.com/",
+      "hostname": "antimetal.com",
+      "siteTitle": "Antimetal",
+      "kind": "pricing",
+      "capturedAt": "2026-12-21T23:57:54.661Z",
+      "screenshotUrl": "/section-vault/antimetal-com-pricing.jpg",
+      "dimensions": {
+        "width": 1266,
+        "height": 765
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#f5f6f1",
+        "ink": "#494643",
+        "accent": "#494643",
+        "borderColor": "#a33f2d",
+        "width": 1266,
+        "height": 765,
+        "layoutMode": "flex",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1266px",
+        "radiusSample": "6px",
+        "headlineFont": "GeistSans",
+        "headlineSize": "14px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 9,
+        "ctaTexts": [
+          "7Patrols running",
+          "5Errors found",
+          "$1,200Savings",
+          "24Events"
+        ],
+        "activeAnimations": [
+          {
+            "name": "hd-glint",
+            "duration": 2000,
+            "easing": "linear"
+          }
+        ]
+      },
+      "cleanDom": "",
+      "vision": {
+        "archetype": "9-Tier Transparent Pricing Matrix",
+        "summary": "Live-rendered pricing from antimetal.com combining airy neutral stone/white surfaces (#f5f6f1) with disciplined GeistSans hierarchy and 9 structured sub-modules.",
+        "layoutMechanics": "FLEX container (1266×765px, padding 0px 0px) using 4-column composition on a crisp editorial light #f5f6f1 canvas.",
+        "microDetails": [
+          "Display typography set in GeistSans at 14px (tracking normal) paired with #494643 primary ink.",
+          "Zero-clutter structural framing with 6px radii and subtle #a33f2d hairlines.",
+          "GPU-friendly motion choreography (1 live WAAPI timelines, primary easing linear)."
+        ],
+        "agentRecreationPrompt": "Build a 9-Tier Transparent Pricing Matrix inspired by antimetal.com's pricing architecture: use a flex wrapper (max-width 1266px, padding 0px 0px, gap normal) on background #f5f6f1 with #494643 ink. Set the primary heading in GeistSans (14px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #494643 strictly for the primary focal action.",
+        "visualCraftScore": 94,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "modern-saas"
       ]
     },
     {
@@ -15027,6 +15180,95 @@
       "tags": [
         "ai-agents",
         "devtools"
+      ]
+    },
+    {
+      "id": "sec-antimetal-com-navbar",
+      "siteUrl": "https://antimetal.com",
+      "pageUrl": "https://antimetal.com/",
+      "hostname": "antimetal.com",
+      "siteTitle": "Antimetal",
+      "kind": "navbar",
+      "capturedAt": "2026-12-21T23:57:39.171Z",
+      "screenshotUrl": "/section-vault/antimetal-com-navbar.jpg",
+      "dimensions": {
+        "width": 1425,
+        "height": 88
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#5b5855",
+        "ink": "#b8b7b4",
+        "accent": "#b8b7b4",
+        "borderColor": "#b8b7b4",
+        "width": 1425,
+        "height": 88,
+        "layoutMode": "flex",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1425px",
+        "radiusSample": "8px",
+        "headlineFont": "GeistSans",
+        "headlineSize": "16px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Antimetal",
+          "Blog",
+          "Careers",
+          "Sign In"
+        ],
+        "activeAnimations": [
+          {
+            "name": "transition",
+            "duration": 500,
+            "easing": "ease"
+          },
+          {
+            "name": "transition",
+            "duration": 500,
+            "easing": "ease"
+          },
+          {
+            "name": "transition",
+            "duration": 500,
+            "easing": "ease"
+          },
+          {
+            "name": "transition",
+            "duration": 500,
+            "easing": "ease"
+          },
+          {
+            "name": "transition",
+            "duration": 500,
+            "easing": "ease"
+          },
+          {
+            "name": "transition",
+            "duration": 500,
+            "easing": "ease"
+          }
+        ]
+      },
+      "cleanDom": "<header data-layout=\"flex\">\n  <div data-layout=\"flex gap-24px\">\n    <div data-layout=\"flex gap-6px\">\n      <a data-layout=\"flex gap-8px\" data-cta=\"ghost r:6px\">Sign In</a>\n    </div>\n  </div>\n</header>",
+      "vision": {
+        "archetype": "Minimal Hairline Top Navigation Bar (88px)",
+        "summary": "Live-rendered navbar from antimetal.com combining high-contrast obsidian surfaces (#5b5855) with disciplined GeistSans hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "FLEX container (1425×88px, padding 0px 0px) using centered single-rail composition on a deep low-glare dark #5b5855 canvas.",
+        "microDetails": [
+          "Display typography set in GeistSans at 16px (tracking normal) paired with #b8b7b4 primary ink.",
+          "Zero-clutter structural framing with 8px radii and subtle #b8b7b4 hairlines.",
+          "GPU-friendly motion choreography (6 live WAAPI timelines, primary easing ease)."
+        ],
+        "agentRecreationPrompt": "Build a Minimal Hairline Top Navigation Bar (88px) inspired by antimetal.com's navbar architecture: use a flex wrapper (max-width 1425px, padding 0px 0px, gap normal) on background #5b5855 with #b8b7b4 ink. Set the primary heading in GeistSans (16px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #b8b7b4 strictly for the primary focal action.",
+        "visualCraftScore": 92,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "modern-saas"
       ]
     },
     {
