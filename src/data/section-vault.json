@@ -1,5 +1,5 @@
 {
-  "lastVisualScanAt": "2026-12-22T05:28:59.726Z",
+  "lastVisualScanAt": "2026-12-22T13:17:36.787Z",
   "visionEngine": "playwright-computed-geometry (set GEMINI_API_KEY for Gemini 4 Hydrogen Vision)",
   "totalSections": 358,
   "countsByKind": {
@@ -1182,7 +1182,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "bento-features",
-      "capturedAt": "2026-12-21T03:26:57.444Z",
+      "capturedAt": "2026-12-22T13:17:36.350Z",
       "screenshotUrl": "/section-vault/treg-to-bento-features.jpg",
       "dimensions": {
         "width": 1440,
@@ -4555,7 +4555,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "hero",
-      "capturedAt": "2026-12-21T03:26:56.920Z",
+      "capturedAt": "2026-12-22T13:17:35.625Z",
       "screenshotUrl": "/section-vault/treg-to-hero.jpg",
       "dimensions": {
         "width": 1280,
@@ -4732,7 +4732,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "pricing",
-      "capturedAt": "2026-12-21T03:26:57.197Z",
+      "capturedAt": "2026-12-22T13:17:35.982Z",
       "screenshotUrl": "/section-vault/treg-to-pricing.jpg",
       "dimensions": {
         "width": 1440,
@@ -16011,7 +16011,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "navbar",
-      "capturedAt": "2026-12-21T03:26:56.667Z",
+      "capturedAt": "2026-12-22T13:17:35.246Z",
       "screenshotUrl": "/section-vault/treg-to-navbar.jpg",
       "dimensions": {
         "width": 1440,
@@ -16069,7 +16069,7 @@
       "hostname": "treg.to",
       "siteTitle": "treg.to: OpenRouter for agent tools and data, pay per call",
       "kind": "cta-footer",
-      "capturedAt": "2026-12-21T03:26:57.673Z",
+      "capturedAt": "2026-12-22T13:17:36.649Z",
       "screenshotUrl": "/section-vault/treg-to-cta-footer.jpg",
       "dimensions": {
         "width": 1440,
