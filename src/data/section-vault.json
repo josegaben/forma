@@ -1,13 +1,13 @@
 {
-  "lastVisualScanAt": "2026-12-29T14:23:11.663Z",
+  "lastVisualScanAt": "2026-12-29T22:59:01.348Z",
   "visionEngine": "playwright-computed-geometry (set GEMINI_API_KEY for Gemini 4 Hydrogen Vision)",
-  "totalSections": 362,
+  "totalSections": 365,
   "countsByKind": {
-    "pricing": 56,
+    "pricing": 57,
     "bento-features": 46,
-    "hero": 99,
+    "hero": 100,
     "cta-footer": 82,
-    "navbar": 79
+    "navbar": 80
   },
   "sections": [
     {
@@ -9004,6 +9004,60 @@
       ]
     },
     {
+      "id": "sec-flowmusic-app-pricing",
+      "siteUrl": "https://www.flowmusic.app",
+      "pageUrl": "https://www.flowmusic.app/pricing",
+      "hostname": "flowmusic.app",
+      "siteTitle": "Free AI Music Generator | Google Flow Music Pricing",
+      "kind": "pricing",
+      "capturedAt": "2026-12-29T22:58:57.483Z",
+      "screenshotUrl": "/section-vault/flowmusic-app-pricing.jpg",
+      "dimensions": {
+        "width": 1353,
+        "height": 360
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#fafaf9",
+        "ink": "#ffffff",
+        "accent": "#ffffff",
+        "borderColor": "#050506",
+        "width": 1353,
+        "height": 360,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1353px",
+        "radiusSample": "12px",
+        "headlineFont": "Google Sans",
+        "headlineSize": "48px",
+        "headlineTracking": "-0.96px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [],
+        "activeAnimations": []
+      },
+      "cleanDom": "<div>\n  <img width=\"1353\" height=\"360\" alt=\"Pricing\" />\n  <div data-layout=\"flex column gap-16px\">\n    <div>Plans that grow with you</div>\n    <h1 data-type=\"Google Sans 48px/-0.96px\">\n      Unl ck yo r mu ic potenti l\n      <span>o</span>\n      <span>u</span>\n      <span>s</span>\n      <span>a</span>\n    </h1>\n      <img width=\"128\" height=\"24\" alt=\"Flow Music\" />\n  </div>\n</div>",
+      "vision": {
+        "archetype": "Structured Usage & Plan Comparison Grid",
+        "summary": "Live-rendered pricing from flowmusic.app combining airy neutral stone/white surfaces (#fafaf9) with disciplined Google Sans hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1353×360px, padding 0px 0px) using centered single-rail composition on a crisp editorial light #fafaf9 canvas.",
+        "microDetails": [
+          "Display typography set in Google Sans at 48px (tracking -0.96px) paired with #ffffff primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle #050506 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Structured Usage & Plan Comparison Grid inspired by flowmusic.app's pricing architecture: use a block wrapper (max-width 1353px, padding 0px 0px, gap normal) on background #fafaf9 with #ffffff ink. Set the primary heading in Google Sans (48px, letter-spacing -0.96px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #ffffff strictly for the primary focal action.",
+        "visualCraftScore": 94,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents",
+        "fintech-saas"
+      ]
+    },
+    {
       "id": "sec-linear-app-cta-footer",
       "siteUrl": "https://linear.app",
       "pageUrl": "https://linear.app/",
@@ -15540,6 +15594,61 @@
       "tags": [
         "ai-agents",
         "docs"
+      ]
+    },
+    {
+      "id": "sec-flowmusic-app-hero",
+      "siteUrl": "https://www.flowmusic.app",
+      "pageUrl": "https://www.flowmusic.app/",
+      "hostname": "flowmusic.app",
+      "siteTitle": "Google Flow Music: AI Music Generator & Song Maker",
+      "kind": "hero",
+      "capturedAt": "2026-12-29T22:58:55.479Z",
+      "screenshotUrl": "/section-vault/flowmusic-app-hero.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#101114",
+        "ink": "#ffffff",
+        "accent": "#ffffff",
+        "borderColor": "#ffffff",
+        "width": 1440,
+        "height": 900,
+        "layoutMode": "flex",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "16px",
+        "headlineFont": "Google Sans",
+        "headlineSize": "88px",
+        "headlineTracking": "-2.816px",
+        "backdropFilter": "none",
+        "childCardCount": 6,
+        "ctaTexts": [
+          "Get started"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<section data-layout=\"flex\">\n  <div data-layout=\"flex\">\n    <div>\n        <video width=\"465\" height=\"439\" alt=\"visual-asset\" />\n        <video width=\"370\" height=\"372\" alt=\"visual-asset\" />\n        <video width=\"658\" height=\"568\" alt=\"visual-asset\" />\n        <video width=\"616\" height=\"463\" alt=\"visual-asset\" />\n        <video width=\"367\" height=\"367\" alt=\"visual-asset\" />\n        <video width=\"449\" height=\"452\" alt=\"visual-asset\" />\n    </div>\n  </div>\n  <div data-layout=\"flex column\">\n    <h1 data-type=\"Google Sans 88px/-2.816px\">Your new music studio.</h1>\n    <p>Try Google's newest music model, Lyria 4, to create and edit songs. Unlimited downloads.</p>\n    <div data-layout=\"flex column gap-12px\">\n      <button data-layout=\"flex\" data-cta=\"bg:#ffffff r:9999px\">Get started</button>\n    </div>\n  </div>\n</section>",
+      "vision": {
+        "archetype": "Asymmetric Split Editorial Hero (4-column)",
+        "summary": "Live-rendered hero from flowmusic.app combining high-contrast obsidian surfaces (#101114) with disciplined Google Sans hierarchy and 6 structured sub-modules.",
+        "layoutMechanics": "FLEX container (1440×900px, padding 0px 0px) using 4-column composition on a deep low-glare dark #101114 canvas.",
+        "microDetails": [
+          "Display typography set in Google Sans at 88px (tracking -2.816px) paired with #ffffff primary ink.",
+          "Zero-clutter structural framing with 16px radii and subtle #ffffff hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Asymmetric Split Editorial Hero (4-column) inspired by flowmusic.app's hero architecture: use a flex wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #101114 with #ffffff ink. Set the primary heading in Google Sans (88px, letter-spacing -2.816px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #ffffff strictly for the primary focal action.",
+        "visualCraftScore": 92,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents"
       ]
     },
     {
@@ -22702,6 +22811,62 @@
       "tags": [
         "ai-agents",
         "docs"
+      ]
+    },
+    {
+      "id": "sec-flowmusic-app-navbar",
+      "siteUrl": "https://www.flowmusic.app",
+      "pageUrl": "https://www.flowmusic.app/",
+      "hostname": "flowmusic.app",
+      "siteTitle": "Google Flow Music: AI Music Generator & Song Maker",
+      "kind": "navbar",
+      "capturedAt": "2026-12-29T22:58:54.488Z",
+      "screenshotUrl": "/section-vault/flowmusic-app-navbar.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 64
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#121214",
+        "ink": "#ffffff",
+        "accent": "#ffffff",
+        "borderColor": "#ffffff",
+        "width": 1440,
+        "height": 64,
+        "layoutMode": "flex",
+        "gridColumns": null,
+        "gap": "16px",
+        "padding": "0px 43px",
+        "maxWidth": "1440px",
+        "radiusSample": "9999px",
+        "headlineFont": "Google Sans Text",
+        "headlineSize": "16px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Log in",
+          "Sign up"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<header data-layout=\"flex gap-16px\">\n  <a data-layout=\"flex gap-4px\">\n    <img width=\"220\" height=\"33\" alt=\"Google Flow Music\" />\n  </a>\n  <div data-layout=\"flex gap-10px\">\n    <button data-layout=\"flex gap-8px\" data-cta=\"bg:#ffffff r:9999px\">\n      <span>Log in</span>\n    </button>\n    <button data-layout=\"flex gap-8px\" data-cta=\"bg:#ffffff r:9999px\">\n      <span>Sign up</span>\n    </button>\n  </div>\n</header>",
+      "vision": {
+        "archetype": "Minimal Hairline Top Navigation Bar (64px)",
+        "summary": "Live-rendered navbar from flowmusic.app combining high-contrast obsidian surfaces (#121214) with disciplined Google Sans Text hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "FLEX container (1440×64px, padding 0px 43px, gap 16px) using centered single-rail composition on a deep low-glare dark #121214 canvas.",
+        "microDetails": [
+          "Display typography set in Google Sans Text at 16px (tracking normal) paired with #ffffff primary ink.",
+          "Zero-clutter structural framing with 9999px radii and subtle #ffffff hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Minimal Hairline Top Navigation Bar (64px) inspired by flowmusic.app's navbar architecture: use a flex wrapper (max-width 1440px, padding 0px 43px, gap 16px) on background #121214 with #ffffff ink. Set the primary heading in Google Sans Text (16px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #ffffff strictly for the primary focal action.",
+        "visualCraftScore": 89,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents"
       ]
     }
   ]
