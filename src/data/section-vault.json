@@ -1,13 +1,13 @@
 {
-  "lastVisualScanAt": "2026-12-30T13:30:10.840Z",
+  "lastVisualScanAt": "2026-12-30T23:10:13.618Z",
   "visionEngine": "playwright-computed-geometry (set GEMINI_API_KEY for Gemini 4 Hydrogen Vision)",
-  "totalSections": 373,
+  "totalSections": 378,
   "countsByKind": {
-    "pricing": 58,
-    "bento-features": 47,
-    "hero": 102,
-    "cta-footer": 84,
-    "navbar": 82
+    "pricing": 59,
+    "bento-features": 48,
+    "hero": 103,
+    "cta-footer": 85,
+    "navbar": 83
   },
   "sections": [
     {
@@ -9176,6 +9176,59 @@
       ]
     },
     {
+      "id": "sec-tar-com-bento-features",
+      "siteUrl": "https://www.tar.com",
+      "pageUrl": "https://www.tar.com/",
+      "hostname": "tar.com",
+      "siteTitle": "TAR - Powering Abundance",
+      "kind": "bento-features",
+      "capturedAt": "2026-12-30T23:10:09.883Z",
+      "screenshotUrl": "/section-vault/tar-com-bento-features.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 892
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#232120",
+        "accent": "#232120",
+        "borderColor": "#d7d4ce",
+        "width": 1440,
+        "height": 892,
+        "layoutMode": "grid",
+        "gridColumns": "12 tracks",
+        "gap": "56px 20.88px",
+        "padding": "0px 42px",
+        "maxWidth": "1680px",
+        "radiusSample": "12px",
+        "headlineFont": "OVR Last",
+        "headlineSize": "43px",
+        "headlineTracking": "-0.864px",
+        "backdropFilter": "none",
+        "childCardCount": 1,
+        "ctaTexts": [],
+        "activeAnimations": []
+      },
+      "cleanDom": "<section data-layout=\"grid cols-12 gap-56px\">\n  <header data-layout=\"grid cols-7 gap-16px\">\n    <p>Scope</p>\n    <h2 data-type=\"OVR Last 43px/-0.864px\">\n      <span>From land to power.</span>\n    </h2>\n    <p>We build and operate plants end‑to‑end. Start with powered land, add a shell, or build a t</p>\n  </header>\n</section>",
+      "vision": {
+        "archetype": "Editorial Feature Showcase Split",
+        "summary": "Live-rendered bento-features from tar.com combining airy neutral stone/white surfaces (#ffffff) with disciplined OVR Last hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "GRID container (1440×892px, padding 0px 42px, gap 56px 20.88px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in OVR Last at 43px (tracking -0.864px) paired with #232120 primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle #d7d4ce hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Editorial Feature Showcase Split inspired by tar.com's bento-features architecture: use a grid wrapper (max-width 1680px, padding 0px 42px, gap 56px 20.88px) on background #ffffff with #232120 ink. Set the primary heading in OVR Last (43px, letter-spacing -0.864px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #232120 strictly for the primary focal action.",
+        "visualCraftScore": 94,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "modern-saas"
+      ]
+    },
+    {
       "id": "sec-linear-app-cta-footer",
       "siteUrl": "https://linear.app",
       "pageUrl": "https://linear.app/",
@@ -15916,6 +15969,85 @@
       ]
     },
     {
+      "id": "sec-tar-com-hero",
+      "siteUrl": "https://www.tar.com",
+      "pageUrl": "https://www.tar.com/",
+      "hostname": "tar.com",
+      "siteTitle": "TAR - Powering Abundance",
+      "kind": "hero",
+      "capturedAt": "2026-12-30T23:10:09.386Z",
+      "screenshotUrl": "/section-vault/tar-com-hero.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 1332
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#232120",
+        "accent": "#232120",
+        "borderColor": "#232120",
+        "width": 1440,
+        "height": 1332,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "12px",
+        "headlineFont": "OVR Last",
+        "headlineSize": "45px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [],
+        "activeAnimations": [
+          {
+            "name": "TbqMQq_collapseCut",
+            "duration": 200,
+            "easing": "linear"
+          },
+          {
+            "name": "TbqMQq_collapseCutBack",
+            "duration": 200,
+            "easing": "linear"
+          },
+          {
+            "name": "TbqMQq_collapsePicture",
+            "duration": 200,
+            "easing": "linear"
+          },
+          {
+            "name": "TbqMQq_collapseOver",
+            "duration": 200,
+            "easing": "linear"
+          },
+          {
+            "name": "TbqMQq_collapseContent",
+            "duration": 200,
+            "easing": "linear"
+          }
+        ]
+      },
+      "cleanDom": "",
+      "vision": {
+        "archetype": "High-Contrast Centered Display Hero",
+        "summary": "Live-rendered hero from tar.com combining airy neutral stone/white surfaces (#ffffff) with disciplined OVR Last hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×1332px, padding 0px 0px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in OVR Last at 45px (tracking normal) paired with #232120 primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle #232120 hairlines.",
+          "GPU-friendly motion choreography (5 live WAAPI timelines, primary easing linear)."
+        ],
+        "agentRecreationPrompt": "Build a High-Contrast Centered Display Hero inspired by tar.com's hero architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #ffffff with #232120 ink. Set the primary heading in OVR Last (45px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #232120 strictly for the primary focal action.",
+        "visualCraftScore": 92,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "modern-saas"
+      ]
+    },
+    {
       "id": "sec-zed-dev-bento-features",
       "siteUrl": "https://zed.dev",
       "pageUrl": "https://zed.dev/",
@@ -16593,6 +16725,61 @@
       },
       "tags": [
         "modern-saas"
+      ]
+    },
+    {
+      "id": "sec-tar-com-pricing",
+      "siteUrl": "https://www.tar.com",
+      "pageUrl": "https://www.tar.com/",
+      "hostname": "tar.com",
+      "siteTitle": "TAR - Powering Abundance",
+      "kind": "pricing",
+      "capturedAt": "2026-12-30T23:10:09.654Z",
+      "screenshotUrl": "/section-vault/tar-com-pricing.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 1125
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#232120",
+        "accent": "#232120",
+        "borderColor": "#d7d4ce",
+        "width": 1440,
+        "height": 1125,
+        "layoutMode": "grid",
+        "gridColumns": "12 tracks",
+        "gap": "56px 20.88px",
+        "padding": "0px 42px",
+        "maxWidth": "1680px",
+        "radiusSample": "12px",
+        "headlineFont": "OVR Last",
+        "headlineSize": "12px",
+        "headlineTracking": "0.24px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [],
+        "activeAnimations": []
+      },
+      "cleanDom": "<section data-layout=\"grid cols-12 gap-56px\">\n  <section data-layout=\"grid cols-14 gap-16px\">\n    <h2 data-type=\"OVR Last 12px/0.24px\">Team</h2>\n    <p>We combine elite talent from energy and data centers with the best of finance, robotics an</p>\n    <ul data-layout=\"grid cols-2 gap-normal\">\n      <li>Tesla</li>\n      <li>Hut 8</li>\n      <li>AES</li>\n      <li>SpaceX</li>\n      <li>Zipline</li>\n      <li>Jump Trading</li>\n    </ul>\n  </section>\n  <section data-layout=\"grid cols-14\">\n    <h2 data-type=\"OVR Last 12px/0.24px\">Investors</h2>\n    <ul data-layout=\"grid cols-4 gap-normal\">\n      <li data-layout=\"grid cols-1 gap-2px\">\n        <span>Spark Capital</span>\n        <span>Series A lead</span>\n      </li>\n      <li data-layout=\"grid cols-1 gap-2px\">\n        <span>Buckley Ventures</span>\n        <span>Investor</span>\n      </li>\n      <li data-layout=\"grid cols-1 gap-2px\">\n        <span>Align Fund</span>\n        <span>Investor</span>\n      </li>\n      <li data-layout=\"grid cols-1 gap-2px\">\n        <span>Charlie Songhurst</span>\n        <span>Investor</span>\n      </li>\n      <li data-layout=\"grid cols-1 gap-2px\">Angels from Neuralink, Mercor and Anduril</li>\n    </ul>\n  </section>\n  <section data-layout=\"grid cols-14\">\n    <h2 data-type=\"OVR Last 12px/0.24px\">News</h2>\n  </section>\n</section>",
+      "vision": {
+        "archetype": "Structured Usage & Plan Comparison Grid",
+        "summary": "Live-rendered pricing from tar.com combining airy neutral stone/white surfaces (#ffffff) with disciplined OVR Last hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "GRID container (1440×1125px, padding 0px 42px, gap 56px 20.88px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in OVR Last at 12px (tracking 0.24px) paired with #232120 primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle #d7d4ce hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Structured Usage & Plan Comparison Grid inspired by tar.com's pricing architecture: use a grid wrapper (max-width 1680px, padding 0px 42px, gap 56px 20.88px) on background #ffffff with #232120 ink. Set the primary heading in OVR Last (12px, letter-spacing 0.24px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #232120 strictly for the primary focal action.",
+        "visualCraftScore": 91,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "devtools",
+        "fintech-saas",
+        "productivity"
       ]
     },
     {
@@ -23358,6 +23545,119 @@
           "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
         ],
         "agentRecreationPrompt": "Build a Architectural Conversion Band & Multi-Column Sitemap Footer inspired by multiply.co's cta-footer architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #fbfaf7 with #0f1012 ink. Set the primary heading in Figtree (13px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #0f1012 strictly for the primary focal action.",
+        "visualCraftScore": 89,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "modern-saas"
+      ]
+    },
+    {
+      "id": "sec-tar-com-navbar",
+      "siteUrl": "https://www.tar.com",
+      "pageUrl": "https://www.tar.com/",
+      "hostname": "tar.com",
+      "siteTitle": "TAR - Powering Abundance",
+      "kind": "navbar",
+      "capturedAt": "2026-12-30T23:10:09.176Z",
+      "screenshotUrl": "/section-vault/tar-com-navbar.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 57
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#232120",
+        "accent": "#232120",
+        "borderColor": "#232120",
+        "width": 1440,
+        "height": 57,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "12px",
+        "headlineFont": "OVR Last",
+        "headlineSize": "16px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "News",
+          "Careers",
+          "Contact"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<header>\n  <div data-layout=\"flex gap-24px\">\n    <nav data-layout=\"flex\">\n      <a data-layout=\"flex\">News</a>\n      <a data-layout=\"flex\">Careers</a>\n      <a data-layout=\"flex\">Contact</a>\n    </nav>\n  </div>\n</header>",
+      "vision": {
+        "archetype": "Minimal Hairline Top Navigation Bar (57px)",
+        "summary": "Live-rendered navbar from tar.com combining airy neutral stone/white surfaces (#ffffff) with disciplined OVR Last hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×57px, padding 0px 0px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in OVR Last at 16px (tracking normal) paired with #232120 primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle #232120 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Minimal Hairline Top Navigation Bar (57px) inspired by tar.com's navbar architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #ffffff with #232120 ink. Set the primary heading in OVR Last (16px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #232120 strictly for the primary focal action.",
+        "visualCraftScore": 89,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "modern-saas"
+      ]
+    },
+    {
+      "id": "sec-tar-com-cta-footer",
+      "siteUrl": "https://www.tar.com",
+      "pageUrl": "https://www.tar.com/",
+      "hostname": "tar.com",
+      "siteTitle": "TAR - Powering Abundance",
+      "kind": "cta-footer",
+      "capturedAt": "2026-12-30T23:10:10.110Z",
+      "screenshotUrl": "/section-vault/tar-com-cta-footer.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 706
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#232120",
+        "ink": "#ffffff",
+        "accent": "#ffffff",
+        "borderColor": "#ffffff",
+        "width": 1440,
+        "height": 706,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "12px",
+        "headlineFont": "OVR Last",
+        "headlineSize": "16px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "LinkedIn (opens in a new tab)",
+          "X (opens in a new tab)"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<footer>\n  <div data-layout=\"grid cols-5 gap-38px\">\n    <p>Powering Abundance</p>\n    <nav data-layout=\"grid cols-1\">\n      <a>LinkedIn</a>\n      <a>X</a>\n    </nav>\n    <p data-layout=\"grid cols-1\">\n      <span data-layout=\"flex gap-16px\">\n        <span>Austin, TX</span>\n        <span>5:10 PM</span>\n      </span>\n      <span data-layout=\"flex gap-16px\">\n        <span>San Francisco, CA</span>\n        <span>3:10 PM</span>\n      </span>\n    </p>\n  </div>\n      <canvas width=\"1440\" height=\"432\" alt=\"visual-asset\" />\n</footer>",
+      "vision": {
+        "archetype": "Architectural Conversion Band & Multi-Column Sitemap Footer",
+        "summary": "Live-rendered cta-footer from tar.com combining high-contrast obsidian surfaces (#232120) with disciplined OVR Last hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×706px, padding 0px 0px) using centered single-rail composition on a deep low-glare dark #232120 canvas.",
+        "microDetails": [
+          "Display typography set in OVR Last at 16px (tracking normal) paired with #ffffff primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle #ffffff hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Architectural Conversion Band & Multi-Column Sitemap Footer inspired by tar.com's cta-footer architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #232120 with #ffffff ink. Set the primary heading in OVR Last (16px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #ffffff strictly for the primary focal action.",
         "visualCraftScore": 89,
         "analysisEngine": "playwright-computed-geometry"
       },

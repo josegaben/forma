@@ -1,5 +1,5 @@
 {
-  "lastCrawlAt": "2026-12-30T13:29:39.791Z",
+  "lastCrawlAt": "2026-12-30T23:09:48.913Z",
   "totalIndexed": 64,
   "galleriesMonitored": [
     "deadsimplesites.com",
@@ -23,7 +23,7 @@
       "title": "Trigger.dev | Open source platform for durable AI agents",
       "description": "Trigger.dev is the open source platform for durable AI agents and workflows in TypeScript. Long-running tasks with retries, queues, and LLM observability.",
       "sourceGallery": "21st.dev",
-      "scrapedAt": "2026-12-30T13:29:36.315Z",
+      "scrapedAt": "2026-12-30T23:09:42.992Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -83,7 +83,7 @@
       "title": "Mintlify - The documentation platform for agents",
       "description": "Self-updating documentation for startups, enterprises, and agents.",
       "sourceGallery": "curated.design",
-      "scrapedAt": "2026-12-30T13:29:35.152Z",
+      "scrapedAt": "2026-12-30T23:09:41.799Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -145,7 +145,7 @@
       "title": "Stripe | Financial Infrastructure to Grow Your Revenue",
       "description": "Stripe is a financial services platform that helps all types of businesses accept payments, build flexible billing models, and manage money movement.",
       "sourceGallery": "awwwards.com",
-      "scrapedAt": "2026-12-30T13:29:35.024Z",
+      "scrapedAt": "2026-12-30T23:09:41.364Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -206,7 +206,7 @@
       "title": "Clerk | Auth and User Management for Humans and Agents",
       "description": "The complete identity layer for web, mobile, and agent-native apps. Sign-in, user management, organizations, and agent authentication, with prebuilt UI.",
       "sourceGallery": "21st.dev",
-      "scrapedAt": "2026-12-30T13:29:35.709Z",
+      "scrapedAt": "2026-12-30T23:09:42.524Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -267,7 +267,7 @@
       "title": "AI Coding Agent for Building Ambitious Software | Cursor",
       "description": "Built to make you extraordinarily productive, agents turn ideas into code. Accelerate development by handing off tasks to Cursor.",
       "sourceGallery": "godly.website",
-      "scrapedAt": "2026-12-30T13:29:35.652Z",
+      "scrapedAt": "2026-12-30T23:09:42.458Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -328,7 +328,7 @@
       "title": "Cosmos",
       "description": "Your space for inspiration",
       "sourceGallery": "curated.design",
-      "scrapedAt": "2026-12-30T13:29:37.063Z",
+      "scrapedAt": "2026-12-30T23:09:44.199Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -390,7 +390,7 @@
       "title": "Neon — Postgres backends for apps and agents",
       "description": "The backend for apps and agents. Build with Lakebase Postgres, Auth, Functions, Storage, and an AI Gateway: instant, branchable, serverless.",
       "sourceGallery": "darkmodedesign.com",
-      "scrapedAt": "2026-12-30T13:29:37.104Z",
+      "scrapedAt": "2026-12-30T23:09:44.536Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -569,7 +569,7 @@
       "title": "Daylight | A More Caring Computer",
       "description": "Daylight Computer (DC1) is a new kind of calm computer, designed for deep work and health.",
       "sourceGallery": "godly.website",
-      "scrapedAt": "2026-12-30T13:29:35.117Z",
+      "scrapedAt": "2026-12-30T23:09:41.538Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -630,7 +630,7 @@
       "title": "PlanetScale - the world’s fastest and most scalable cloud hosting for Vi",
       "description": "PlanetScale offers the world’s fastest and most scalable cloud hosting for Vitess, Neki, and Postgres.",
       "sourceGallery": "landings.dev",
-      "scrapedAt": "2026-12-30T13:29:35.716Z",
+      "scrapedAt": "2026-12-30T23:09:42.263Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -673,7 +673,7 @@
       "title": "Agentic Infrastructure - Vercel",
       "description": "The autonomous stack for every app and agent.",
       "sourceGallery": "a1.gallery",
-      "scrapedAt": "2026-12-30T13:29:35.293Z",
+      "scrapedAt": "2026-12-30T23:09:41.295Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -735,7 +735,7 @@
       "title": "Zed — Your last next editor",
       "description": "Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
       "sourceGallery": "deadsimplesites.com",
-      "scrapedAt": "2026-12-30T13:29:34.413Z",
+      "scrapedAt": "2026-12-30T23:09:40.291Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -795,7 +795,7 @@
       "title": "Supabase | The Postgres Development Platform",
       "description": "Build production-grade applications with a Postgres database, Authentication, instant APIs, Realtime, Functions, Storage and Vector embeddings. Start for free.",
       "sourceGallery": "darkmodedesign.com",
-      "scrapedAt": "2026-12-30T13:29:35.059Z",
+      "scrapedAt": "2026-12-30T23:09:41.414Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -857,7 +857,7 @@
       "title": "Liveblocks | Realtime and sync for the agentic web",
       "description": "Liveblocks provides the infrastructure to handle concurrent edits on shared data, so people and AI agents can collaborate without breaking your app.",
       "sourceGallery": "21st.dev",
-      "scrapedAt": "2026-12-30T13:29:37.546Z",
+      "scrapedAt": "2026-12-30T23:09:44.444Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -1217,7 +1217,7 @@
       "title": "Dub - The Modern Link Attribution Platform",
       "description": "Dub is the modern link attribution platform for short links, conversion tracking, and affiliate programs.",
       "sourceGallery": "landings.dev",
-      "scrapedAt": "2026-12-30T13:29:34.084Z",
+      "scrapedAt": "2026-12-30T23:09:40.265Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -2177,7 +2177,7 @@
       "title": "Umami Cloud",
       "description": "Extracted design & motion genome from cloud.umami.is",
       "sourceGallery": "minimal.gallery",
-      "scrapedAt": "2026-12-30T13:29:37.919Z",
+      "scrapedAt": "2026-12-30T23:09:46.000Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -2238,7 +2238,7 @@
       "title": "Atmos",
       "description": "Atmos is a nonprofit media organization focused on the cross-pollination of climate and culture, delivering award-winning journalism and creative storytelling.",
       "sourceGallery": "footer.design",
-      "scrapedAt": "2026-12-30T13:29:38.222Z",
+      "scrapedAt": "2026-12-30T23:09:45.918Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -2603,7 +2603,7 @@
       "title": "ChartslibraryUI: Chart library for React and JavaScript",
       "description": "A chart library for React, JavaScript and Python: 74 chart types, from line and bar to sankey and candlestick. 41 free and MIT, Pro is a one-time purchase.",
       "sourceGallery": "darkmodedesign.com",
-      "scrapedAt": "2026-12-30T13:29:37.792Z",
+      "scrapedAt": "2026-12-30T23:09:45.110Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -2900,7 +2900,7 @@
       "title": "Mobbin — UI &amp; UX design inspiration for mobile &amp; web apps",
       "description": "Save hours of UI &amp; UX research with our library of over 600,000 fully searchable mobile &amp; web app screenshots.",
       "sourceGallery": "saaslandingpage.com",
-      "scrapedAt": "2026-12-30T13:29:37.867Z",
+      "scrapedAt": "2026-12-30T23:09:45.121Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -3010,6 +3010,67 @@
         "blink"
       ],
       "motionEngines": [],
+      "honorsReducedMotion": true
+    },
+    {
+      "id": "live-www-tar-com",
+      "url": "https://www.tar.com/",
+      "hostname": "www.tar.com",
+      "title": "TAR - Powering Abundance",
+      "description": "TAR manufactures, deploys, and operates solar-first, off-grid energy systems to power AI in months, not years.",
+      "sourceGallery": "a1.gallery",
+      "scrapedAt": "2026-12-30T23:09:47.781Z",
+      "craftScore": 99,
+      "grade": "A+",
+      "strengths": [
+        "Custom motion curves (custom cubic-bezier)",
+        "Honors @media (prefers-reduced-motion)",
+        "Uses tabular-nums for numeric alignment",
+        "Modern CSS intrinsic layout (@container / subgrid)",
+        "Tokenized CSS architecture (60+ custom properties)",
+        "OpenType features enabled (inherit)"
+      ],
+      "mode": "light",
+      "bg": "#fff",
+      "ink": "#232120",
+      "accent": "#f7f5f2",
+      "palette": [
+        "#fff",
+        "#f7f5f2",
+        "#e6e1da",
+        "#d7d4ce",
+        "#bbb7b0"
+      ],
+      "primaryFont": "OVR Last",
+      "primaryEasing": "cubic-bezier(.25, .1, .25, 1)",
+      "bezierCurves": [
+        {
+          "curve": "cubic-bezier(.25, .1, .25, 1)",
+          "count": 3,
+          "feel": "custom cubic-bezier"
+        },
+        {
+          "curve": "cubic-bezier(.8,0,.2,1)",
+          "count": 2,
+          "feel": "custom cubic-bezier"
+        },
+        {
+          "curve": "cubic-bezier(.2,0,0,1)",
+          "count": 2,
+          "feel": "custom cubic-bezier"
+        }
+      ],
+      "keyframes": [
+        "_U2GHW_wordWipe",
+        "_U2GHW_wordDock",
+        "CEmUDW_headerRule",
+        "CEmUDW_reveal",
+        "CEmUDW_revealFallback",
+        "zvc5RG_menuIn"
+      ],
+      "motionEngines": [
+        "Native CSS Scroll-Driven Animations"
+      ],
       "honorsReducedMotion": true
     },
     {
@@ -3359,7 +3420,7 @@
       "title": "Scootch — Design QA inspector for agent-built React apps",
       "description": "Scootch is a free, open source design inspector for React. Tweak spacing, type, colour and more in the browser against your tokens, and hand the notes to your A",
       "sourceGallery": "footer.design",
-      "scrapedAt": "2026-12-30T13:29:38.315Z",
+      "scrapedAt": "2026-12-30T23:09:46.232Z",
       "craftScore": 98,
       "grade": "A+",
       "strengths": [
@@ -3660,7 +3721,7 @@
       "title": "Webagentur aus Bergkamen: Webdesign, KI &amp; SEO | Stenzel Digital",
       "description": "Webagentur und Digitalagentur aus Bergkamen: Webdesign, Onlineshops, KI, SEO und GEO aus einer Hand. Für den Kreis Unna, Dortmund, Hamm und bundesweit.",
       "sourceGallery": "darkmodedesign.com",
-      "scrapedAt": "2026-12-30T13:29:36.960Z",
+      "scrapedAt": "2026-12-30T23:09:44.001Z",
       "craftScore": 98,
       "grade": "A+",
       "strengths": [
@@ -3719,7 +3780,7 @@
       "title": "P de Pablo · Pablo González, Creative Director and Designer",
       "description": "P de Pablo is the studio of Pablo González, a creative director and designer building brand identities, visual systems and digital products for technology compa",
       "sourceGallery": "pdepablo.com",
-      "scrapedAt": "2026-12-30T13:29:34.151Z",
+      "scrapedAt": "2026-12-30T23:09:40.031Z",
       "craftScore": 98,
       "grade": "A+",
       "strengths": [
@@ -3769,66 +3830,6 @@
       ],
       "motionEngines": [
         "Three.js / WebGL Shader"
-      ],
-      "honorsReducedMotion": true
-    },
-    {
-      "id": "live-tweek-so",
-      "url": "https://tweek.so/",
-      "hostname": "tweek.so",
-      "title": "Tweek Calendar — Minimal To Do list and Weekly Task Planner App",
-      "description": "Tweek is a FREE personal and shared to do list app to organize your tasks and collaborate on them online with your team or family. It provides a weekly calendar",
-      "sourceGallery": "a1.gallery",
-      "scrapedAt": "2026-12-30T04:26:32.671Z",
-      "craftScore": 98,
-      "grade": "A+",
-      "strengths": [
-        "Custom motion curves (overshoot spring)",
-        "Honors @media (prefers-reduced-motion)",
-        "Uses tabular-nums for numeric alignment",
-        "Modern CSS intrinsic layout (@container / subgrid)",
-        "Tokenized CSS architecture (60+ custom properties)"
-      ],
-      "mode": "dark",
-      "bg": "#000",
-      "ink": "#fff",
-      "accent": "#5167f4",
-      "palette": [
-        "#000",
-        "#fff",
-        "#ffffff",
-        "#5167f4",
-        "#f8e9e2"
-      ],
-      "primaryFont": "Font Awesome 5 Pro",
-      "primaryEasing": "cubic-bezier(.68,-.55,.27,1.55)",
-      "bezierCurves": [
-        {
-          "curve": "cubic-bezier(.68,-.55,.27,1.55)",
-          "count": 6,
-          "feel": "overshoot spring"
-        },
-        {
-          "curve": "cubic-bezier(.3,1.8,.5,1)",
-          "count": 1,
-          "feel": "overshoot spring"
-        },
-        {
-          "curve": "cubic-bezier(.2,.5,.4,1)",
-          "count": 1,
-          "feel": "custom cubic-bezier"
-        }
-      ],
-      "keyframes": [
-        "ds-spin",
-        "ds-pulse",
-        "ds-line-in",
-        "ds-slide-forward",
-        "ds-slide-backward",
-        "_tooltip-in_1tz7f_1"
-      ],
-      "motionEngines": [
-        "Native CSS View Transitions"
       ],
       "honorsReducedMotion": true
     }
