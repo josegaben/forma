@@ -1,5 +1,5 @@
 {
-  "lastCrawlAt": "2026-12-30T04:26:33.532Z",
+  "lastCrawlAt": "2026-12-30T13:29:39.791Z",
   "totalIndexed": 64,
   "galleriesMonitored": [
     "deadsimplesites.com",
@@ -23,7 +23,7 @@
       "title": "Trigger.dev | Open source platform for durable AI agents",
       "description": "Trigger.dev is the open source platform for durable AI agents and workflows in TypeScript. Long-running tasks with retries, queues, and LLM observability.",
       "sourceGallery": "21st.dev",
-      "scrapedAt": "2026-12-30T04:26:30.321Z",
+      "scrapedAt": "2026-12-30T13:29:36.315Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -83,7 +83,7 @@
       "title": "Mintlify - The documentation platform for agents",
       "description": "Self-updating documentation for startups, enterprises, and agents.",
       "sourceGallery": "curated.design",
-      "scrapedAt": "2026-12-30T04:26:29.317Z",
+      "scrapedAt": "2026-12-30T13:29:35.152Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -145,7 +145,7 @@
       "title": "Stripe | Financial Infrastructure to Grow Your Revenue",
       "description": "Stripe is a financial services platform that helps all types of businesses accept payments, build flexible billing models, and manage money movement.",
       "sourceGallery": "awwwards.com",
-      "scrapedAt": "2026-12-30T04:26:28.796Z",
+      "scrapedAt": "2026-12-30T13:29:35.024Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -206,7 +206,7 @@
       "title": "Clerk | Auth and User Management for Humans and Agents",
       "description": "The complete identity layer for web, mobile, and agent-native apps. Sign-in, user management, organizations, and agent authentication, with prebuilt UI.",
       "sourceGallery": "21st.dev",
-      "scrapedAt": "2026-12-30T04:26:29.808Z",
+      "scrapedAt": "2026-12-30T13:29:35.709Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -267,7 +267,7 @@
       "title": "AI Coding Agent for Building Ambitious Software | Cursor",
       "description": "Built to make you extraordinarily productive, agents turn ideas into code. Accelerate development by handing off tasks to Cursor.",
       "sourceGallery": "godly.website",
-      "scrapedAt": "2026-12-30T04:26:29.763Z",
+      "scrapedAt": "2026-12-30T13:29:35.652Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -328,7 +328,7 @@
       "title": "Cosmos",
       "description": "Your space for inspiration",
       "sourceGallery": "curated.design",
-      "scrapedAt": "2026-12-30T04:26:31.113Z",
+      "scrapedAt": "2026-12-30T13:29:37.063Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -390,7 +390,7 @@
       "title": "Neon — Postgres backends for apps and agents",
       "description": "The backend for apps and agents. Build with Lakebase Postgres, Auth, Functions, Storage, and an AI Gateway: instant, branchable, serverless.",
       "sourceGallery": "darkmodedesign.com",
-      "scrapedAt": "2026-12-30T04:26:31.322Z",
+      "scrapedAt": "2026-12-30T13:29:37.104Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -569,7 +569,7 @@
       "title": "Daylight | A More Caring Computer",
       "description": "Daylight Computer (DC1) is a new kind of calm computer, designed for deep work and health.",
       "sourceGallery": "godly.website",
-      "scrapedAt": "2026-12-30T04:26:28.976Z",
+      "scrapedAt": "2026-12-30T13:29:35.117Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -630,7 +630,7 @@
       "title": "PlanetScale - the world’s fastest and most scalable cloud hosting for Vi",
       "description": "PlanetScale offers the world’s fastest and most scalable cloud hosting for Vitess, Neki, and Postgres.",
       "sourceGallery": "landings.dev",
-      "scrapedAt": "2026-12-30T04:26:29.704Z",
+      "scrapedAt": "2026-12-30T13:29:35.716Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -673,7 +673,7 @@
       "title": "Agentic Infrastructure - Vercel",
       "description": "The autonomous stack for every app and agent.",
       "sourceGallery": "a1.gallery",
-      "scrapedAt": "2026-12-30T04:26:28.885Z",
+      "scrapedAt": "2026-12-30T13:29:35.293Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -735,7 +735,7 @@
       "title": "Zed — Your last next editor",
       "description": "Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
       "sourceGallery": "deadsimplesites.com",
-      "scrapedAt": "2026-12-30T04:26:28.191Z",
+      "scrapedAt": "2026-12-30T13:29:34.413Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -795,7 +795,7 @@
       "title": "Supabase | The Postgres Development Platform",
       "description": "Build production-grade applications with a Postgres database, Authentication, instant APIs, Realtime, Functions, Storage and Vector embeddings. Start for free.",
       "sourceGallery": "darkmodedesign.com",
-      "scrapedAt": "2026-12-30T04:26:28.920Z",
+      "scrapedAt": "2026-12-30T13:29:35.059Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -857,7 +857,7 @@
       "title": "Liveblocks | Realtime and sync for the agentic web",
       "description": "Liveblocks provides the infrastructure to handle concurrent edits on shared data, so people and AI agents can collaborate without breaking your app.",
       "sourceGallery": "21st.dev",
-      "scrapedAt": "2026-12-30T04:26:31.293Z",
+      "scrapedAt": "2026-12-30T13:29:37.546Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -1217,7 +1217,7 @@
       "title": "Dub - The Modern Link Attribution Platform",
       "description": "Dub is the modern link attribution platform for short links, conversion tracking, and affiliate programs.",
       "sourceGallery": "landings.dev",
-      "scrapedAt": "2026-12-30T04:26:27.935Z",
+      "scrapedAt": "2026-12-30T13:29:34.084Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -2177,7 +2177,7 @@
       "title": "Umami Cloud",
       "description": "Extracted design & motion genome from cloud.umami.is",
       "sourceGallery": "minimal.gallery",
-      "scrapedAt": "2026-12-30T04:26:32.440Z",
+      "scrapedAt": "2026-12-30T13:29:37.919Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -2238,7 +2238,7 @@
       "title": "Atmos",
       "description": "Atmos is a nonprofit media organization focused on the cross-pollination of climate and culture, delivering award-winning journalism and creative storytelling.",
       "sourceGallery": "footer.design",
-      "scrapedAt": "2026-12-30T04:26:32.128Z",
+      "scrapedAt": "2026-12-30T13:29:38.222Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -2603,7 +2603,7 @@
       "title": "ChartslibraryUI: Chart library for React and JavaScript",
       "description": "A chart library for React, JavaScript and Python: 74 chart types, from line and bar to sankey and candlestick. 41 free and MIT, Pro is a one-time purchase.",
       "sourceGallery": "darkmodedesign.com",
-      "scrapedAt": "2026-12-30T04:26:31.495Z",
+      "scrapedAt": "2026-12-30T13:29:37.792Z",
       "craftScore": 99,
       "grade": "A+",
       "strengths": [
@@ -2889,6 +2889,125 @@
         "award-badge-enter",
         "confetti-fall",
         "gradient-move"
+      ],
+      "motionEngines": [],
+      "honorsReducedMotion": true
+    },
+    {
+      "id": "live-mobbin-com",
+      "url": "https://mobbin.com/",
+      "hostname": "mobbin.com",
+      "title": "Mobbin — UI &amp; UX design inspiration for mobile &amp; web apps",
+      "description": "Save hours of UI &amp; UX research with our library of over 600,000 fully searchable mobile &amp; web app screenshots.",
+      "sourceGallery": "saaslandingpage.com",
+      "scrapedAt": "2026-12-30T13:29:37.867Z",
+      "craftScore": 99,
+      "grade": "A+",
+      "strengths": [
+        "Custom motion curves (snappy out-expo (Linear/Vercel grade))",
+        "Honors @media (prefers-reduced-motion)",
+        "Uses tabular-nums for numeric alignment",
+        "Modern CSS intrinsic layout (@container / subgrid)",
+        "Tokenized CSS architecture (60+ custom properties)",
+        "OpenType features enabled (inherit)"
+      ],
+      "mode": "dark",
+      "bg": "#000",
+      "ink": "#f4f4f4",
+      "accent": "#00dd50",
+      "palette": [
+        "#000",
+        "#f4f4f4",
+        "#fff",
+        "#00dd50",
+        "#ffb700"
+      ],
+      "primaryFont": "saans",
+      "primaryEasing": "cubic-bezier(.22,1,.36,1)",
+      "bezierCurves": [
+        {
+          "curve": "cubic-bezier(.22,1,.36,1)",
+          "count": 6,
+          "feel": "snappy out-expo (Linear/Vercel grade)"
+        },
+        {
+          "curve": "cubic-bezier(.19,1,.22,1)",
+          "count": 4,
+          "feel": "snappy out-expo (Linear/Vercel grade)"
+        },
+        {
+          "curve": "cubic-bezier(0.16, 1, 0.3, 1)",
+          "count": 3,
+          "feel": "snappy out-expo (Linear/Vercel grade)"
+        }
+      ],
+      "keyframes": [
+        "hero-slot-open",
+        "hero-slot-cluster",
+        "hero-slot-in",
+        "F0aUUW_spinner-leaf-fade",
+        "QKprBG_slide-down",
+        "QKprBG_slide-up"
+      ],
+      "motionEngines": [],
+      "honorsReducedMotion": true
+    },
+    {
+      "id": "live-multiply-co",
+      "url": "https://multiply.co/",
+      "hostname": "multiply.co",
+      "title": "Multiply — the Agency Operating System",
+      "description": "Multiply is the Agency Operating System: always-on agents that grow your clients, win more pitches and deliver projects faster, with your team in charge.",
+      "sourceGallery": "a1.gallery",
+      "scrapedAt": "2026-12-30T13:29:39.102Z",
+      "craftScore": 99,
+      "grade": "A+",
+      "strengths": [
+        "Custom motion curves (overshoot spring)",
+        "Honors @media (prefers-reduced-motion)",
+        "Uses tabular-nums for numeric alignment",
+        "Modern CSS intrinsic layout (@container / subgrid)",
+        "Tokenized CSS architecture (60+ custom properties)",
+        "Perceptual OKLCH color space",
+        "OpenType features enabled (inherit)"
+      ],
+      "mode": "dark",
+      "bg": "#000",
+      "ink": "#fff",
+      "accent": "#1a1a1f",
+      "palette": [
+        "#fff",
+        "#000",
+        "#1a1a1f",
+        "#8a8a94",
+        "#616061"
+      ],
+      "primaryFont": "Sora",
+      "primaryEasing": "cubic-bezier(.3,1.6,.5,1)",
+      "bezierCurves": [
+        {
+          "curve": "cubic-bezier(.3,1.6,.5,1)",
+          "count": 4,
+          "feel": "overshoot spring"
+        },
+        {
+          "curve": "cubic-bezier(.4,0,.2,1)",
+          "count": 3,
+          "feel": "custom cubic-bezier"
+        },
+        {
+          "curve": "cubic-bezier(.3,.7,.4,1)",
+          "count": 3,
+          "feel": "iOS sheet deceleration"
+        }
+      ],
+      "keyframes": [
+        "spin",
+        "fadeInUp",
+        "pulse",
+        "drawerFade",
+        "drawerUp",
+        "blink"
       ],
       "motionEngines": [],
       "honorsReducedMotion": true
@@ -3240,7 +3359,7 @@
       "title": "Scootch — Design QA inspector for agent-built React apps",
       "description": "Scootch is a free, open source design inspector for React. Tweak spacing, type, colour and more in the browser against your tokens, and hand the notes to your A",
       "sourceGallery": "footer.design",
-      "scrapedAt": "2026-12-30T04:26:32.411Z",
+      "scrapedAt": "2026-12-30T13:29:38.315Z",
       "craftScore": 98,
       "grade": "A+",
       "strengths": [
@@ -3541,7 +3660,7 @@
       "title": "Webagentur aus Bergkamen: Webdesign, KI &amp; SEO | Stenzel Digital",
       "description": "Webagentur und Digitalagentur aus Bergkamen: Webdesign, Onlineshops, KI, SEO und GEO aus einer Hand. Für den Kreis Unna, Dortmund, Hamm und bundesweit.",
       "sourceGallery": "darkmodedesign.com",
-      "scrapedAt": "2026-12-30T04:26:31.060Z",
+      "scrapedAt": "2026-12-30T13:29:36.960Z",
       "craftScore": 98,
       "grade": "A+",
       "strengths": [
@@ -3600,7 +3719,7 @@
       "title": "P de Pablo · Pablo González, Creative Director and Designer",
       "description": "P de Pablo is the studio of Pablo González, a creative director and designer building brand identities, visual systems and digital products for technology compa",
       "sourceGallery": "pdepablo.com",
-      "scrapedAt": "2026-12-30T04:26:28.019Z",
+      "scrapedAt": "2026-12-30T13:29:34.151Z",
       "craftScore": 98,
       "grade": "A+",
       "strengths": [
@@ -3711,105 +3830,6 @@
       "motionEngines": [
         "Native CSS View Transitions"
       ],
-      "honorsReducedMotion": true
-    },
-    {
-      "id": "live-kate-fm",
-      "url": "https://kate.fm/",
-      "hostname": "kate.fm",
-      "title": "kate fm — creative developer",
-      "description": "Interfaces you can almost touch. Kate builds precise, tactile interfaces for independent brands, start-ups and online stores.",
-      "sourceGallery": "a1.gallery",
-      "scrapedAt": "2026-11-24T03:40:57.327Z",
-      "craftScore": 97,
-      "grade": "A+",
-      "strengths": [
-        "Custom motion curves (iOS sheet deceleration)",
-        "Honors @media (prefers-reduced-motion)",
-        "Uses tabular-nums for numeric alignment",
-        "Tokenized CSS architecture (60+ custom properties)",
-        "Perceptual OKLCH color space"
-      ],
-      "mode": "light",
-      "bg": "#f9fafd",
-      "ink": "#000",
-      "accent": "#f4f1ea",
-      "palette": [
-        "#f9fafd",
-        "#000",
-        "#fff",
-        "#f4f1ea",
-        "#4a6fa5"
-      ],
-      "primaryFont": "Geist Mono",
-      "primaryEasing": "cubic-bezier(.32,.72,0,1)",
-      "bezierCurves": [
-        {
-          "curve": "cubic-bezier(.32,.72,0,1)",
-          "count": 9,
-          "feel": "iOS sheet deceleration"
-        },
-        {
-          "curve": "cubic-bezier(.22,1,.36,1)",
-          "count": 6,
-          "feel": "snappy out-expo (Linear/Vercel grade)"
-        },
-        {
-          "curve": "cubic-bezier(.23,1,.32,1)",
-          "count": 2,
-          "feel": "snappy out-expo (Linear/Vercel grade)"
-        }
-      ],
-      "keyframes": [
-        "cx-flow",
-        "dk-in",
-        "dk-swap",
-        "pr-ico-squeeze",
-        "pr-ico-drip",
-        "pr-ico-gust"
-      ],
-      "motionEngines": [],
-      "honorsReducedMotion": true
-    },
-    {
-      "id": "live-playfield-so",
-      "url": "https://playfield.so/",
-      "hostname": "playfield.so",
-      "title": "Playfield — The workspace for AI agents that stick to the plan",
-      "description": "Design repeatable workflows with any model at any step. Playfield makes sure no step gets skipped.",
-      "sourceGallery": "a1.gallery",
-      "scrapedAt": "2026-12-16T05:27:54.356Z",
-      "craftScore": 97,
-      "grade": "A+",
-      "strengths": [
-        "Custom motion curves (custom cubic-bezier)",
-        "Honors @media (prefers-reduced-motion)",
-        "Modern CSS intrinsic layout (@container / subgrid)",
-        "Tokenized CSS architecture (60+ custom properties)",
-        "Perceptual OKLCH color space"
-      ],
-      "mode": "dark",
-      "bg": "#000",
-      "ink": "#fff",
-      "accent": "#141414",
-      "palette": [
-        "#000",
-        "#fff",
-        "#141414",
-        "#303030",
-        "#080808"
-      ],
-      "primaryFont": "Inter",
-      "primaryEasing": "cubic-bezier(0.4, 0, 0.2, 1)",
-      "bezierCurves": [
-        {
-          "curve": "cubic-bezier(0.4, 0, 0.2, 1)",
-          "count": 1,
-          "feel": "custom cubic-bezier"
-        }
-      ],
-      "keyframes": [],
-      "motionEngines": [],
       "honorsReducedMotion": true
     }
   ]

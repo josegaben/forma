@@ -1,13 +1,13 @@
 {
-  "lastVisualScanAt": "2026-12-30T04:27:00.294Z",
+  "lastVisualScanAt": "2026-12-30T13:30:10.840Z",
   "visionEngine": "playwright-computed-geometry (set GEMINI_API_KEY for Gemini 4 Hydrogen Vision)",
-  "totalSections": 365,
+  "totalSections": 373,
   "countsByKind": {
-    "pricing": 57,
-    "bento-features": 46,
-    "hero": 100,
-    "cta-footer": 82,
-    "navbar": 80
+    "pricing": 58,
+    "bento-features": 47,
+    "hero": 102,
+    "cta-footer": 84,
+    "navbar": 82
   },
   "sections": [
     {
@@ -1664,6 +1664,65 @@
       },
       "tags": [
         "ai-agents"
+      ]
+    },
+    {
+      "id": "sec-mobbin-com-bento-features",
+      "siteUrl": "https://mobbin.com",
+      "pageUrl": "https://mobbin.com/",
+      "hostname": "mobbin.com",
+      "siteTitle": "Mobbin — UI & UX design inspiration for mobile & web apps",
+      "kind": "bento-features",
+      "capturedAt": "2026-12-30T13:30:03.573Z",
+      "screenshotUrl": "/section-vault/mobbin-com-bento-features.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 1181
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#707070",
+        "accent": "#707070",
+        "borderColor": "#141414",
+        "width": 1440,
+        "height": 1181,
+        "layoutMode": "flex",
+        "gridColumns": null,
+        "gap": "80px normal",
+        "padding": "160px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "32px",
+        "headlineFont": "saans",
+        "headlineSize": "44px",
+        "headlineTracking": "-0.4px",
+        "backdropFilter": "none",
+        "childCardCount": 12,
+        "ctaTexts": [],
+        "activeAnimations": [
+          {
+            "name": "transition",
+            "duration": 1060,
+            "easing": "ease-in-out"
+          }
+        ]
+      },
+      "cleanDom": "<section data-layout=\"flex column gap-80px\">\n  <div data-layout=\"grid cols-16 gap-200px\">\n    <div data-layout=\"flex column gap-44px\">\n      <p>\n        <span>Design research took hours.</span>\n        <span>Now, it's one search.</span>\n      </p>\n      <p>\n        <span>Every designer has that folder.</span>\n        <span>Hundreds of screenshots saved for later,</span>\n        <span>yet somehow never the right one.</span>\n      </p>\n    </div>\n  </div>\n  <div data-layout=\"grid cols-16 gap-64px\">\n        <span>onboarding</span>\n  </div>\n</section>",
+      "vision": {
+        "archetype": "Modular 12-Cell Bento Architecture",
+        "summary": "Live-rendered bento-features from mobbin.com combining airy neutral stone/white surfaces (#ffffff) with disciplined saans hierarchy and 12 structured sub-modules.",
+        "layoutMechanics": "FLEX container (1440×1181px, padding 160px 0px, gap 80px normal) using 4-column composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in saans at 44px (tracking -0.4px) paired with #707070 primary ink.",
+          "Zero-clutter structural framing with 32px radii and subtle #141414 hairlines.",
+          "GPU-friendly motion choreography (1 live WAAPI timelines, primary easing ease-in-out)."
+        ],
+        "agentRecreationPrompt": "Build a Modular 12-Cell Bento Architecture inspired by mobbin.com's bento-features architecture: use a flex wrapper (max-width 1440px, padding 160px 0px, gap 80px normal) on background #ffffff with #707070 ink. Set the primary heading in saans (44px, letter-spacing -0.4px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #707070 strictly for the primary focal action.",
+        "visualCraftScore": 97,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "modern-saas"
       ]
     },
     {
@@ -9058,6 +9117,65 @@
       ]
     },
     {
+      "id": "sec-mobbin-com-pricing",
+      "siteUrl": "https://mobbin.com",
+      "pageUrl": "https://mobbin.com/pricing",
+      "hostname": "mobbin.com",
+      "siteTitle": "Pricing | Mobbin",
+      "kind": "pricing",
+      "capturedAt": "2026-12-30T13:30:05.881Z",
+      "screenshotUrl": "/section-vault/mobbin-com-pricing.jpg",
+      "dimensions": {
+        "width": 1045,
+        "height": 1035
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#141414",
+        "accent": "#141414",
+        "borderColor": "#141414",
+        "width": 1045,
+        "height": 1035,
+        "layoutMode": "flex",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1045px",
+        "radiusSample": "9999px",
+        "headlineFont": "saans",
+        "headlineSize": "80px",
+        "headlineTracking": "-0.6px",
+        "backdropFilter": "none",
+        "childCardCount": 3,
+        "ctaTexts": [
+          "Yearly",
+          "Quarterly",
+          "Get Pro",
+          "All apps & sites"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<section data-layout=\"flex column\">\n  <div data-layout=\"flex column gap-24px\">\n    <h1 data-type=\"saans 80px/-0.6px\">\n      Design\n      <span>like a Pro.</span>\n    </h1>\n    <p>Get full access to apps & sites, unlimited collections, MCP, and more.</p>\n  </div>\n    <div data-layout=\"flex column gap-16px\">\n      <div role=\"radiogroup\" data-layout=\"flex gap-2px\">\n        <button role=\"radio\" data-layout=\"flex\" data-cta=\"ghost r:9999px\">Yearly</button>\n        <button role=\"radio\" data-layout=\"flex\" data-cta=\"ghost r:9999px\">Quarterly</button>\n      </div>\n      <p>\n        on a yearly subscription\n        <strong>Save 33 %</strong>\n      </p>\n    </div>\n  <div data-layout=\"flex column gap-40px\">\n    <div data-layout=\"grid cols-3 gap-20px\">\n      <article data-layout=\"flex column\">\n        <p>For 1 or more members</p>\n      </article>\n    </div>\n  </div>\n  <p>\n    Are you a student or educator?\n    <a>Get a discount</a>\n  </p>\n</section>",
+      "vision": {
+        "archetype": "3-Tier Transparent Pricing Matrix",
+        "summary": "Live-rendered pricing from mobbin.com combining airy neutral stone/white surfaces (#ffffff) with disciplined saans hierarchy and 3 structured sub-modules.",
+        "layoutMechanics": "FLEX container (1045×1035px, padding 0px 0px) using 3-column composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in saans at 80px (tracking -0.6px) paired with #141414 primary ink.",
+          "Zero-clutter structural framing with 9999px radii and subtle #141414 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a 3-Tier Transparent Pricing Matrix inspired by mobbin.com's pricing architecture: use a flex wrapper (max-width 1045px, padding 0px 0px, gap normal) on background #ffffff with #141414 ink. Set the primary heading in saans (80px, letter-spacing -0.6px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #141414 strictly for the primary focal action.",
+        "visualCraftScore": 94,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents",
+        "fintech-saas"
+      ]
+    },
+    {
       "id": "sec-linear-app-cta-footer",
       "siteUrl": "https://linear.app",
       "pageUrl": "https://linear.app/",
@@ -15649,6 +15767,152 @@
       },
       "tags": [
         "ai-agents"
+      ]
+    },
+    {
+      "id": "sec-mobbin-com-hero",
+      "siteUrl": "https://mobbin.com",
+      "pageUrl": "https://mobbin.com/",
+      "hostname": "mobbin.com",
+      "siteTitle": "Mobbin — UI & UX design inspiration for mobile & web apps",
+      "kind": "hero",
+      "capturedAt": "2026-12-30T13:30:02.887Z",
+      "screenshotUrl": "/section-vault/mobbin-com-hero.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 776
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#141414",
+        "accent": "#141414",
+        "borderColor": "#141414",
+        "width": 1440,
+        "height": 776,
+        "layoutMode": "flex",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "200px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "20%",
+        "headlineFont": "saans",
+        "headlineSize": "16px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Join for free",
+          "See plans"
+        ],
+        "activeAnimations": [
+          {
+            "name": "hero-slot-open",
+            "duration": 260,
+            "easing": "linear"
+          },
+          {
+            "name": "hero-slot-in",
+            "duration": 440,
+            "easing": "linear"
+          },
+          {
+            "name": "hero-slot-open",
+            "duration": 260,
+            "easing": "linear"
+          },
+          {
+            "name": "hero-slot-in",
+            "duration": 440,
+            "easing": "linear"
+          },
+          {
+            "name": "hero-slot-open",
+            "duration": 260,
+            "easing": "linear"
+          },
+          {
+            "name": "hero-slot-in",
+            "duration": 440,
+            "easing": "linear"
+          }
+        ]
+      },
+      "cleanDom": "<section data-layout=\"flex column\">\n  <div data-layout=\"grid cols-16 gap-64px\">\n    <div data-layout=\"flex column gap-40px\">\n      <h1 data-layout=\"flex column\" data-type=\"saans 80px/-0.6px\">\n        <span>Where teams</span>\n        <span>and agents find</span>\n        <span>designs that work.</span>\n      </h1>\n      <p>The design reference library for apps and sites. Over 600,000 shipped screens, new every w</p>\n    </div>\n  </div>\n</section>",
+      "vision": {
+        "archetype": "High-Contrast Centered Display Hero",
+        "summary": "Live-rendered hero from mobbin.com combining airy neutral stone/white surfaces (#ffffff) with disciplined saans hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "FLEX container (1440×776px, padding 200px 0px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in saans at 16px (tracking normal) paired with #141414 primary ink.",
+          "Zero-clutter structural framing with 20% radii and subtle #141414 hairlines.",
+          "GPU-friendly motion choreography (6 live WAAPI timelines, primary easing linear)."
+        ],
+        "agentRecreationPrompt": "Build a High-Contrast Centered Display Hero inspired by mobbin.com's hero architecture: use a flex wrapper (max-width 1440px, padding 200px 0px, gap normal) on background #ffffff with #141414 ink. Set the primary heading in saans (16px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #141414 strictly for the primary focal action.",
+        "visualCraftScore": 92,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents",
+        "docs",
+        "productivity"
+      ]
+    },
+    {
+      "id": "sec-multiply-co-hero",
+      "siteUrl": "https://multiply.co",
+      "pageUrl": "https://multiply.co/",
+      "hostname": "multiply.co",
+      "siteTitle": "Multiply — the Agency Operating System",
+      "kind": "hero",
+      "capturedAt": "2026-12-30T13:30:09.979Z",
+      "screenshotUrl": "/section-vault/multiply-co-hero.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 1266
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#fbfaf7",
+        "ink": "#ffffff",
+        "accent": "#ffffff",
+        "borderColor": "#ffffff",
+        "width": 1440,
+        "height": 1266,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "131px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "999px",
+        "headlineFont": "Sora",
+        "headlineSize": "66px",
+        "headlineTracking": "-2.9808px",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Book a demo",
+          "Watch the 65-second video"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<div>\n  <canvas width=\"1440\" height=\"1083\" alt=\"visual-asset\" />\n  <div data-layout=\"grid cols-1 gap-24px\">\n    <h1 data-type=\"Sora 66px/-2.9808px\">\n      The work got done\n      <span>while you were in the meeting.</span>\n    </h1>\n    <p>\n      Multiply is the world's first , where always-on agents work alongside your team to grow yo\n      <b>\n        Agency Operating System\n        <sup>™</sup>\n      </b>\n    </p>\n    <div data-layout=\"flex gap-10px\">\n      <a data-layout=\"flex gap-8px\" data-cta=\"ghost r:999px\">Book a demo</a>\n      <span data-layout=\"flex\">\n        <button data-layout=\"flex gap-8px\" data-cta=\"ghost r:999px\">Watch the 65-second video</button>\n      </span>\n    </div>\n    <div data-layout=\"flex gap-6px\">\n      <span>Find us on</span>\n    </div>\n  </div>\n</div>",
+      "vision": {
+        "archetype": "High-Contrast Centered Display Hero",
+        "summary": "Live-rendered hero from multiply.co combining airy neutral stone/white surfaces (#fbfaf7) with disciplined Sora hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×1266px, padding 131px 0px) using centered single-rail composition on a crisp editorial light #fbfaf7 canvas.",
+        "microDetails": [
+          "Display typography set in Sora at 66px (tracking -2.9808px) paired with #ffffff primary ink.",
+          "Zero-clutter structural framing with 999px radii and subtle #ffffff hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a High-Contrast Centered Display Hero inspired by multiply.co's hero architecture: use a block wrapper (max-width 1440px, padding 131px 0px, gap normal) on background #fbfaf7 with #ffffff ink. Set the primary heading in Sora (66px, letter-spacing -2.9808px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #ffffff strictly for the primary focal action.",
+        "visualCraftScore": 92,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents",
+        "productivity"
       ]
     },
     {
@@ -22867,6 +23131,238 @@
       },
       "tags": [
         "ai-agents"
+      ]
+    },
+    {
+      "id": "sec-mobbin-com-navbar",
+      "siteUrl": "https://mobbin.com",
+      "pageUrl": "https://mobbin.com/",
+      "hostname": "mobbin.com",
+      "siteTitle": "Mobbin — UI & UX design inspiration for mobile & web apps",
+      "kind": "navbar",
+      "capturedAt": "2026-12-30T13:30:02.515Z",
+      "screenshotUrl": "/section-vault/mobbin-com-navbar.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 92
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#141414",
+        "accent": "#141414",
+        "borderColor": "#141414",
+        "width": 1440,
+        "height": 92,
+        "layoutMode": "flex",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "9999px",
+        "headlineFont": "saans",
+        "headlineSize": "16px",
+        "headlineTracking": "normal",
+        "backdropFilter": "blur(24px)",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "MCP",
+          "Customers",
+          "Pricing",
+          "Awards 2026"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "",
+      "vision": {
+        "archetype": "Translucent Frosted Header Rail (92px)",
+        "summary": "Live-rendered navbar from mobbin.com combining airy neutral stone/white surfaces (#ffffff) with disciplined saans hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "FLEX container (1440×92px, padding 0px 0px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in saans at 16px (tracking normal) paired with #141414 primary ink.",
+          "Optical depth via blur(24px) glass layer and hairline #141414 dividers.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Translucent Frosted Header Rail (92px) inspired by mobbin.com's navbar architecture: use a flex wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #ffffff with #141414 ink. Set the primary heading in saans (16px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #141414 strictly for the primary focal action.",
+        "visualCraftScore": 89,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "modern-saas"
+      ]
+    },
+    {
+      "id": "sec-mobbin-com-cta-footer",
+      "siteUrl": "https://mobbin.com",
+      "pageUrl": "https://mobbin.com/",
+      "hostname": "mobbin.com",
+      "siteTitle": "Mobbin — UI & UX design inspiration for mobile & web apps",
+      "kind": "cta-footer",
+      "capturedAt": "2026-12-30T13:30:03.991Z",
+      "screenshotUrl": "/section-vault/mobbin-com-cta-footer.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 834
+      },
+      "computedSpec": {
+        "mode": "dark",
+        "bg": "#141414",
+        "ink": "#ffffff",
+        "accent": "#ffffff",
+        "borderColor": "#ffffff",
+        "width": 1440,
+        "height": 834,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "160px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "12px",
+        "headlineFont": "saans",
+        "headlineSize": "16px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Pricing",
+          "Finance+New",
+          "MCPNew",
+          "Changelog"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<footer>\n  <div data-layout=\"grid cols-16 gap-120px\">\n    <div data-layout=\"flex column gap-20px\">\n      <p>Products</p>\n    </div>\n    <div data-layout=\"flex column gap-20px\">\n      <p>Resources</p>\n    </div>\n    <div data-layout=\"flex column gap-20px\">\n      <p>Company</p>\n    </div>\n    <p>© Mobbin 2018–2026.</p>\n    <div data-layout=\"flex gap-20px\">\n      <div data-layout=\"flex gap-normal\">\n        <a>Privacy</a>\n        <a>Terms</a>\n        <a>Copyright</a>\n      </div>\n    </div>\n  </div>\n</footer>",
+      "vision": {
+        "archetype": "Architectural Conversion Band & Multi-Column Sitemap Footer",
+        "summary": "Live-rendered cta-footer from mobbin.com combining high-contrast obsidian surfaces (#141414) with disciplined saans hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×834px, padding 160px 0px) using centered single-rail composition on a deep low-glare dark #141414 canvas.",
+        "microDetails": [
+          "Display typography set in saans at 16px (tracking normal) paired with #ffffff primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle #ffffff hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Architectural Conversion Band & Multi-Column Sitemap Footer inspired by mobbin.com's cta-footer architecture: use a block wrapper (max-width 1440px, padding 160px 0px, gap normal) on background #141414 with #ffffff ink. Set the primary heading in saans (16px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #ffffff strictly for the primary focal action.",
+        "visualCraftScore": 89,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "modern-saas"
+      ]
+    },
+    {
+      "id": "sec-multiply-co-navbar",
+      "siteUrl": "https://multiply.co",
+      "pageUrl": "https://multiply.co/",
+      "hostname": "multiply.co",
+      "siteTitle": "Multiply — the Agency Operating System",
+      "kind": "navbar",
+      "capturedAt": "2026-12-30T13:30:09.589Z",
+      "screenshotUrl": "/section-vault/multiply-co-navbar.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 68
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#fbfaf7",
+        "ink": "#0f1012",
+        "accent": "#f7f6f9",
+        "borderColor": "#0f1012",
+        "width": 1440,
+        "height": 68,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 24px",
+        "maxWidth": "1440px",
+        "radiusSample": "6px",
+        "headlineFont": "Figtree",
+        "headlineSize": "16px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Copy logo as SVG",
+          "Download logo SVG",
+          "Download wordmark SVG",
+          "Download symbol SVG"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<header>\n  <nav data-layout=\"grid cols-3\">\n    <div data-layout=\"flex gap-6px\">\n      <a data-layout=\"flex gap-6px\" data-cta=\"ghost r:999px\">Marketing teams</a>\n      <a data-layout=\"flex gap-6px\" data-cta=\"ghost r:999px\">Security</a>\n      <a data-layout=\"flex gap-6px\" data-cta=\"ghost r:999px\">About</a>\n    </div>\n    <div data-layout=\"flex gap-8px\">\n      <a data-layout=\"flex\" data-cta=\"ghost r:999px\">Log in</a>\n      <a data-layout=\"flex gap-8px\" data-cta=\"ghost r:999px\">Book a demo</a>\n    </div>\n  </nav>\n</header>",
+      "vision": {
+        "archetype": "Minimal Hairline Top Navigation Bar (68px)",
+        "summary": "Live-rendered navbar from multiply.co combining airy neutral stone/white surfaces (#fbfaf7) with disciplined Figtree hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×68px, padding 0px 24px) using centered single-rail composition on a crisp editorial light #fbfaf7 canvas.",
+        "microDetails": [
+          "Display typography set in Figtree at 16px (tracking normal) paired with #0f1012 primary ink.",
+          "Zero-clutter structural framing with 6px radii and subtle #0f1012 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Minimal Hairline Top Navigation Bar (68px) inspired by multiply.co's navbar architecture: use a block wrapper (max-width 1440px, padding 0px 24px, gap normal) on background #fbfaf7 with #0f1012 ink. Set the primary heading in Figtree (16px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #f7f6f9 strictly for the primary focal action.",
+        "visualCraftScore": 89,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "productivity"
+      ]
+    },
+    {
+      "id": "sec-multiply-co-cta-footer",
+      "siteUrl": "https://multiply.co",
+      "pageUrl": "https://multiply.co/",
+      "hostname": "multiply.co",
+      "siteTitle": "Multiply — the Agency Operating System",
+      "kind": "cta-footer",
+      "capturedAt": "2026-12-30T13:30:10.424Z",
+      "screenshotUrl": "/section-vault/multiply-co-cta-footer.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 620
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#fbfaf7",
+        "ink": "#0f1012",
+        "accent": "#0f1012",
+        "borderColor": "#0f1012",
+        "width": 1440,
+        "height": 620,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "4px",
+        "headlineFont": "Figtree",
+        "headlineSize": "13px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Overview",
+          "Workspaces",
+          "Projects",
+          "Tasks"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<footer>\n  <div>\n    <nav data-layout=\"grid cols-7 gap-40px\">\n        <p>Product</p>\n        <p>Solutions</p>\n        <p>Resources</p>\n        <p>Company</p>\n        <p>Legal</p>\n    </nav>\n    <div data-layout=\"grid cols-4 gap-12px\">\n      <a data-layout=\"flex\" data-cta=\"ghost r:4px\">\n        <img width=\"68\" height=\"16\" alt=\"Multiply\" />\n      </a>\n      <p>\n        We help agencies scale like tech companies.\n        <span data-layout=\"inline-flex gap-6px\">Built in Stockholm</span>\n      </p>\n      <div data-layout=\"flex gap-4px\">\n        <span>© 2026 Multiply Potential AB</span>\n        <a data-cta=\"ghost r:4px\">Privacy</a>\n        <a data-cta=\"ghost r:4px\">Terms</a>\n      </div>\n    </div>\n  </div>\n</footer>",
+      "vision": {
+        "archetype": "Architectural Conversion Band & Multi-Column Sitemap Footer",
+        "summary": "Live-rendered cta-footer from multiply.co combining airy neutral stone/white surfaces (#fbfaf7) with disciplined Figtree hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×620px, padding 0px 0px) using centered single-rail composition on a crisp editorial light #fbfaf7 canvas.",
+        "microDetails": [
+          "Display typography set in Figtree at 13px (tracking normal) paired with #0f1012 primary ink.",
+          "Zero-clutter structural framing with 4px radii and subtle #0f1012 hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Architectural Conversion Band & Multi-Column Sitemap Footer inspired by multiply.co's cta-footer architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #fbfaf7 with #0f1012 ink. Set the primary heading in Figtree (13px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #0f1012 strictly for the primary focal action.",
+        "visualCraftScore": 89,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "modern-saas"
       ]
     }
   ]
