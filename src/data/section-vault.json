@@ -1,13 +1,13 @@
 {
-  "lastVisualScanAt": "2026-12-31T04:37:04.399Z",
+  "lastVisualScanAt": "2026-12-31T13:45:19.644Z",
   "visionEngine": "playwright-computed-geometry (set GEMINI_API_KEY for Gemini 4 Hydrogen Vision)",
-  "totalSections": 378,
+  "totalSections": 385,
   "countsByKind": {
-    "pricing": 59,
-    "bento-features": 48,
-    "hero": 103,
-    "cta-footer": 85,
-    "navbar": 83
+    "pricing": 60,
+    "bento-features": 49,
+    "hero": 105,
+    "cta-footer": 87,
+    "navbar": 84
   },
   "sections": [
     {
@@ -4785,6 +4785,95 @@
       ]
     },
     {
+      "id": "sec-frontshelf-io-hero",
+      "siteUrl": "https://frontshelf.io",
+      "pageUrl": "https://frontshelf.io/",
+      "hostname": "frontshelf.io",
+      "siteTitle": "Rank on Google. Get named by ChatGPT · Frontshelf",
+      "kind": "hero",
+      "capturedAt": "2026-12-31T13:45:17.923Z",
+      "screenshotUrl": "/section-vault/frontshelf-io-hero.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 900
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#1f3fbf",
+        "accent": "#1f3fbf",
+        "borderColor": "rgba(0,0,0,0.08)",
+        "width": 1440,
+        "height": 900,
+        "layoutMode": "grid",
+        "gridColumns": "1 tracks",
+        "gap": "normal",
+        "padding": "108px 20px",
+        "maxWidth": "1440px",
+        "radiusSample": "15.3216px",
+        "headlineFont": "GT America",
+        "headlineSize": "13px",
+        "headlineTracking": "-0.12672px",
+        "backdropFilter": "none",
+        "childCardCount": 3,
+        "ctaTexts": [
+          "Get started",
+          "Change site: yoursite.com",
+          "Open Rob’s calendar",
+          "Open Rob’s calendar in a new tab"
+        ],
+        "activeAnimations": [
+          {
+            "name": "transition",
+            "duration": 280,
+            "easing": "ease"
+          },
+          {
+            "name": "transition",
+            "duration": 280,
+            "easing": "ease"
+          },
+          {
+            "name": "transition",
+            "duration": 280,
+            "easing": "ease"
+          },
+          {
+            "name": "transition",
+            "duration": 280,
+            "easing": "ease"
+          },
+          {
+            "name": "transition",
+            "duration": 280,
+            "easing": "ease"
+          },
+          {
+            "name": "bob",
+            "duration": 9780,
+            "easing": "linear"
+          }
+        ]
+      },
+      "cleanDom": "<section data-layout=\"grid cols-1\">\n  <div data-layout=\"grid cols-1\">\n    <h1 data-layout=\"grid cols-1\" data-type=\"FS Kim 104px/-2.48901px\">\n      <span>Rank on</span>\n      <span>Get named by</span>\n    </h1>\n    <div data-layout=\"grid cols-4 gap-14px\">\n      <a data-layout=\"flex gap-10px\" data-cta=\"ghost r:999px\">\n        <span>Get started</span>\n      </a>\n      <p data-layout=\"flex gap-9px\">\n        <span>Rob & Med</span>\n      </p>\n    </div>\n  </div>\n</section>",
+      "vision": {
+        "archetype": "Asymmetric Split Editorial Hero (3-column)",
+        "summary": "Live-rendered hero from frontshelf.io combining airy neutral stone/white surfaces (#ffffff) with disciplined GT America hierarchy and 3 structured sub-modules.",
+        "layoutMechanics": "GRID container (1440×900px, padding 108px 20px) using 3-column composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in GT America at 13px (tracking -0.12672px) paired with #1f3fbf primary ink.",
+          "Zero-clutter structural framing with 15.3216px radii and subtle rgba(0,0,0,0.08) hairlines.",
+          "GPU-friendly motion choreography (6 live WAAPI timelines, primary easing ease)."
+        ],
+        "agentRecreationPrompt": "Build a Asymmetric Split Editorial Hero (3-column) inspired by frontshelf.io's hero architecture: use a grid wrapper (max-width 1440px, padding 108px 20px, gap normal) on background #ffffff with #1f3fbf ink. Set the primary heading in GT America (13px, letter-spacing -0.12672px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #1f3fbf strictly for the primary focal action.",
+        "visualCraftScore": 95,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "modern-saas"
+      ]
+    },
+    {
       "id": "sec-treg-to-pricing",
       "siteUrl": "https://treg.to",
       "pageUrl": "https://treg.to/",
@@ -9226,6 +9315,116 @@
       },
       "tags": [
         "modern-saas"
+      ]
+    },
+    {
+      "id": "sec-frontshelf-io-pricing",
+      "siteUrl": "https://frontshelf.io",
+      "pageUrl": "https://frontshelf.io/",
+      "hostname": "frontshelf.io",
+      "siteTitle": "Rank on Google. Get named by ChatGPT · Frontshelf",
+      "kind": "pricing",
+      "capturedAt": "2026-12-31T13:45:18.447Z",
+      "screenshotUrl": "/section-vault/frontshelf-io-pricing.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 1037
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#141413",
+        "accent": "#141413",
+        "borderColor": "rgba(0,0,0,0.08)",
+        "width": 1440,
+        "height": 1037,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "64px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "24px",
+        "headlineFont": "FS Kim",
+        "headlineSize": "60px",
+        "headlineTracking": "-1.32px",
+        "backdropFilter": "none",
+        "childCardCount": 2,
+        "ctaTexts": [
+          "Start with the audit",
+          "Get started"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<section>\n  <div>\n    <h2 data-type=\"FS Kim 60px/-1.32px\">Two ways to start.</h2>\n    <div data-layout=\"grid cols-2 gap-18px\">\n      <article data-layout=\"flex column\">\n        <h3 data-type=\"FS Kim 26px/-0.312px\">The audit</h3>\n      </article>\n      <article data-layout=\"flex column\">\n        <h3 data-type=\"FS Kim 26px/-0.312px\">Monthly</h3>\n      </article>\n    </div>\n    <p>\n      Includes white-label or co-branded delivery, monthly partner and MDF reporting, staging ap\n      <strong>Agencies and channel partners: $3,000 a month per client.</strong>\n    </p>\n    <p>More than one direct site, or a very big one? We’ll agree the price with you before you st</p>\n  </div>\n</section>",
+      "vision": {
+        "archetype": "Structured Usage & Plan Comparison Grid",
+        "summary": "Live-rendered pricing from frontshelf.io combining airy neutral stone/white surfaces (#ffffff) with disciplined FS Kim hierarchy and 2 structured sub-modules.",
+        "layoutMechanics": "BLOCK container (1440×1037px, padding 64px 0px) using 2-column split composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in FS Kim at 60px (tracking -1.32px) paired with #141413 primary ink.",
+          "Zero-clutter structural framing with 24px radii and subtle rgba(0,0,0,0.08) hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Structured Usage & Plan Comparison Grid inspired by frontshelf.io's pricing architecture: use a block wrapper (max-width 1440px, padding 64px 0px, gap normal) on background #ffffff with #141413 ink. Set the primary heading in FS Kim (60px, letter-spacing -1.32px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #141413 strictly for the primary focal action.",
+        "visualCraftScore": 94,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "devtools",
+        "fintech-saas"
+      ]
+    },
+    {
+      "id": "sec-frontshelf-io-bento-features",
+      "siteUrl": "https://frontshelf.io",
+      "pageUrl": "https://frontshelf.io/",
+      "hostname": "frontshelf.io",
+      "siteTitle": "Rank on Google. Get named by ChatGPT · Frontshelf",
+      "kind": "bento-features",
+      "capturedAt": "2026-12-31T13:45:18.896Z",
+      "screenshotUrl": "/section-vault/frontshelf-io-bento-features.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 803
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#141413",
+        "accent": "#141413",
+        "borderColor": "rgba(0,0,0,0.08)",
+        "width": 1440,
+        "height": 803,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "88px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "12px",
+        "headlineFont": "FS Kim",
+        "headlineSize": "65px",
+        "headlineTracking": "-1.56799px",
+        "backdropFilter": "none",
+        "childCardCount": 4,
+        "ctaTexts": [],
+        "activeAnimations": []
+      },
+      "cleanDom": "<section>\n  <div>\n    <h2 data-type=\"FS Kim 65px/-1.56799px\">\n      <span>First we audit your site.</span>\n      <span>Then we do what it needs.</span>\n    </h2>\n    <p>Med looks at your searches the way your buyers see them.</p>\n    <ul data-layout=\"grid cols-3 gap-0px\">\n      <li data-layout=\"grid cols-1\">\n        <h3 data-type=\"FS Kim 28px/-0.336px\">Build this first.</h3>\n        <p>People comparing you with Rivalo are close to buying, and only Rivalo answers them.</p>\n      </li>\n      <li data-layout=\"grid cols-1\">\n        <h3 data-type=\"FS Kim 28px/-0.336px\">You can win this now.</h3>\n        <p>Weaker sites beat you here, and your two template pages split the clicks. Merge them into </p>\n      </li>\n      <li data-layout=\"grid cols-1\">\n        <h3 data-type=\"FS Kim 28px/-0.336px\">Cut this.</h3>\n        <p>Nobody clicks it, and it tells buyers nothing new.</p>\n      </li>\n    </ul>\n  </div>\n</section>",
+      "vision": {
+        "archetype": "Modular 4-Cell Bento Architecture",
+        "summary": "Live-rendered bento-features from frontshelf.io combining airy neutral stone/white surfaces (#ffffff) with disciplined FS Kim hierarchy and 4 structured sub-modules.",
+        "layoutMechanics": "BLOCK container (1440×803px, padding 88px 0px) using 4-column composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in FS Kim at 65px (tracking -1.56799px) paired with #141413 primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle rgba(0,0,0,0.08) hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Modular 4-Cell Bento Architecture inspired by frontshelf.io's bento-features architecture: use a block wrapper (max-width 1440px, padding 88px 0px, gap normal) on background #ffffff with #141413 ink. Set the primary heading in FS Kim (65px, letter-spacing -1.56799px), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #141413 strictly for the primary focal action.",
+        "visualCraftScore": 94,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "devtools"
       ]
     },
     {
@@ -23658,6 +23857,233 @@
           "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
         ],
         "agentRecreationPrompt": "Build a Architectural Conversion Band & Multi-Column Sitemap Footer inspired by tar.com's cta-footer architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #232120 with #ffffff ink. Set the primary heading in OVR Last (16px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #ffffff strictly for the primary focal action.",
+        "visualCraftScore": 89,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "modern-saas"
+      ]
+    },
+    {
+      "id": "sec-mistral-ai-navbar",
+      "siteUrl": "https://mistral.ai",
+      "pageUrl": "https://mistral.ai/",
+      "hostname": "mistral.ai",
+      "siteTitle": "Mistral | #1 in Sovereign AI: Frontier Open Models You Own",
+      "kind": "navbar",
+      "capturedAt": "2026-12-31T13:45:10.951Z",
+      "screenshotUrl": "/section-vault/mistral-ai-navbar.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 49
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#fbfbf8",
+        "ink": "#141413",
+        "accent": "#f5f4ef",
+        "borderColor": "#e4e3de",
+        "width": 1440,
+        "height": 49,
+        "layoutMode": "flex",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "6px",
+        "headlineFont": "Inter",
+        "headlineSize": "16px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Research",
+          "Sovereign AI",
+          "Cloud",
+          "Customers"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "",
+      "vision": {
+        "archetype": "Minimal Hairline Top Navigation Bar (49px)",
+        "summary": "Live-rendered navbar from mistral.ai combining airy neutral stone/white surfaces (#fbfbf8) with disciplined Inter hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "FLEX container (1440×49px, padding 0px 0px) using centered single-rail composition on a crisp editorial light #fbfbf8 canvas.",
+        "microDetails": [
+          "Display typography set in Inter at 16px (tracking normal) paired with #141413 primary ink.",
+          "Zero-clutter structural framing with 6px radii and subtle #e4e3de hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Minimal Hairline Top Navigation Bar (49px) inspired by mistral.ai's navbar architecture: use a flex wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #fbfbf8 with #141413 ink. Set the primary heading in Inter (16px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #f5f4ef strictly for the primary focal action.",
+        "visualCraftScore": 89,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents"
+      ]
+    },
+    {
+      "id": "sec-mistral-ai-hero",
+      "siteUrl": "https://mistral.ai",
+      "pageUrl": "https://mistral.ai/",
+      "hostname": "mistral.ai",
+      "siteTitle": "Mistral | #1 in Sovereign AI: Frontier Open Models You Own",
+      "kind": "hero",
+      "capturedAt": "2026-12-31T13:45:11.217Z",
+      "screenshotUrl": "/section-vault/mistral-ai-hero.jpg",
+      "dimensions": {
+        "width": 1438,
+        "height": 192
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#fbfbf8",
+        "ink": "#141413",
+        "accent": "#141413",
+        "borderColor": "rgba(0,0,0,0.08)",
+        "width": 1438,
+        "height": 192,
+        "layoutMode": "flex",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 40px",
+        "maxWidth": "1438px",
+        "radiusSample": "12px",
+        "headlineFont": "Inter",
+        "headlineSize": "16px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [],
+        "activeAnimations": []
+      },
+      "cleanDom": "<div data-layout=\"flex column\">\n  <mistral-atom-text-hero-title data-layout=\"flex column\">\n    <p>\n      Mistral is #1 in Sovereign AI.\n      <img width=\"77\" height=\"77\" alt=\"visual-asset\" />\n    </p>\n  </mistral-atom-text-hero-title>\n</div>",
+      "vision": {
+        "archetype": "High-Contrast Centered Display Hero",
+        "summary": "Live-rendered hero from mistral.ai combining airy neutral stone/white surfaces (#fbfbf8) with disciplined Inter hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "FLEX container (1438×192px, padding 0px 40px) using centered single-rail composition on a crisp editorial light #fbfbf8 canvas.",
+        "microDetails": [
+          "Display typography set in Inter at 16px (tracking normal) paired with #141413 primary ink.",
+          "Zero-clutter structural framing with 12px radii and subtle rgba(0,0,0,0.08) hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a High-Contrast Centered Display Hero inspired by mistral.ai's hero architecture: use a flex wrapper (max-width 1438px, padding 0px 40px, gap normal) on background #fbfbf8 with #141413 ink. Set the primary heading in Inter (16px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #141413 strictly for the primary focal action.",
+        "visualCraftScore": 89,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents"
+      ]
+    },
+    {
+      "id": "sec-mistral-ai-cta-footer",
+      "siteUrl": "https://mistral.ai",
+      "pageUrl": "https://mistral.ai/",
+      "hostname": "mistral.ai",
+      "siteTitle": "Mistral | #1 in Sovereign AI: Frontier Open Models You Own",
+      "kind": "cta-footer",
+      "capturedAt": "2026-12-31T13:45:11.578Z",
+      "screenshotUrl": "/section-vault/mistral-ai-cta-footer.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 608
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#fbfbf8",
+        "ink": "#141413",
+        "accent": "#141413",
+        "borderColor": "#e4e3de",
+        "width": 1440,
+        "height": 608,
+        "layoutMode": "flex",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "6px",
+        "headlineFont": "Inter",
+        "headlineSize": "16px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Customers",
+          "Partners",
+          "Brand",
+          "Pricing"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<footer data-layout=\"flex column\">\n    <div data-layout=\"grid cols-3\">\n      <div data-layout=\"flex column gap-24px\">\n        <h3 data-type=\"Inter 16px/normal\">Build with us</h3>\n      </div>\n      <div data-layout=\"flex column gap-24px\">\n        <h3 data-type=\"Inter 16px/normal\">Dive deeper</h3>\n      </div>\n      <div data-layout=\"flex column gap-24px\">\n        <h3 data-type=\"Inter 16px/normal\">Company</h3>\n      </div>\n    </div>\n  <div data-layout=\"flex column gap-128px\">\n    <div data-layout=\"flex\">\n      <div data-layout=\"flex column gap-8px\">\n        <a>Get Mistral Vibe</a>\n      </div>\n    </div>\n    <div data-layout=\"flex\">\n      <p>Mistral AI © 2026</p>\n    </div>\n  </div>\n</footer>",
+      "vision": {
+        "archetype": "Architectural Conversion Band & Multi-Column Sitemap Footer",
+        "summary": "Live-rendered cta-footer from mistral.ai combining airy neutral stone/white surfaces (#fbfbf8) with disciplined Inter hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "FLEX container (1440×608px, padding 0px 0px) using centered single-rail composition on a crisp editorial light #fbfbf8 canvas.",
+        "microDetails": [
+          "Display typography set in Inter at 16px (tracking normal) paired with #141413 primary ink.",
+          "Zero-clutter structural framing with 6px radii and subtle #e4e3de hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Architectural Conversion Band & Multi-Column Sitemap Footer inspired by mistral.ai's cta-footer architecture: use a flex wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #fbfbf8 with #141413 ink. Set the primary heading in Inter (16px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #141413 strictly for the primary focal action.",
+        "visualCraftScore": 89,
+        "analysisEngine": "playwright-computed-geometry"
+      },
+      "tags": [
+        "ai-agents"
+      ]
+    },
+    {
+      "id": "sec-frontshelf-io-cta-footer",
+      "siteUrl": "https://frontshelf.io",
+      "pageUrl": "https://frontshelf.io/",
+      "hostname": "frontshelf.io",
+      "siteTitle": "Rank on Google. Get named by ChatGPT · Frontshelf",
+      "kind": "cta-footer",
+      "capturedAt": "2026-12-31T13:45:19.525Z",
+      "screenshotUrl": "/section-vault/frontshelf-io-cta-footer.jpg",
+      "dimensions": {
+        "width": 1440,
+        "height": 664
+      },
+      "computedSpec": {
+        "mode": "light",
+        "bg": "#ffffff",
+        "ink": "#141413",
+        "accent": "#141413",
+        "borderColor": "rgba(0,0,0,0.08)",
+        "width": 1440,
+        "height": 664,
+        "layoutMode": "block",
+        "gridColumns": null,
+        "gap": "normal",
+        "padding": "0px 0px",
+        "maxWidth": "1440px",
+        "radiusSample": "4px",
+        "headlineFont": "GT America",
+        "headlineSize": "16px",
+        "headlineTracking": "normal",
+        "backdropFilter": "none",
+        "childCardCount": 0,
+        "ctaTexts": [
+          "Rob on X (opens in a new tab)",
+          "Med on X (opens in a new tab)",
+          "hello@frontshelf.io",
+          "Privacy"
+        ],
+        "activeAnimations": []
+      },
+      "cleanDom": "<footer>\n    <canvas width=\"1440\" height=\"664\" alt=\"visual-asset\" />\n  <div>\n    <div role=\"img\" data-layout=\"flex\">\n      <span>F</span>\n      <span>r</span>\n      <span>o</span>\n      <span>n</span>\n      <span>t</span>\n      <span>s</span>\n    </div>\n    <div data-layout=\"flex gap-4px\">\n      <p data-layout=\"flex gap-4px\">\n        <span data-layout=\"flex gap-normal\">Made with by &</span>\n        <span>© 2026 Frontshelf</span>\n      </p>\n    </div>\n  </div>\n</footer>",
+      "vision": {
+        "archetype": "Architectural Conversion Band & Multi-Column Sitemap Footer",
+        "summary": "Live-rendered cta-footer from frontshelf.io combining airy neutral stone/white surfaces (#ffffff) with disciplined GT America hierarchy and focused single-axis alignment.",
+        "layoutMechanics": "BLOCK container (1440×664px, padding 0px 0px) using centered single-rail composition on a crisp editorial light #ffffff canvas.",
+        "microDetails": [
+          "Display typography set in GT America at 16px (tracking normal) paired with #141413 primary ink.",
+          "Zero-clutter structural framing with 4px radii and subtle rgba(0,0,0,0.08) hairlines.",
+          "Restraint-first static precision with instant hover feedback and zero distracting scroll-jacking."
+        ],
+        "agentRecreationPrompt": "Build a Architectural Conversion Band & Multi-Column Sitemap Footer inspired by frontshelf.io's cta-footer architecture: use a block wrapper (max-width 1440px, padding 0px 0px, gap normal) on background #ffffff with #141413 ink. Set the primary heading in GT America (16px, letter-spacing normal), preserve the exact semantic DOM hierarchy from the Clean DOM Blueprint, and reserve #141413 strictly for the primary focal action.",
         "visualCraftScore": 89,
         "analysisEngine": "playwright-computed-geometry"
       },
